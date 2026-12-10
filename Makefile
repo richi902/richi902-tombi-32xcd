@@ -1,8 +1,13 @@
 PYTHON ?= python3
 DISC ?= original/TOMBI.CUE
 EXTRACT ?= generated/disc
+PHASE0B_PRIVATE ?= /Volumes/Privat/Projects/tombi-phase0b-private/reproduction
+GEOMETRY_OUT ?= $(PHASE0B_PRIVATE)/geometry
+VIEWER_OUT ?= $(PHASE0B_PRIVATE)/viewer
+REF_ROOT ?= /Volumes/TombiPhase0B/Tombi-Decomp
+REF_PYTHON ?= reference/phase0b-emu-venv/bin/python
 
-.PHONY: test inventory extract resources streams audio transitions pressure sources budget safety verify provenance analyze
+.PHONY: test inventory extract resources streams audio transitions pressure sources budget safety verify provenance analyze phase0b-geometry phase0b-streaming phase0b-viewer phase0b-reference-audit phase0b-runtime phase0b-verify phase0b-static
 
 test:
 	$(PYTHON) -m unittest discover -s tests -v
@@ -37,3 +42,22 @@ analyze:
 	$(MAKE) resources
 	$(MAKE) streams audio transitions pressure budget
 	$(MAKE) safety
+
+# These targets reuse Phase-0 metadata; no repeated disc extraction is required.
+# Converted resources and images must stay OUTSIDE this repository, in fresh paths.
+phase0b-geometry:
+	$(PYTHON) tools/phase0b_geometry.py --disc "$(EXTRACT)" --private-out "$(GEOMETRY_OUT)"
+phase0b-streaming:
+	$(PYTHON) tools/phase0b_streaming.py --fs "$(EXTRACT)"
+phase0b-viewer:
+	$(PYTHON) tools/geometry_viewer.py --root "$(GEOMETRY_OUT)" --output "$(VIEWER_OUT)" --report reports/geometry/viewer.json
+phase0b-reference-audit:
+	$(PYTHON) tools/reference_build.py audit --reference "$(REF_ROOT)" --extracted "$(EXTRACT)"
+phase0b-runtime:
+	$(REF_PYTHON) tools/phase0b_runtime.py capture --reference "$(REF_ROOT)" --extracted "$(EXTRACT)" --frames 300
+phase0b-verify:
+	$(PYTHON) tools/verify_phase0b.py --geometry-private "$(GEOMETRY_OUT)" --disc "$(EXTRACT)"
+phase0b-static:
+	$(MAKE) phase0b-geometry
+	$(MAKE) phase0b-streaming
+	$(MAKE) phase0b-viewer

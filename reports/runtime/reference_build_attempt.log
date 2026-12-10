@@ -1,0 +1,156 @@
+WARN: /Volumes/TombiPhase0B/Tombi-Decomp/src/stubInventory1.c overlaps the previous unit
+WARN: /Volumes/TombiPhase0B/Tombi-Decomp/src/stubInventory2.c overlaps the previous unit
+WARN: /Volumes/TombiPhase0B/Tombi-Decomp/src/stubInventory3.c overlaps the previous unit
+WARN: /Volumes/TombiPhase0B/Tombi-Decomp/src/x002/stubNop80116920.c overlaps the previous unit
+WARN: /Volumes/TombiPhase0B/Tombi-Decomp/src/x014/stubNop80118040.c overlaps the previous unit
+WARN src/DumpDrawEnv.c [sces01331r0 8005EA0C]: kept as asm: .rodata has several bases ['0x80015ac4', '0x80015b44']
+WARN src/SetGraphReverse.c [sces01331r0 8005EDBC]: kept as asm: .rodata (at 80015c20, 76 bytes) bytes differ from the game at 80015c20
+WARN src/SetGraphDebug.c [sces01331r0 8005EED0]: kept as asm: .rodata (at 80015c38, 95 bytes) bytes differ from the game at 80015c38
+WARN src/SetGraphQueue.c [sces01331r0 8005EF34]: kept as asm: .rodata (at 80015c64, 71 bytes) bytes differ from the game at 80015c64
+WARN src/DrawSyncCallback.c [sces01331r0 8005F000]: kept as asm: .rodata (at 80015c78, 79 bytes) bytes differ from the game at 80015c78
+WARN src/SetDispMask.c [sces01331r0 8005F05C]: kept as asm: .rodata (at 80015c94, 72 bytes) bytes differ from the game at 80015c94
+WARN src/DrawSync.c [sces01331r0 8005F0F8]: kept as asm: .rodata (at 80015ca8, 69 bytes) bytes differ from the game at 80015ca8
+WARN src/ClearImage.c [sces01331r0 8005F28C]: kept as asm: .rodata (at 80015ce0, 63 bytes) bytes differ from the game at 80015ce0
+WARN src/ClearImage2.c [sces01331r0 8005F320]: kept as asm: .rodata (at 80015ce0, 63 bytes) bytes differ from the game at 80015ce0
+WARN src/LoadImage.c [sces01331r0 8005F3BC]: kept as asm: .rodata (at 80015cec, 62 bytes) bytes differ from the game at 80015cec
+WARN src/StoreImage.c [sces01331r0 8005F420]: kept as asm: .rodata (at 80015cf8, 63 bytes) bytes differ from the game at 80015cf8
+WARN src/MoveImage.c [sces01331r0 8005F484]: kept as asm: .rodata (at 80015d04, 62 bytes) bytes differ from the game at 80015d04
+WARN src/ClearOTag.c [sces01331r0 8005F548]: kept as asm: .rodata (at 80015d10, 75 bytes) bytes differ from the game at 80015d10
+WARN src/ClearOTagR.c [sces01331r0 8005F600]: kept as asm: .rodata (at 80015d28, 76 bytes) bytes differ from the game at 80015d28
+WARN src/DrawOTag.c [sces01331r0 8005F6F8]: kept as asm: .rodata (at 80015d40, 71 bytes) bytes differ from the game at 80015d40
+WARN src/PutDrawEnv.c [sces01331r0 8005F76C]: kept as asm: .rodata (at 80015d54, 73 bytes) bytes differ from the game at 80015d54
+WARN src/DrawOTagEnv.c [sces01331r0 8005F870]: kept as asm: .rodata (at 80015d6c, 79 bytes) bytes differ from the game at 80015d6c
+WARN src/PutDispEnv.c [sces01331r0 8005F9C4]: kept as asm: .rodata (at 80015d88, 73 bytes) bytes differ from the game at 80015d88
+WARN src/CdIntstr.c [sces01331r0 80064E38]: kept as asm: .rodata overlaps src/CdComstr.c [sces01331r0 80064E04]
+WARN src/getintr.c [sces01331r0 8006548C]: kept as asm: .rodata has several bases ['0x800160b4', '0x800160b8']
+WARN src/CD_sync.c [sces01331r0 80065A14]: kept as asm: .rodata has several bases ['0x800160b4', '0x80016110']
+WARN src/CD_ready.c [sces01331r0 80065C94]: kept as asm: .rodata has several bases ['0x800160b4', '0x80016118']
+WARN src/CD_cw.c [sces01331r0 80065F60]: kept as asm: .rodata has several bases ['0x800160b4', '0x80016124']
+WARN src/CD_init.c [sces01331r0 80066628]: kept as asm: .rodata (at 80016144, 119 bytes) bytes differ from the game at 80016146
+WARN src/CD_datasync.c [sces01331r0 80066814]: kept as asm: .rodata has several bases ['0x800160b4', '0x8001615c']
+WARN src/padSetCmd4B.c [sces01331r0 8006A990]: kept as asm: .text (at 8006a990, 20 bytes) bytes differ from the game at 8006a994
+WARN src/_SsVmPBVoice.c [sces01331r0 80072FC0]: kept as asm: symbol _svm_cur resolves to ['0x8009ec10', '0x8009ec12']
+WARN src/_spu_writeByIO.c [sces01331r0 80074A80]: kept as asm: .rodata has several bases ['0x8001636c', '0x8001637c']
+MAIN0.EXE 118459cef9b3747f57b13a498c475ffb8ab512ec  OK  (1296 of 1324 src files linked, the rest kept as asm; 0 data files)
+   names: 3088 agree; 3 named, 40 raw (version C), 1140 raw (shared C), 1037 unknown (sces01331r0.names.txt)
+     probeCollisionAtDepthA -> 8004030C (symbols say 8004096C)  src/probeSidesAndApplyTileResponse.c [sces01331r0 8003FE0C]
+     allocObjectLayer1 -> 800185F8 (symbols say 800182AC)  src/spawnObjectFromRecord.c [sces01331r0 8004CB94]
+     allocObjectLayer1 -> 800185F8 (symbols say 800182AC)  src/spawnEventTitle.c [sces01331r0 8005AA70]
+     FUN_80021478 -> 8002142C  src/drawLoadingSprites.c [sces01331r0 80021150]
+     DAT_8009d602 -> 8009D0F2  src/weapon0Init.c [sces01331r0 800315F0]
+     DAT_8009d604 -> 8009D0F4  src/weapon0Init.c [sces01331r0 800315F0]
+     func_80057C74 -> 80049D70  src/func_8004AF10_sces01331r0.c [sces01331r0 8004AF10]
+     func_800580BC -> 8004A1B8  src/func_8004AF10_sces01331r0.c [sces01331r0 8004AF10]
+X000.BIN  f9b26ba38616320b2759a0f23a2cb7c56359da94  OK  (530 of 530 src files linked, the rest kept as asm; 0 data files)
+   names: 2292 agree; 1 named, 39 raw (version C), 631 raw (shared C), 609 unknown (x00.names.txt)
+     playerInitAreaHook -> 8011CDF0 (symbols say 80122350)  src/x009/playerInitMode.c [x00 800EFF64]
+     DAT_8007a024 -> 80079B10  src/x009/playerInitMode.c [x00 800EFF64]
+     DAT_8009c990 -> 8009C480  src/x009/playerInitMode.c [x00 800EFF64]
+     DAT_8009ce41 -> 8009C931  src/x009/playerInitMode.c [x00 800EFF64]
+     DAT_8009cef8 -> 8009C9E8  src/x009/playerInitMode.c [x00 800EFF64]
+     DAT_8009cf06 -> 8009C9F6  src/x009/playerInitMode.c [x00 800EFF64]
+     DAT_8009cff8 -> 8009CAE8  src/x009/playerInitMode.c [x00 800EFF64]
+     DAT_8009d006 -> 8009CAF6  src/x009/playerInitMode.c [x00 800EFF64]
+WARN src/x001/playerStepClingRotating.c [x01 80121ECC]: kept as asm: .rodata has several bases ['0x80115b2c', '0x80115b30']
+X001.BIN  8d7ffee2d37d154f6af255a6002e5a2c5e947e4f  OK  (242 of 243 src files linked, the rest kept as asm; 0 data files)
+   names: 1009 agree; 1 named, 0 raw (version C), 374 raw (shared C), 184 unknown (x01.names.txt)
+     pushCat2ObjectOutOfType04 -> 801271BC (symbols say 80047FD0)  src/x001/pushCat2ObjectOutOfCat4Type0A.c [x01 80127B98]
+WARN src/x002/pigGateDiscoveryScene.c [x02 80119BD0]: kept as asm: .rodata has several bases ['0x80115ab0', '0x80115ab4']
+X002.BIN  5f85fef72ccbde05715d257c028120f82f42ec26  OK  (33 of 34 src files linked, the rest kept as asm; 0 data files)
+   names: 146 agree; 0 named, 0 raw (version C), 55 raw (shared C), 37 unknown (x02.names.txt)
+X003.BIN  5dc08c64c83295724149d9b1d48e1e45f51da78e  OK  (220 of 220 src files linked, the rest kept as asm; 0 data files)
+   names: 853 agree; 5 named, 0 raw (version C), 288 raw (shared C), 180 unknown (x03.names.txt)
+     chickDropToGround -> 8001FEC0 (symbols say 8012D790)  src/chickStepDispatch.c [x03 801292D4]
+     chickWander -> 801290E8 (symbols say 8012D490)  src/chickStepDispatch.c [x03 801292D4]
+     spawnNpcSet20 -> 80133950 (symbols say 80132F04)  src/x003/updateNpcSet20.c [x03 80133B3C]
+     spawnNpcSet2B -> 80133BD4 (symbols say 80133950)  src/x003/updateNpcSet2B.c [x03 80133DF8]
+     spawnNpcSet29 -> 80133E90 (symbols say 80133BD4)  src/x003/updateNpcSet29.c [x03 801340EC]
+X004.BIN  c2a4d3a66fde23dd22e16c26924527ce9fa759cb  OK  (199 of 199 src files linked, the rest kept as asm; 0 data files)
+   names: 670 agree; 3 named, 0 raw (version C), 263 raw (shared C), 157 unknown (x04.names.txt)
+     pushObjectOutOfObjectBoxB -> 800487E0 (symbols say 80048380)  src/pushCat2ObjectOutOfCat4Type0A.c [x04 8011F5A4]
+     bitingPlantHitWobbleStep -> 80124608 (symbols say 8012F644)  src/bitingPlantHitWobble.c [x04 80124594]
+     scriptActorLeaveScene -> 8012EFC4 (symbols say 80113D7C)  src/x004/scriptActorLeaveSceneIfIdle.c [x04 8012F11C]
+X005.BIN  1a280ef0c4c99c968607f278736c3b67b53d4d47  OK  (16 of 16 src files linked, the rest kept as asm; 0 data files)
+   names: 59 agree; 0 named, 0 raw (version C), 21 raw (shared C), 10 unknown (x05.names.txt)
+X006.BIN  9e69b5d0f49b2c2279f4e795d6d1540da8e9cfeb  OK  (48 of 48 src files linked, the rest kept as asm; 0 data files)
+   names: 228 agree; 0 named, 0 raw (version C), 109 raw (shared C), 33 unknown (x06.names.txt)
+X008.BIN  1a6c5b3de5ea906643a84f42c1d1f2e71d0d2dc9  OK  (1 of 1 src files linked, the rest kept as asm; 0 data files)
+   names: 4 agree; 0 named, 0 raw (version C), 1 raw (shared C), 0 unknown (x08.names.txt)
+X009.BIN  ea11360fc3163d537a14025d07850533d8ae1ac2  OK  (145 of 145 src files linked, the rest kept as asm; 0 data files)
+   names: 616 agree; 0 named, 0 raw (version C), 167 raw (shared C), 89 unknown (x09.names.txt)
+X010.BIN  6fe6f138380bfd529ebe4bc372991a908a995c0c  OK  (176 of 176 src files linked, the rest kept as asm; 0 data files)
+   names: 661 agree; 1 named, 0 raw (version C), 160 raw (shared C), 99 unknown (x10.names.txt)
+     bitingPlantHitWobbleStep -> 80122334 (symbols say 8012F644)  src/bitingPlantHitWobble.c [x10 801222C0]
+X011.BIN  25035c54cc8721fde899e0e2ffafcc484133037a  OK  (31 of 31 src files linked, the rest kept as asm; 0 data files)
+   names: 127 agree; 0 named, 0 raw (version C), 33 raw (shared C), 48 unknown (x11.names.txt)
+X013.BIN  da6c127cbc63a3ecbd73384731f81ef52ff60cc4  OK  (13 of 13 src files linked, the rest kept as asm; 0 data files)
+   names: 48 agree; 0 named, 4 raw (version C), 26 raw (shared C), 17 unknown (x13.names.txt)
+     D_80118210 -> 80117CB0  src/x013/drawGameStats.c [x13 80117470]
+     D_80118224 -> 80117CC4  src/x013/drawGameStats.c [x13 80117470]
+     D_8011825C -> 80117CFC  src/x013/drawGameStats.c [x13 80117470]
+     D_801182A4 -> 80117D44  src/x013/drawGameStats.c [x13 80117470]
+WARN src/x014/drawEvilPigEffectKind21.c [x14 8011886C]: kept as asm: .text (at 8011886c, 712 bytes) bytes differ from the game at 80118a80
+X014.BIN  f44fecafd88df67d878921e3a2c4e5358434fefd  OK  (124 of 125 src files linked, the rest kept as asm; 0 data files)
+   names: 503 agree; 0 named, 7 raw (version C), 122 raw (shared C), 47 unknown (x14.names.txt)
+     FUN_8006395c -> 80063958  src/x014/drawEvilPigEffectKind20.c [x14 801184A8]
+     FUN_80063bcc -> 80063BC8  src/x014/drawEvilPigEffectKind20.c [x14 801184A8]
+     FUN_80063ddc -> 80063DD8  src/x014/drawEvilPigEffectKind20.c [x14 801184A8]
+     FUN_80063e6c -> 80063E68  src/x014/drawEvilPigEffectKind20.c [x14 801184A8]
+     FUN_800644dc -> 800644D8  src/x014/drawEvilPigEffectKind20.c [x14 801184A8]
+     FUN_8006467c -> 80064678  src/x014/drawEvilPigEffectKind20.c [x14 801184A8]
+     FUN_8006481c -> 80064818  src/x014/drawEvilPigEffectKind20.c [x14 801184A8]
+X016.BIN  237f7d06f933db35e1e18fa13dfea248f32457d1  OK  (37 of 37 src files linked, the rest kept as asm; 0 data files)
+   names: 103 agree; 0 named, 0 raw (version C), 23 raw (shared C), 24 unknown (x16.names.txt)
+X017.BIN  b2e12dc7de6b84a4e1b60c4d72ab4aa1d80535df  OK  (30 of 30 src files linked, the rest kept as asm; 0 data files)
+   names: 111 agree; 2 named, 0 raw (version C), 36 raw (shared C), 33 unknown (x17.names.txt)
+     chickDropToGround -> 8001FEC0 (symbols say 8012D790)  src/chickStepDispatch.c [x17 80117DF4]
+     chickWander -> 80117BCC (symbols say 8012D490)  src/chickStepDispatch.c [x17 80117DF4]
+X018.BIN  f93bf273277d9f0e7c4679f2cce97b47ab3f7be5  OK  (31 of 31 src files linked, the rest kept as asm; 0 data files)
+   names: 131 agree; 1 named, 0 raw (version C), 29 raw (shared C), 44 unknown (x18.names.txt)
+     scriptActorLeaveScene -> 80116698 (symbols say 80113D7C)  src/x018/scriptActorLeaveSceneIfIdle.c [x18 80116A08]
+X019.BIN  69be9e27a1123e6f38e9cbdfd9ac1a8888c7609c  OK  (1 of 1 src files linked, the rest kept as asm; 0 data files)
+   names: 4 agree; 0 named, 0 raw (version C), 1 raw (shared C), 1 unknown (x19.names.txt)
+D0SPSUB.BIN 3ea38a01da6bed40906178b85bc33d2285a5ce7e  OK  (59 of 59 src files linked, the rest kept as asm; 0 data files)
+   names: 149 agree; 0 named, 0 raw (version C), 199 raw (shared C), 190 unknown (d0spsub.names.txt)
+D0SPSUB2.BIN f4669f6f3f9e1694987515d86727ee163c9ca78d  OK  (31 of 31 src files linked, the rest kept as asm; 0 data files)
+   names: 132 agree; 0 named, 3 raw (version C), 23 raw (shared C), 85 unknown (d0spsub2.names.txt)
+     D_800A45D9 -> 800A40D9  src/d0spsub2/memCardScreenDraw.c [d0spsub2 800E9E7C]
+     D_800A45F4 -> 800A40F4  src/d0spsub2/memCardScreenDraw.c [d0spsub2 800E9E7C]
+     D_800F7150 -> 800F6C58  src/d0spsub2/memCardScreenDraw.c [d0spsub2 800E9E7C]
+D0SPSUB3.BIN 01f970a8af21e72438aacfcfa527a374d21c694c  OK  (46 of 46 src files linked, the rest kept as asm; 0 data files)
+   names: 94 agree; 0 named, 0 raw (version C), 154 raw (shared C), 122 unknown (d0spsub3.names.txt)
+G0OVER.BIN 0dd58ec9d2769fb62965de18f8af2b9f3ae0a22b  OK  (7 of 7 src files linked, the rest kept as asm; 0 data files)
+   names: 31 agree; 0 named, 0 raw (version C), 4 raw (shared C), 11 unknown (g0over.names.txt)
+I0NFO.BIN e6f040a2709e5408d88d384c94aa91e8db5f360b  OK  (52 of 52 src files linked, the rest kept as asm; 0 data files)
+   names: 173 agree; 0 named, 9 raw (version C), 87 raw (shared C), 56 unknown (i0nfo.names.txt)
+     D_8007A024 -> 80079B10  src/i0nfo/overheadPlayerInit.c [i0nfo 800E8144]
+     D_8009C990 -> 8009C480  src/i0nfo/overheadPlayerInit.c [i0nfo 800E8144]
+     D_8009CEAB -> 8009C99B  src/i0nfo/overheadPlayerInit.c [i0nfo 800E8144]
+     D_8009CF06 -> 8009C9F6  src/i0nfo/overheadPlayerInit.c [i0nfo 800E8144]
+     D_8009D006 -> 8009CAF6  src/i0nfo/overheadPlayerInit.c [i0nfo 800E8144]
+     D_800A6040 -> 800A5B40  src/i0nfo/overheadPlayerInit.c [i0nfo 800E8144]
+     D_800A60A3 -> 800A5BA3  src/i0nfo/overheadPlayerInit.c [i0nfo 800E8144]
+     D_800A60FA -> 800A5BFA  src/i0nfo/overheadPlayerInit.c [i0nfo 800E8144]
+I0NFO2.BIN b74bb2fa82eb459abfe4381151132f535052756c  OK  (194 of 194 src files linked, the rest kept as asm; 0 data files)
+   names: 563 agree; 0 named, 9 raw (version C), 408 raw (shared C), 191 unknown (i0nfo2.names.txt)
+     D_8007A024 -> 80079B10  src/i0nfo2/topdownPlayerInit.c [i0nfo2 800E94B0]
+     D_8009C990 -> 8009C480  src/i0nfo2/topdownPlayerInit.c [i0nfo2 800E94B0]
+     D_8009CF06 -> 8009C9F6  src/i0nfo2/topdownPlayerInit.c [i0nfo2 800E94B0]
+     D_8009D006 -> 8009CAF6  src/i0nfo2/topdownPlayerInit.c [i0nfo2 800E94B0]
+     D_800A6040 -> 800A5B40  src/i0nfo2/topdownPlayerInit.c [i0nfo2 800E94B0]
+     D_800A60A3 -> 800A5BA3  src/i0nfo2/topdownPlayerInit.c [i0nfo2 800E94B0]
+     D_800A60FA -> 800A5BFA  src/i0nfo2/topdownPlayerInit.c [i0nfo2 800E94B0]
+     D_800A60FC -> 800A5BFC  src/i0nfo2/topdownPlayerInit.c [i0nfo2 800E94B0]
+I0NFO3.BIN b279166c3f987f9bb27144412caeb63a6aba1488  OK  (53 of 53 src files linked, the rest kept as asm; 0 data files)
+   names: 179 agree; 0 named, 9 raw (version C), 111 raw (shared C), 67 unknown (i0nfo3.names.txt)
+     D_8007A024 -> 80079B10  src/i0nfo3/tunnelPlayerInit.c [i0nfo3 800E8B0C]
+     D_8009C990 -> 8009C480  src/i0nfo3/tunnelPlayerInit.c [i0nfo3 800E8B0C]
+     D_8009CEF7 -> 8009C9E7  src/i0nfo3/tunnelPlayerInit.c [i0nfo3 800E8B0C]
+     D_8009CF06 -> 8009C9F6  src/i0nfo3/tunnelPlayerInit.c [i0nfo3 800E8B0C]
+     D_8009D006 -> 8009CAF6  src/i0nfo3/tunnelPlayerInit.c [i0nfo3 800E8B0C]
+     D_800A6040 -> 800A5B40  src/i0nfo3/tunnelPlayerInit.c [i0nfo3 800E8B0C]
+     D_800A60A3 -> 800A5BA3  src/i0nfo3/tunnelPlayerInit.c [i0nfo3 800E8B0C]
+     D_800A60FA -> 800A5BFA  src/i0nfo3/tunnelPlayerInit.c [i0nfo3 800E8B0C]
+O0PTSUB0.BIN fe0e6e9061f3678669cd6b28c349c3656d50e546  OK  (27 of 27 src files linked, the rest kept as asm; 0 data files)
+   names: 70 agree; 0 named, 0 raw (version C), 15 raw (shared C), 46 unknown (o0ptsub0.names.txt)
+OK

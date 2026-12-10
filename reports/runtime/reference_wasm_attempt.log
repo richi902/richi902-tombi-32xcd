@@ -1,0 +1,144 @@
++ ['/Volumes/Privat/Projects/tombi-32xcd/reference/phase0b-emu-venv/bin/python', '/Volumes/TombiPhase0B/Tombi-Decomp/port2/tools/gen2.py', 'sources', '/Volumes/TombiPhase0B/Tombi-Decomp/build/phase0b-wasm/gen', 'MAIN0', 'X000', 'X001', 'X002', 'X003', 'X004', 'X005', 'X006', 'X008', 'X009', 'X010', 'X
+WARN: /Volumes/TombiPhase0B/Tombi-Decomp/src/stubInventory1.c overlaps the previous unit
+WARN: /Volumes/TombiPhase0B/Tombi-Decomp/src/stubInventory2.c overlaps the previous unit
+WARN: /Volumes/TombiPhase0B/Tombi-Decomp/src/stubInventory3.c overlaps the previous unit
+WARN: /Volumes/TombiPhase0B/Tombi-Decomp/src/x002/stubNop80116920.c overlaps the previous unit
+WARN: /Volumes/TombiPhase0B/Tombi-Decomp/src/x014/stubNop80118040.c overlaps the previous unit
+gen_port: WARNING port/fixes.txt: 'extern unsigned short D_80076E80[];' of src/loopTitleScreen.c is only in an inactive #if VERSION_ branch (VERSION_SCES_01331_R0 build): no effect
+gen_port: WARNING port/fixes.txt: 'func_800E8E78(TASK_C->b6a, TASK_C->b69);' of src/loopTitleScreen.c is only in an inactive #if VERSION_ branch (VERSION_SCES_01331_R0 build): no effect
+gen_port: WARNING port/fixes.txt: 'o->w8 < 0x141' of src/isQuadOnScreen.c is only in an inactive #if VERSION_ branch (VERSION_SCES_01331_R0 build): no effect
+gen_port: WARNING port/fixes.txt: 'o->w10 < 0x141' of src/isQuadOnScreen.c is only in an inactive #if VERSION_ branch (VERSION_SCES_01331_R0 build): no effect
+gen_port: WARNING port/fixes.txt: 'o->w18 < 0x141' of src/isQuadOnScreen.c is only in an inactive #if VERSION_ branch (VERSION_SCES_01331_R0 build): no effect
+gen_port: WARNING port/fixes.txt: 'o->w20 < 0x141' of src/isQuadOnScreen.c is only in an inactive #if VERSION_ branch (VERSION_SCES_01331_R0 build): no effect
+gen_port: WARNING port/fixes.txt: 'p->x0 < 0x141' of src/drawObjectSpriteQuad.c is only in an inactive #if VERSION_ branch (VERSION_SCES_01331_R0 build): no effect
+gen_port: WARNING port/fixes.txt: 'p->x1 < 0x141' of src/drawObjectSpriteQuad.c is only in an inactive #if VERSION_ branch (VERSION_SCES_01331_R0 build): no effect
+gen_port: WARNING port/fixes.txt: 'p->x2 < 0x141' of src/drawObjectSpriteQuad.c is only in an inactive #if VERSION_ branch (VERSION_SCES_01331_R0 build): no effect
+gen_port: WARNING port/fixes.txt: 'p->x3 < 0x141' of src/drawObjectSpriteQuad.c is only in an inactive #if VERSION_ branch (VERSION_SCES_01331_R0 build): no effect
+gen_port: _96_remove is MIPS asm only: needs a port shim
+gen_port: WARNING port/fixes.txt: 'D_1F800000.w = 0x38;' of src/o0ptsub0/buttonConfigDrawCursor.c is only in an inactive #if VERSION_ branch (VERSION_SCES_01331_R0 build): no effect
+gen_port: 231 short calls get the caller's incoming arguments (PORT_ARG)
+gen_port: 3155 sources (MAIN0 X000 O0PTSUB0 D0SPSUB D0SPSUB2 D0SPSUB3 G0OVER I0NFO I0NFO2 I0NFO3 X001 X002 X003 X004 X005 X006 X008 X009 X010 X011 X013 X014 X016 X017 X018 X019; version sces01331r0), 1116 mapped functions, 469 overlay-set functions, 1523 per-file renames
+gen_port: areas: 230 varying X000 functions, 1350 area functions compiled, 1660 area dispatch entries
+gen2: 595 address literals resolved (0 of them labels inside native functions), 0 unresolved, 45 constants skipped (/Volumes/TombiPhase0B/Tombi-Decomp/build/phase0b-wasm/gen/literals.txt), 117 symbols declared
++ cmake -DSRC=/Volumes/TombiPhase0B/Tombi-Decomp -DOUT=/Volumes/TombiPhase0B/Tombi-Decomp/build/phase0b-wasm/gen/build_id.c -P /Volumes/TombiPhase0B/Tombi-Decomp/port/cmake/build_id.cmake
+/Volumes/TombiPhase0B/Tombi-Decomp/port2/runtime/achievements.c:
+In file included from <built-in>:1:
+/Volumes/TombiPhase0B/Tombi-Decomp/port2/wasm/wasm_compat.h:6:10: fatal error: 'wasi/api.h' file not found
+    6 | #include <wasi/api.h>
+      |          ^~~~~~~~~~~~
+1 error generated.
+/Volumes/TombiPhase0B/Tombi-Decomp/port2/runtime/animlog.c:
+In file included from <built-in>:1:
+/Volumes/TombiPhase0B/Tombi-Decomp/port2/wasm/wasm_compat.h:6:10: fatal error: 'wasi/api.h' file not found
+    6 | #include <wasi/api.h>
+      |          ^~~~~~~~~~~~
+1 error generated.
+/Volumes/TombiPhase0B/Tombi-Decomp/port2/runtime/colview.c:
+In file included from <built-in>:1:
+/Volumes/TombiPhase0B/Tombi-Decomp/port2/wasm/wasm_compat.h:6:10: fatal error: 'wasi/api.h' file not found
+    6 | #include <wasi/api.h>
+      |          ^~~~~~~~~~~~
+1 error generated.
+/Volumes/TombiPhase0B/Tombi-Decomp/port2/runtime/debugmenu.c:
+In file included from <built-in>:1:
+/Volumes/TombiPhase0B/Tombi-Decomp/port2/wasm/wasm_compat.h:6:10: fatal error: 'wasi/api.h' file not found
+    6 | #include <wasi/api.h>
+      |          ^~~~~~~~~~~~
+1 error generated.
+/Volumes/TombiPhase0B/Tombi-Decomp/port2/runtime/fps_overlay.c:
+In file included from <built-in>:1:
+/Volumes/TombiPhase0B/Tombi-Decomp/port2/wasm/wasm_compat.h:6:10: fatal error: 'wasi/api.h' file not found
+    6 | #include <wasi/api.h>
+      |          ^~~~~~~~~~~~
+1 error generated.
+/Volumes/TombiPhase0B/Tombi-Decomp/port2/runtime/funga.c:
+In file included from <built-in>:1:
+/Volumes/TombiPhase0B/Tombi-Decomp/port2/wasm/wasm_compat.h:6:10: fatal error: 'wasi/api.h' file not found
+    6 | #include <wasi/api.h>
+      |          ^~~~~~~~~~~~
+1 error generated.
+/Volumes/TombiPhase0B/Tombi-Decomp/port2/runtime/gte.c:
+In file included from <built-in>:1:
+/Volumes/TombiPhase0B/Tombi-Decomp/port2/wasm/wasm_compat.h:6:10: fatal error: 'wasi/api.h' file not found
+    6 | #include <wasi/api.h>
+      |          ^~~~~~~~~~~~
+1 error generated.
+/Volumes/TombiPhase0B/Tombi-Decomp/port2/runtime/lang.c:
+In file included from <built-in>:1:
+/Volumes/TombiPhase0B/Tombi-Decomp/port2/wasm/wasm_compat.h:6:10: fatal error: 'wasi/api.h' file not found
+    6 | #include <wasi/api.h>
+      |          ^~~~~~~~~~~~
+1 error generated.
+/Volumes/TombiPhase0B/Tombi-Decomp/port2/runtime/launcher_exit.c:
+In file included from <built-in>:1:
+/Volumes/TombiPhase0B/Tombi-Decomp/port2/wasm/wasm_compat.h:6:10: fatal error: 'wasi/api.h' file not found
+    6 | #include <wasi/api.h>
+      |          ^~~~~~~~~~~~
+1 error generated.
+/Volumes/TombiPhase0B/Tombi-Decomp/port2/runtime/launcher_game.c:
+In file included from <built-in>:1:
+/Volumes/TombiPhase0B/Tombi-Decomp/port2/wasm/wasm_compat.h:6:10: fatal error: 'wasi/api.h' file not found
+    6 | #include <wasi/api.h>
+      |          ^~~~~~~~~~~~
+1 error generated.
+/Volumes/TombiPhase0B/Tombi-Decomp/port2/runtime/main.c:
+In file included from <built-in>:1:
+/Volumes/TombiPhase0B/Tombi-Decomp/port2/wasm/wasm_compat.h:6:10: fatal error: 'wasi/api.h' file not found
+    6 | #include <wasi/api.h>
+      |          ^~~~~~~~~~~~
+1 error generated.
+/Volumes/TombiPhase0B/Tombi-Decomp/port2/runtime/main0_handwritten.c:
+In file included from <built-in>:1:
+/Volumes/TombiPhase0B/Tombi-Decomp/port2/wasm/wasm_compat.h:6:10: fatal error: 'wasi/api.h' file not found
+    6 | #include <wasi/api.h>
+      |          ^~~~~~~~~~~~
+1 error generated.
+/Volumes/TombiPhase0B/Tombi-Decomp/port2/runtime/mcprop.c:
+In file included from <built-in>:1:
+/Volumes/TombiPhase0B/Tombi-Decomp/port2/wasm/wasm_compat.h:6:10: fatal error: 'wasi/api.h' file not found
+    6 | #include <wasi/api.h>
+      |          ^~~~~~~~~~~~
+1 error generated.
+/Volumes/TombiPhase0B/Tombi-Decomp/port2/runtime/ntsc.c:
+In file included from <built-in>:1:
+/Volumes/TombiPhase0B/Tombi-Decomp/port2/wasm/wasm_compat.h:6:10: fatal error: 'wasi/api.h' file not found
+    6 | #include <wasi/api.h>
+      |          ^~~~~~~~~~~~
+1 error generated.
+/Volumes/TombiPhase0B/Tombi-Decomp/port2/runtime/ovl.c:
+In file included from <built-in>:1:
+/Volumes/TombiPhase0B/Tombi-Decomp/port2/wasm/wasm_compat.h:6:10: fatal error: 'wasi/api.h' file not found
+    6 | #include <wasi/api.h>
+      |          ^~~~~~~~~~~~
+1 error generated.
+/Volumes/TombiPhase0B/Tombi-Decomp/port2/runtime/panel.c:
+In file included from <built-in>:1:
+/Volumes/TombiPhase0B/Tombi-Decomp/port2/wasm/wasm_compat.h:6:10: fatal error: 'wasi/api.h' file not found
+    6 | #include <wasi/api.h>
+      |          ^~~~~~~~~~~~
+1 error generated.
+/Volumes/TombiPhase0B/Tombi-Decomp/port2/runtime/panel_assets.c:
+In file included from <built-in>:1:
+/Volumes/TombiPhase0B/Tombi-Decomp/port2/wasm/wasm_compat.h:6:10: fatal error: 'wasi/api.h' file not found
+    6 | #include <wasi/api.h>
+      |          ^~~~~~~~~~~~
+1 error generated.
+/Volumes/TombiPhase0B/Tombi-Decomp/port2/runtime/panel_hud.c:
+In file included from <built-in>:1:
+/Volumes/TombiPhase0B/Tombi-Decomp/port2/wasm/wasm_compat.h:6:10: fatal error: 'wasi/api.h' file not found
+    6 | #include <wasi/api.h>
+      |          ^~~~~~~~~~~~
+1 error generated.
+/Volumes/TombiPhase0B/Tombi-Decomp/port2/runtime/subscreen_es.c:
+In file included from <built-in>:1:
+/Volumes/TombiPhase0B/Tombi-Decomp/port2/wasm/wasm_compat.h:6:10: fatal error: 'wasi/api.h' file not found
+    6 | #include <wasi/api.h>
+      |          ^~~~~~~~~~~~
+1 error generated.
+/Volumes/TombiPhase0B/Tombi-Decomp/port2/runtime/threads.c:
+In file included from <built-in>:1:
+/Volumes/TombiPhase0B/Tombi-Decomp/port2/wasm/wasm_compat.h:6:10: fatal error: 'wasi/api.h' file not found
+    6 | #include <wasi/api.h>
+      |          ^~~~~~~~~~~~
+1 error generated.
+56 compile failures

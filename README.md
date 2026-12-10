@@ -1,8 +1,10 @@
 # Tombi! PAL → Sega 32X + Mega-CD
 
-Technische Phase-0-Analyse der lokal bereitgestellten **SCES-01330 Rev. 0**. Noch keine Spielportierung und keine freigegebene Phase 1.
+Technische Phase-0-/0B-Analyse der lokal bereitgestellten **SCES-01330 Rev. 0**. Noch keine Spielportierung und keine freigegebene Vollportierung.
 
-[Phase-0-Bericht](reports/PHASE_0_REPORT.md) · [Analyseanleitung](docs/BUILD_AND_ANALYSIS.md) · [Gebietsbericht](reports/resources/RESOURCE_REPORT.md) · [Speicherbudget](docs/MEMORY_BUDGET.md) · [Quellen und Lizenzen](docs/LICENSES_AND_SOURCES.md) · [Audio-Abhängigkeiten](reports/audio/area_dependencies.csv)
+[Phase-0B-Bericht](reports/PHASE_0B_REPORT.md) · [Phase-0-Bericht](reports/PHASE_0_REPORT.md) · [Analyseanleitung](docs/BUILD_AND_ANALYSIS.md) · [Speicherbudget](docs/MEMORY_BUDGET.md) · [Quellen und Lizenzen](docs/LICENSES_AND_SOURCES.md)
+
+Phase 0B: **26/26 unabhängig gelinkte Programme byteidentisch**, Original-MIPS-Ausführung im HLE mit getrennten normalen Eingaben und 12 künstlichen Testzuständen; nativer ARM64-Portbuild blockiert. **227 WMD-Blöcke in drei Layouts bytegenau rückgewandelt**, 134 Ladegruppen/329 synthetische Sichtzellen und 11 Offline-Vergleichsansichten. Die großen Geometrieabschnitte überschreiten weiterhin 32–64 KiB einschließlich Prefetch und Verwaltung. Eingereichte GP0-Polygone sind keine nach Verdeckung sichtbaren Polygone. [Laufzeit](reports/runtime/RUNTIME_REPORT.md) · [Geometrie](reports/geometry/GEOMETRY_REPORT.md) · [Streaming](reports/streaming/STREAMING_REPORT.md).
 
 Gemessen beziehungsweise aus validierten Strukturen berechnet: 2.287 Discdateien, 20 Gebietsverzeichnisse, 816 erfolgreich entpackte GAM-Container und 17.199 Laderessourcen über neun gespeicherte Varianten. `AREA06` enthält die größte erfasste Geometriegruppe: 6.910 Polygone bei 327.132 WMD-Bytes. Dateibestand, expandierter Container und gleichzeitig belegter Laufzeitspeicher werden getrennt ausgewiesen.
 
@@ -10,7 +12,7 @@ Vorläufiger Versuchsfavorit ist ein **maximal 4-MiB-Modul mit echtem Mega-CD** 
 
 ## Lokal ausführen
 
-Python 3.10+ und Git; optional Make. Keine Python-Pakete erforderlich.
+Python 3.10+ und Git; optional Make. Statische Werkzeuge und Tests benötigen keine Python-Pakete. Die isolierte HLE-/Matching-Referenz hat eigene fixierte Voraussetzungen: [Referenzanleitung](reports/runtime/RUNTIME_REPORT.md).
 
 ```sh
 python3 tools/analyze_disc.py original/TOMBI.CUE --out reports/disc --extract generated/disc
@@ -21,6 +23,16 @@ python3 tools/analyze_transitions.py generated/disc
 make test
 make analyze
 ```
+
+Phase 0B verwendet die vorhandene Extraktion und Metadaten weiter:
+
+```sh
+make phase0b-static PHASE0B_PRIVATE=/absoluter/pfad/ausserhalb/des/repos/frischer-lauf
+make test
+python3 tools/verify_phase0b.py --geometry-private /Volumes/Privat/Projects/tombi-phase0b-private/geometry-v2
+```
+
+`phase0b-static` erzeugt Konverter-, Streaming- und Viewer-Ergebnisse. Geometrie und Bilder verlangen frische externe Pfade. `phase0b-verify` prüft zusätzlich die lokal erhaltenen Referenzbuilds und Traces; dazu `GEOMETRY_OUT` auf den tatsächlich geprüften Lauf setzen. Aktuell erzeugte Vergleichsbilder: [lokaler Viewer](/Volumes/Privat/Projects/tombi-phase0b-private/viewer-v2/index.html). Die synthetische Fahrt wird nicht als Gameplaypfad ausgegeben.
 
 Extraktion verweigert das Überschreiben bereits vorhandener Ressourcendateien. Für Wiederholung `--extract generated/disc-rerun` und die passenden Folgepfade verwenden. ISO, BIN und extrahierte Eingaben: [BUILD_AND_ANALYSIS.md](docs/BUILD_AND_ANALYSIS.md). Referenzklone sind für den Quellen-Audit erforderlich, nicht für die eigenen Disc-/Ressourcenparser.
 
@@ -33,6 +45,8 @@ Extraktion verweigert das Überschreiben bereits vorhandener Ressourcendateien. 
 | Ziele und Nachweisarten | [PROJECT_GOALS](docs/PROJECT_GOALS.md) |
 | Decompilation, Revisionen, Plattformgrenzen | [SOURCE_ANALYSIS](docs/SOURCE_ANALYSIS.md) |
 | Disc-/Ressourcenformate und Abdeckung | [ORIGINAL_DATA_FORMATS](docs/ORIGINAL_DATA_FORMATS.md) |
+| Verlustfreier Konverter, Sichtzellen und Offlinevergleich | [GEOMETRY_FORMAT](docs/GEOMETRY_FORMAT.md) · [GEOMETRY_VIEWER](docs/GEOMETRY_VIEWER.md) |
+| Chunking, Freigabe, Prefetch und Audio-/Disc-Konflikte | [RESOURCE_STREAMING](docs/RESOURCE_STREAMING.md) |
 | Rendering A–D | [RENDERING_ANALYSIS](docs/RENDERING_ANALYSIS.md) |
 | Modul+CD gegenüber CD-only, Busse und DMA | [HARDWARE_ARCHITECTURE](docs/HARDWARE_ARCHITECTURE.md) |
 | Getrennte RAM-Pools, statische Extreme und Zielbudgets | [MEMORY_BUDGET](docs/MEMORY_BUDGET.md) |
@@ -48,4 +62,4 @@ Extraktion verweigert das Überschreiben bereits vorhandener Ressourcendateien. 
 - `src/`: reservierter Platz für spätere freigegebene Zielimplementierung.
 - `original/`, `generated/`, `reference/`: ignorierte lokale Eingaben, Extraktionen und Quellreferenzen.
 
-Leere CSV-Felder/JSON `null` stehen für unbekannte Größen. Berichte unterscheiden **gemessen**, **berechnet**, **geschätzt** und **unbekannt**. Erfolgreiches Parsen ist kein Nachweis für 25 FPS oder vollständige Spielbarkeit. Die unabhängige Matching- und Zielhardwareprüfung ist noch ausstehend.
+Leere CSV-Felder/JSON `null` stehen für unbekannte Größen. Berichte unterscheiden **gemessen**, **berechnet**, **simuliert**, **geschätzt** und **unbekannt**. Erfolgreiches Parsen und bytegleiches MIPS-Linken sind kein Nachweis für 25 FPS oder vollständige Spielbarkeit. Native Referenzausführung, vollständige Ressourcen-Liveness und Zielhardwareprüfung bleiben offen.

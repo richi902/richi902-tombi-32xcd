@@ -1,0 +1,5722 @@
+{
+  "all_layouts_byte_identical_roundtrip": true,
+  "blocks": 227,
+  "cell_policy": {
+    "all_depths": true,
+    "dynamic_policy": "all_unique_stored_banks_resident_upper_bound",
+    "neighbor_prefetch": "both_adjacent_camera_cells",
+    "occlusion_culling": false,
+    "projection": "synthetic_x_slab_orthographic_not_game_camera",
+    "step_source_units": 512,
+    "window_source_units": 1024
+  },
+  "evidence": "berechnet_from_measured_source_bytes_and_simulated_cells",
+  "groups": [
+    {
+      "area": "AREA00",
+      "cell_count": 7,
+      "cells_working_set_bytes": {
+        "max": 239453,
+        "median": 212132.0,
+        "min": 143541,
+        "n": 7,
+        "p90": 232436.0,
+        "p95": 235944.5,
+        "p99": 238751.3
+      },
+      "dynamic_bank_bytes": 62488,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 1,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 245740
+        },
+        "indexed": {
+          "bytes": 228812
+        },
+        "packed": {
+          "bytes": 216699
+        }
+      },
+      "runtime_section_candidate": 0,
+      "selected_for_viewer": true,
+      "source_bytes": 260768,
+      "source_static_bytes": 186644,
+      "static_only_cell_bytes": {
+        "max": 176965,
+        "median": 149644.0,
+        "min": 81053,
+        "n": 7,
+        "p90": 169948.0,
+        "p95": 173456.5,
+        "p99": 176263.3
+      },
+      "static_polygons": 3721
+    },
+    {
+      "area": "AREA00",
+      "cell_count": 7,
+      "cells_working_set_bytes": {
+        "max": 239453,
+        "median": 212132.0,
+        "min": 143541,
+        "n": 7,
+        "p90": 232436.0,
+        "p95": 235944.5,
+        "p99": 238751.3
+      },
+      "dynamic_bank_bytes": 62488,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 2,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 245740
+        },
+        "indexed": {
+          "bytes": 228812
+        },
+        "packed": {
+          "bytes": 216699
+        }
+      },
+      "runtime_section_candidate": 1,
+      "selected_for_viewer": true,
+      "source_bytes": 260768,
+      "source_static_bytes": 186644,
+      "static_only_cell_bytes": {
+        "max": 176965,
+        "median": 149644.0,
+        "min": 81053,
+        "n": 7,
+        "p90": 169948.0,
+        "p95": 173456.5,
+        "p99": 176263.3
+      },
+      "static_polygons": 3721
+    },
+    {
+      "area": "AREA00",
+      "cell_count": 7,
+      "cells_working_set_bytes": {
+        "max": 239453,
+        "median": 212132.0,
+        "min": 143541,
+        "n": 7,
+        "p90": 232436.0,
+        "p95": 235944.5,
+        "p99": 238751.3
+      },
+      "dynamic_bank_bytes": 62488,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 3,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 245740
+        },
+        "indexed": {
+          "bytes": 228812
+        },
+        "packed": {
+          "bytes": 216699
+        }
+      },
+      "runtime_section_candidate": 2,
+      "selected_for_viewer": true,
+      "source_bytes": 260768,
+      "source_static_bytes": 186644,
+      "static_only_cell_bytes": {
+        "max": 176965,
+        "median": 149644.0,
+        "min": 81053,
+        "n": 7,
+        "p90": 169948.0,
+        "p95": 173456.5,
+        "p99": 176263.3
+      },
+      "static_polygons": 3721
+    },
+    {
+      "area": "AREA00",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 5510,
+        "median": 5510.0,
+        "min": 5510,
+        "n": 1,
+        "p90": 5510.0,
+        "p95": 5510.0,
+        "p99": 5510.0
+      },
+      "dynamic_bank_bytes": 5476,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 4,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 0
+        },
+        "indexed": {
+          "bytes": 0
+        },
+        "packed": {
+          "bytes": 0
+        }
+      },
+      "runtime_section_candidate": 3,
+      "selected_for_viewer": false,
+      "source_bytes": 0,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA00",
+      "cell_count": 3,
+      "cells_working_set_bytes": {
+        "max": 94162,
+        "median": 94162.0,
+        "min": 94162,
+        "n": 3,
+        "p90": 94162.0,
+        "p95": 94162.0,
+        "p99": 94162.0
+      },
+      "dynamic_bank_bytes": 38276,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 5,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 88222
+        },
+        "indexed": {
+          "bytes": 88574
+        },
+        "packed": {
+          "bytes": 83544
+        }
+      },
+      "runtime_section_candidate": 4,
+      "selected_for_viewer": false,
+      "source_bytes": 143880,
+      "source_static_bytes": 59776,
+      "static_only_cell_bytes": {
+        "max": 55886,
+        "median": 55886.0,
+        "min": 55886,
+        "n": 3,
+        "p90": 55886.0,
+        "p95": 55886.0,
+        "p99": 55886.0
+      },
+      "static_polygons": 1214
+    },
+    {
+      "area": "AREA00",
+      "cell_count": 2,
+      "cells_working_set_bytes": {
+        "max": 67520,
+        "median": 67520.0,
+        "min": 67520,
+        "n": 2,
+        "p90": 67520.0,
+        "p95": 67520.0,
+        "p99": 67520.0
+      },
+      "dynamic_bank_bytes": 15668,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 6,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 65638
+        },
+        "indexed": {
+          "bytes": 59228
+        },
+        "packed": {
+          "bytes": 56424
+        }
+      },
+      "runtime_section_candidate": 5,
+      "selected_for_viewer": false,
+      "source_bytes": 75424,
+      "source_static_bytes": 59464,
+      "static_only_cell_bytes": {
+        "max": 51852,
+        "median": 51852.0,
+        "min": 51852,
+        "n": 2,
+        "p90": 51852.0,
+        "p95": 51852.0,
+        "p99": 51852.0
+      },
+      "static_polygons": 1225
+    },
+    {
+      "area": "AREA01",
+      "cell_count": 9,
+      "cells_working_set_bytes": {
+        "max": 129886,
+        "median": 98422.0,
+        "min": 49230,
+        "n": 9,
+        "p90": 118658.0,
+        "p95": 124272.0,
+        "p99": 128763.2
+      },
+      "dynamic_bank_bytes": 17167,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 1,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 150032
+        },
+        "indexed": {
+          "bytes": 122970
+        },
+        "packed": {
+          "bytes": 116274
+        }
+      },
+      "runtime_section_candidate": 0,
+      "selected_for_viewer": false,
+      "source_bytes": 154908,
+      "source_static_bytes": 134052,
+      "static_only_cell_bytes": {
+        "max": 112719,
+        "median": 81255.0,
+        "min": 32063,
+        "n": 9,
+        "p90": 101491.0,
+        "p95": 107105.0,
+        "p99": 111596.2
+      },
+      "static_polygons": 2736
+    },
+    {
+      "area": "AREA01",
+      "cell_count": 9,
+      "cells_working_set_bytes": {
+        "max": 129886,
+        "median": 98422.0,
+        "min": 49230,
+        "n": 9,
+        "p90": 118658.0,
+        "p95": 124272.0,
+        "p99": 128763.2
+      },
+      "dynamic_bank_bytes": 17167,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 2,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 150032
+        },
+        "indexed": {
+          "bytes": 122970
+        },
+        "packed": {
+          "bytes": 116274
+        }
+      },
+      "runtime_section_candidate": 1,
+      "selected_for_viewer": false,
+      "source_bytes": 154908,
+      "source_static_bytes": 134052,
+      "static_only_cell_bytes": {
+        "max": 112719,
+        "median": 81255.0,
+        "min": 32063,
+        "n": 9,
+        "p90": 101491.0,
+        "p95": 107105.0,
+        "p99": 111596.2
+      },
+      "static_polygons": 2736
+    },
+    {
+      "area": "AREA01",
+      "cell_count": 4,
+      "cells_working_set_bytes": {
+        "max": 121393,
+        "median": 121393.0,
+        "min": 121393,
+        "n": 4,
+        "p90": 121393.0,
+        "p95": 121393.0,
+        "p99": 121393.0
+      },
+      "dynamic_bank_bytes": 30844,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 3,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 128636
+        },
+        "indexed": {
+          "bytes": 112102
+        },
+        "packed": {
+          "bytes": 105770
+        }
+      },
+      "runtime_section_candidate": 2,
+      "selected_for_viewer": false,
+      "source_bytes": 149944,
+      "source_static_bytes": 112376,
+      "static_only_cell_bytes": {
+        "max": 90549,
+        "median": 90549.0,
+        "min": 90549,
+        "n": 4,
+        "p90": 90549.0,
+        "p95": 90549.0,
+        "p99": 90549.0
+      },
+      "static_polygons": 2507
+    },
+    {
+      "area": "AREA01",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 159431,
+        "median": 159431.0,
+        "min": 159431,
+        "n": 1,
+        "p90": 159431.0,
+        "p95": 159431.0,
+        "p99": 159431.0
+      },
+      "dynamic_bank_bytes": 19365,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 4,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 183336
+        },
+        "indexed": {
+          "bytes": 150550
+        },
+        "packed": {
+          "bytes": 142412
+        }
+      },
+      "runtime_section_candidate": 3,
+      "selected_for_viewer": false,
+      "source_bytes": 191116,
+      "source_static_bytes": 167820,
+      "static_only_cell_bytes": {
+        "max": 140066,
+        "median": 140066.0,
+        "min": 140066,
+        "n": 1,
+        "p90": 140066.0,
+        "p95": 140066.0,
+        "p99": 140066.0
+      },
+      "static_polygons": 3398
+    },
+    {
+      "area": "AREA01",
+      "cell_count": 6,
+      "cells_working_set_bytes": {
+        "max": 112692,
+        "median": 105910.5,
+        "min": 88333,
+        "n": 6,
+        "p90": 112692.0,
+        "p95": 112692.0,
+        "p99": 112692.0
+      },
+      "dynamic_bank_bytes": 22940,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 5,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 128858
+        },
+        "indexed": {
+          "bytes": 99910
+        },
+        "packed": {
+          "bytes": 93865
+        }
+      },
+      "runtime_section_candidate": 4,
+      "selected_for_viewer": false,
+      "source_bytes": 137680,
+      "source_static_bytes": 113092,
+      "static_only_cell_bytes": {
+        "max": 89752,
+        "median": 82970.5,
+        "min": 65393,
+        "n": 6,
+        "p90": 89752.0,
+        "p95": 89752.0,
+        "p99": 89752.0
+      },
+      "static_polygons": 2364
+    },
+    {
+      "area": "AREA02",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 536,
+        "median": 536.0,
+        "min": 536,
+        "n": 1,
+        "p90": 536.0,
+        "p95": 536.0,
+        "p99": 536.0
+      },
+      "dynamic_bank_bytes": 502,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 1,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 0
+        },
+        "indexed": {
+          "bytes": 0
+        },
+        "packed": {
+          "bytes": 0
+        }
+      },
+      "runtime_section_candidate": 0,
+      "selected_for_viewer": false,
+      "source_bytes": 0,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA02",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 3395,
+        "median": 3395.0,
+        "min": 3395,
+        "n": 1,
+        "p90": 3395.0,
+        "p95": 3395.0,
+        "p99": 3395.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 2,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 3162
+        },
+        "indexed": {
+          "bytes": 3174
+        },
+        "packed": {
+          "bytes": 2859
+        }
+      },
+      "runtime_section_candidate": 1,
+      "selected_for_viewer": false,
+      "source_bytes": 4028,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA02",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 3395,
+        "median": 3395.0,
+        "min": 3395,
+        "n": 1,
+        "p90": 3395.0,
+        "p95": 3395.0,
+        "p99": 3395.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 3,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 3162
+        },
+        "indexed": {
+          "bytes": 3174
+        },
+        "packed": {
+          "bytes": 2859
+        }
+      },
+      "runtime_section_candidate": 2,
+      "selected_for_viewer": false,
+      "source_bytes": 4028,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA02",
+      "cell_count": 4,
+      "cells_working_set_bytes": {
+        "max": 107776,
+        "median": 107776.0,
+        "min": 107776,
+        "n": 4,
+        "p90": 107776.0,
+        "p95": 107776.0,
+        "p99": 107776.0
+      },
+      "dynamic_bank_bytes": 2451,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 4,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 122298
+        },
+        "indexed": {
+          "bytes": 99128
+        },
+        "packed": {
+          "bytes": 92815
+        }
+      },
+      "runtime_section_candidate": 3,
+      "selected_for_viewer": false,
+      "source_bytes": 126216,
+      "source_static_bytes": 123384,
+      "static_only_cell_bytes": {
+        "max": 105325,
+        "median": 105325.0,
+        "min": 105325,
+        "n": 4,
+        "p90": 105325.0,
+        "p95": 105325.0,
+        "p99": 105325.0
+      },
+      "static_polygons": 2675
+    },
+    {
+      "area": "AREA02",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 6175,
+        "median": 6175.0,
+        "min": 6175,
+        "n": 1,
+        "p90": 6175.0,
+        "p95": 6175.0,
+        "p99": 6175.0
+      },
+      "dynamic_bank_bytes": 6141,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 5,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 6074
+        },
+        "indexed": {
+          "bytes": 6134
+        },
+        "packed": {
+          "bytes": 5639
+        }
+      },
+      "runtime_section_candidate": 4,
+      "selected_for_viewer": false,
+      "source_bytes": 7276,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA02",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 9748,
+        "median": 9748.0,
+        "min": 9748,
+        "n": 1,
+        "p90": 9748.0,
+        "p95": 9748.0,
+        "p99": 9748.0
+      },
+      "dynamic_bank_bytes": 9714,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 6,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 9868
+        },
+        "indexed": {
+          "bytes": 10222
+        },
+        "packed": {
+          "bytes": 9212
+        }
+      },
+      "runtime_section_candidate": 5,
+      "selected_for_viewer": false,
+      "source_bytes": 14144,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA03",
+      "cell_count": 9,
+      "cells_working_set_bytes": {
+        "max": 201312,
+        "median": 146195.0,
+        "min": 79324,
+        "n": 9,
+        "p90": 189506.4,
+        "p95": 195409.19999999998,
+        "p99": 200131.44
+      },
+      "dynamic_bank_bytes": 13324,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 1,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 219986
+        },
+        "indexed": {
+          "bytes": 187856
+        },
+        "packed": {
+          "bytes": 179284
+        }
+      },
+      "runtime_section_candidate": 0,
+      "selected_for_viewer": false,
+      "source_bytes": 249800,
+      "source_static_bytes": 235896,
+      "static_only_cell_bytes": {
+        "max": 187988,
+        "median": 132871.0,
+        "min": 66000,
+        "n": 9,
+        "p90": 176182.4,
+        "p95": 182085.19999999998,
+        "p99": 186807.44
+      },
+      "static_polygons": 5062
+    },
+    {
+      "area": "AREA03",
+      "cell_count": 7,
+      "cells_working_set_bytes": {
+        "max": 158920,
+        "median": 136459.0,
+        "min": 72037,
+        "n": 7,
+        "p90": 158327.2,
+        "p95": 158623.6,
+        "p99": 158860.72
+      },
+      "dynamic_bank_bytes": 7298,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 2,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 169212
+        },
+        "indexed": {
+          "bytes": 140918
+        },
+        "packed": {
+          "bytes": 134059
+        }
+      },
+      "runtime_section_candidate": 1,
+      "selected_for_viewer": false,
+      "source_bytes": 181744,
+      "source_static_bytes": 176916,
+      "static_only_cell_bytes": {
+        "max": 151622,
+        "median": 129161.0,
+        "min": 64739,
+        "n": 7,
+        "p90": 151029.2,
+        "p95": 151325.6,
+        "p99": 151562.72
+      },
+      "static_polygons": 3768
+    },
+    {
+      "area": "AREA03",
+      "cell_count": 6,
+      "cells_working_set_bytes": {
+        "max": 152206,
+        "median": 135665.5,
+        "min": 109148,
+        "n": 6,
+        "p90": 152206.0,
+        "p95": 152206.0,
+        "p99": 152206.0
+      },
+      "dynamic_bank_bytes": 27919,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 3,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 151348
+        },
+        "indexed": {
+          "bytes": 141688
+        },
+        "packed": {
+          "bytes": 133922
+        }
+      },
+      "runtime_section_candidate": 2,
+      "selected_for_viewer": false,
+      "source_bytes": 165280,
+      "source_static_bytes": 130100,
+      "static_only_cell_bytes": {
+        "max": 124287,
+        "median": 107746.5,
+        "min": 81229,
+        "n": 6,
+        "p90": 124287.0,
+        "p95": 124287.0,
+        "p99": 124287.0
+      },
+      "static_polygons": 2817
+    },
+    {
+      "area": "AREA03",
+      "cell_count": 3,
+      "cells_working_set_bytes": {
+        "max": 77527,
+        "median": 77527.0,
+        "min": 77527,
+        "n": 3,
+        "p90": 77527.0,
+        "p95": 77527.0,
+        "p99": 77527.0
+      },
+      "dynamic_bank_bytes": 13324,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 4,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 79236
+        },
+        "indexed": {
+          "bytes": 70918
+        },
+        "packed": {
+          "bytes": 66749
+        }
+      },
+      "runtime_section_candidate": 3,
+      "selected_for_viewer": false,
+      "source_bytes": 85180,
+      "source_static_bytes": 71276,
+      "static_only_cell_bytes": {
+        "max": 64203,
+        "median": 64203.0,
+        "min": 64203,
+        "n": 3,
+        "p90": 64203.0,
+        "p95": 64203.0,
+        "p99": 64203.0
+      },
+      "static_polygons": 1558
+    },
+    {
+      "area": "AREA03",
+      "cell_count": 9,
+      "cells_working_set_bytes": {
+        "max": 203493,
+        "median": 148376.0,
+        "min": 81505,
+        "n": 9,
+        "p90": 191687.4,
+        "p95": 197590.19999999998,
+        "p99": 202312.44
+      },
+      "dynamic_bank_bytes": 15505,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 5,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 221822
+        },
+        "indexed": {
+          "bytes": 190106
+        },
+        "packed": {
+          "bytes": 181465
+        }
+      },
+      "runtime_section_candidate": 4,
+      "selected_for_viewer": true,
+      "source_bytes": 254264,
+      "source_static_bytes": 235896,
+      "static_only_cell_bytes": {
+        "max": 187988,
+        "median": 132871.0,
+        "min": 66000,
+        "n": 9,
+        "p90": 176182.4,
+        "p95": 182085.19999999998,
+        "p99": 186807.44
+      },
+      "static_polygons": 5062
+    },
+    {
+      "area": "AREA03",
+      "cell_count": 7,
+      "cells_working_set_bytes": {
+        "max": 158918,
+        "median": 136457.0,
+        "min": 72035,
+        "n": 7,
+        "p90": 158325.2,
+        "p95": 158621.6,
+        "p99": 158858.72
+      },
+      "dynamic_bank_bytes": 7296,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 6,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 169204
+        },
+        "indexed": {
+          "bytes": 140912
+        },
+        "packed": {
+          "bytes": 134057
+        }
+      },
+      "runtime_section_candidate": 5,
+      "selected_for_viewer": false,
+      "source_bytes": 181744,
+      "source_static_bytes": 176916,
+      "static_only_cell_bytes": {
+        "max": 151622,
+        "median": 129161.0,
+        "min": 64739,
+        "n": 7,
+        "p90": 151029.2,
+        "p95": 151325.6,
+        "p99": 151562.72
+      },
+      "static_polygons": 3768
+    },
+    {
+      "area": "AREA04",
+      "cell_count": 2,
+      "cells_working_set_bytes": {
+        "max": 175240,
+        "median": 175240.0,
+        "min": 175240,
+        "n": 2,
+        "p90": 175240.0,
+        "p95": 175240.0,
+        "p99": 175240.0
+      },
+      "dynamic_bank_bytes": 23652,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 1,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 210640
+        },
+        "indexed": {
+          "bytes": 162762
+        },
+        "packed": {
+          "bytes": 154627
+        }
+      },
+      "runtime_section_candidate": 0,
+      "selected_for_viewer": false,
+      "source_bytes": 212708,
+      "source_static_bytes": 182236,
+      "static_only_cell_bytes": {
+        "max": 151588,
+        "median": 151588.0,
+        "min": 151588,
+        "n": 2,
+        "p90": 151588.0,
+        "p95": 151588.0,
+        "p99": 151588.0
+      },
+      "static_polygons": 3726
+    },
+    {
+      "area": "AREA04",
+      "cell_count": 2,
+      "cells_working_set_bytes": {
+        "max": 175240,
+        "median": 175240.0,
+        "min": 175240,
+        "n": 2,
+        "p90": 175240.0,
+        "p95": 175240.0,
+        "p99": 175240.0
+      },
+      "dynamic_bank_bytes": 23652,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 2,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 210640
+        },
+        "indexed": {
+          "bytes": 162762
+        },
+        "packed": {
+          "bytes": 154627
+        }
+      },
+      "runtime_section_candidate": 1,
+      "selected_for_viewer": false,
+      "source_bytes": 212708,
+      "source_static_bytes": 182236,
+      "static_only_cell_bytes": {
+        "max": 151588,
+        "median": 151588.0,
+        "min": 151588,
+        "n": 2,
+        "p90": 151588.0,
+        "p95": 151588.0,
+        "p99": 151588.0
+      },
+      "static_polygons": 3726
+    },
+    {
+      "area": "AREA04",
+      "cell_count": 2,
+      "cells_working_set_bytes": {
+        "max": 169888,
+        "median": 169888.0,
+        "min": 169888,
+        "n": 2,
+        "p90": 169888.0,
+        "p95": 169888.0,
+        "p99": 169888.0
+      },
+      "dynamic_bank_bytes": 23652,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 3,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 202980
+        },
+        "indexed": {
+          "bytes": 157642
+        },
+        "packed": {
+          "bytes": 149859
+        }
+      },
+      "runtime_section_candidate": 2,
+      "selected_for_viewer": false,
+      "source_bytes": 203956,
+      "source_static_bytes": 173484,
+      "static_only_cell_bytes": {
+        "max": 146236,
+        "median": 146236.0,
+        "min": 146236,
+        "n": 2,
+        "p90": 146236.0,
+        "p95": 146236.0,
+        "p99": 146236.0
+      },
+      "static_polygons": 3560
+    },
+    {
+      "area": "AREA04",
+      "cell_count": 2,
+      "cells_working_set_bytes": {
+        "max": 169888,
+        "median": 169888.0,
+        "min": 169888,
+        "n": 2,
+        "p90": 169888.0,
+        "p95": 169888.0,
+        "p99": 169888.0
+      },
+      "dynamic_bank_bytes": 23652,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 4,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 202980
+        },
+        "indexed": {
+          "bytes": 157642
+        },
+        "packed": {
+          "bytes": 149859
+        }
+      },
+      "runtime_section_candidate": 3,
+      "selected_for_viewer": false,
+      "source_bytes": 203956,
+      "source_static_bytes": 173484,
+      "static_only_cell_bytes": {
+        "max": 146236,
+        "median": 146236.0,
+        "min": 146236,
+        "n": 2,
+        "p90": 146236.0,
+        "p95": 146236.0,
+        "p99": 146236.0
+      },
+      "static_polygons": 3560
+    },
+    {
+      "area": "AREA04",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 14135,
+        "median": 14135.0,
+        "min": 14135,
+        "n": 1,
+        "p90": 14135.0,
+        "p95": 14135.0,
+        "p99": 14135.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 5,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 12422
+        },
+        "indexed": {
+          "bytes": 10100
+        },
+        "packed": {
+          "bytes": 9488
+        }
+      },
+      "runtime_section_candidate": 4,
+      "selected_for_viewer": false,
+      "source_bytes": 13184,
+      "source_static_bytes": 13184,
+      "static_only_cell_bytes": {
+        "max": 10774,
+        "median": 10774.0,
+        "min": 10774,
+        "n": 1,
+        "p90": 10774.0,
+        "p95": 10774.0,
+        "p99": 10774.0
+      },
+      "static_polygons": 305
+    },
+    {
+      "area": "AREA04",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 9653,
+        "median": 9653.0,
+        "min": 9653,
+        "n": 1,
+        "p90": 9653.0,
+        "p95": 9653.0,
+        "p99": 9653.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 6,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 7930
+        },
+        "indexed": {
+          "bytes": 5898
+        },
+        "packed": {
+          "bytes": 5542
+        }
+      },
+      "runtime_section_candidate": 5,
+      "selected_for_viewer": true,
+      "source_bytes": 7152,
+      "source_static_bytes": 7152,
+      "static_only_cell_bytes": {
+        "max": 6292,
+        "median": 6292.0,
+        "min": 6292,
+        "n": 1,
+        "p90": 6292.0,
+        "p95": 6292.0,
+        "p99": 6292.0
+      },
+      "static_polygons": 171
+    },
+    {
+      "area": "AREA04",
+      "cell_count": 2,
+      "cells_working_set_bytes": {
+        "max": 22402,
+        "median": 22402.0,
+        "min": 22402,
+        "n": 2,
+        "p90": 22402.0,
+        "p95": 22402.0,
+        "p99": 22402.0
+      },
+      "dynamic_bank_bytes": 4880,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 7,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 19660
+        },
+        "indexed": {
+          "bytes": 17664
+        },
+        "packed": {
+          "bytes": 16307
+        }
+      },
+      "runtime_section_candidate": 6,
+      "selected_for_viewer": false,
+      "source_bytes": 23588,
+      "source_static_bytes": 21316,
+      "static_only_cell_bytes": {
+        "max": 17522,
+        "median": 17522.0,
+        "min": 17522,
+        "n": 2,
+        "p90": 17522.0,
+        "p95": 17522.0,
+        "p99": 17522.0
+      },
+      "static_polygons": 493
+    },
+    {
+      "area": "AREA04",
+      "cell_count": 2,
+      "cells_working_set_bytes": {
+        "max": 25566,
+        "median": 25566.0,
+        "min": 25566,
+        "n": 2,
+        "p90": 25566.0,
+        "p95": 25566.0,
+        "p99": 25566.0
+      },
+      "dynamic_bank_bytes": 5718,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 8,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 23754
+        },
+        "indexed": {
+          "bytes": 20662
+        },
+        "packed": {
+          "bytes": 19135
+        }
+      },
+      "runtime_section_candidate": 7,
+      "selected_for_viewer": false,
+      "source_bytes": 27740,
+      "source_static_bytes": 24172,
+      "static_only_cell_bytes": {
+        "max": 19848,
+        "median": 19848.0,
+        "min": 19848,
+        "n": 2,
+        "p90": 19848.0,
+        "p95": 19848.0,
+        "p99": 19848.0
+      },
+      "static_polygons": 547
+    },
+    {
+      "area": "AREA04",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 16222,
+        "median": 16222.0,
+        "min": 16222,
+        "n": 1,
+        "p90": 16222.0,
+        "p95": 16222.0,
+        "p99": 16222.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 9,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 14418
+        },
+        "indexed": {
+          "bytes": 11954
+        },
+        "packed": {
+          "bytes": 11259
+        }
+      },
+      "runtime_section_candidate": 8,
+      "selected_for_viewer": false,
+      "source_bytes": 16036,
+      "source_static_bytes": 16036,
+      "static_only_cell_bytes": {
+        "max": 12861,
+        "median": 12861.0,
+        "min": 12861,
+        "n": 1,
+        "p90": 12861.0,
+        "p95": 12861.0,
+        "p99": 12861.0
+      },
+      "static_polygons": 384
+    },
+    {
+      "area": "AREA04",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 16493,
+        "median": 16493.0,
+        "min": 16493,
+        "n": 1,
+        "p90": 16493.0,
+        "p95": 16493.0,
+        "p99": 16493.0
+      },
+      "dynamic_bank_bytes": 7905,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 10,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 15788
+        },
+        "indexed": {
+          "bytes": 13030
+        },
+        "packed": {
+          "bytes": 12106
+        }
+      },
+      "runtime_section_candidate": 9,
+      "selected_for_viewer": false,
+      "source_bytes": 16076,
+      "source_static_bytes": 10464,
+      "static_only_cell_bytes": {
+        "max": 8588,
+        "median": 8588.0,
+        "min": 8588,
+        "n": 1,
+        "p90": 8588.0,
+        "p95": 8588.0,
+        "p99": 8588.0
+      },
+      "static_polygons": 240
+    },
+    {
+      "area": "AREA04",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 14404,
+        "median": 14404.0,
+        "min": 14404,
+        "n": 1,
+        "p90": 14404.0,
+        "p95": 14404.0,
+        "p99": 14404.0
+      },
+      "dynamic_bank_bytes": 6720,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 11,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 13116
+        },
+        "indexed": {
+          "bytes": 10772
+        },
+        "packed": {
+          "bytes": 10125
+        }
+      },
+      "runtime_section_candidate": 10,
+      "selected_for_viewer": false,
+      "source_bytes": 13524,
+      "source_static_bytes": 9204,
+      "static_only_cell_bytes": {
+        "max": 7684,
+        "median": 7684.0,
+        "min": 7684,
+        "n": 1,
+        "p90": 7684.0,
+        "p95": 7684.0,
+        "p99": 7684.0
+      },
+      "static_polygons": 213
+    },
+    {
+      "area": "AREA04",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 18107,
+        "median": 18107.0,
+        "min": 18107,
+        "n": 1,
+        "p90": 18107.0,
+        "p95": 18107.0,
+        "p99": 18107.0
+      },
+      "dynamic_bank_bytes": 6720,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 12,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 17630
+        },
+        "indexed": {
+          "bytes": 14324
+        },
+        "packed": {
+          "bytes": 13480
+        }
+      },
+      "runtime_section_candidate": 11,
+      "selected_for_viewer": false,
+      "source_bytes": 18040,
+      "source_static_bytes": 13720,
+      "static_only_cell_bytes": {
+        "max": 11387,
+        "median": 11387.0,
+        "min": 11387,
+        "n": 1,
+        "p90": 11387.0,
+        "p95": 11387.0,
+        "p99": 11387.0
+      },
+      "static_polygons": 300
+    },
+    {
+      "area": "AREA04",
+      "cell_count": 2,
+      "cells_working_set_bytes": {
+        "max": 17695,
+        "median": 17695.0,
+        "min": 17695,
+        "n": 2,
+        "p90": 17695.0,
+        "p95": 17695.0,
+        "p99": 17695.0
+      },
+      "dynamic_bank_bytes": 4898,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 13,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 16684
+        },
+        "indexed": {
+          "bytes": 13126
+        },
+        "packed": {
+          "bytes": 12230
+        }
+      },
+      "runtime_section_candidate": 12,
+      "selected_for_viewer": false,
+      "source_bytes": 17180,
+      "source_static_bytes": 15180,
+      "static_only_cell_bytes": {
+        "max": 12797,
+        "median": 12797.0,
+        "min": 12797,
+        "n": 2,
+        "p90": 12797.0,
+        "p95": 12797.0,
+        "p99": 12797.0
+      },
+      "static_polygons": 362
+    },
+    {
+      "area": "AREA04",
+      "cell_count": 2,
+      "cells_working_set_bytes": {
+        "max": 16651,
+        "median": 16651.0,
+        "min": 16651,
+        "n": 2,
+        "p90": 16651.0,
+        "p95": 16651.0,
+        "p99": 16651.0
+      },
+      "dynamic_bank_bytes": 5224,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 14,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 15554
+        },
+        "indexed": {
+          "bytes": 12064
+        },
+        "packed": {
+          "bytes": 11215
+        }
+      },
+      "runtime_section_candidate": 13,
+      "selected_for_viewer": false,
+      "source_bytes": 16904,
+      "source_static_bytes": 14136,
+      "static_only_cell_bytes": {
+        "max": 11427,
+        "median": 11427.0,
+        "min": 11427,
+        "n": 2,
+        "p90": 11427.0,
+        "p95": 11427.0,
+        "p99": 11427.0
+      },
+      "static_polygons": 325
+    },
+    {
+      "area": "AREA04",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 11345,
+        "median": 11345.0,
+        "min": 11345,
+        "n": 1,
+        "p90": 11345.0,
+        "p95": 11345.0,
+        "p99": 11345.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 15,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 9322
+        },
+        "indexed": {
+          "bytes": 7514
+        },
+        "packed": {
+          "bytes": 7058
+        }
+      },
+      "runtime_section_candidate": 14,
+      "selected_for_viewer": false,
+      "source_bytes": 9480,
+      "source_static_bytes": 9480,
+      "static_only_cell_bytes": {
+        "max": 7984,
+        "median": 7984.0,
+        "min": 7984,
+        "n": 1,
+        "p90": 7984.0,
+        "p95": 7984.0,
+        "p99": 7984.0
+      },
+      "static_polygons": 215
+    },
+    {
+      "area": "AREA04",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 9725,
+        "median": 9725.0,
+        "min": 9725,
+        "n": 1,
+        "p90": 9725.0,
+        "p95": 9725.0,
+        "p99": 9725.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 16,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 8002
+        },
+        "indexed": {
+          "bytes": 5970
+        },
+        "packed": {
+          "bytes": 5614
+        }
+      },
+      "runtime_section_candidate": 15,
+      "selected_for_viewer": false,
+      "source_bytes": 7152,
+      "source_static_bytes": 7152,
+      "static_only_cell_bytes": {
+        "max": 6364,
+        "median": 6364.0,
+        "min": 6364,
+        "n": 1,
+        "p90": 6364.0,
+        "p95": 6364.0,
+        "p99": 6364.0
+      },
+      "static_polygons": 171
+    },
+    {
+      "area": "AREA04",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 13867,
+        "median": 13867.0,
+        "min": 13867,
+        "n": 1,
+        "p90": 13867.0,
+        "p95": 13867.0,
+        "p99": 13867.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 17,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 12162
+        },
+        "indexed": {
+          "bytes": 9832
+        },
+        "packed": {
+          "bytes": 9220
+        }
+      },
+      "runtime_section_candidate": 16,
+      "selected_for_viewer": false,
+      "source_bytes": 13168,
+      "source_static_bytes": 13168,
+      "static_only_cell_bytes": {
+        "max": 10506,
+        "median": 10506.0,
+        "min": 10506,
+        "n": 1,
+        "p90": 10506.0,
+        "p95": 10506.0,
+        "p99": 10506.0
+      },
+      "static_polygons": 305
+    },
+    {
+      "area": "AREA04",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 9697,
+        "median": 9697.0,
+        "min": 9697,
+        "n": 1,
+        "p90": 9697.0,
+        "p95": 9697.0,
+        "p99": 9697.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 18,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 7974
+        },
+        "indexed": {
+          "bytes": 5942
+        },
+        "packed": {
+          "bytes": 5586
+        }
+      },
+      "runtime_section_candidate": 17,
+      "selected_for_viewer": false,
+      "source_bytes": 7152,
+      "source_static_bytes": 7152,
+      "static_only_cell_bytes": {
+        "max": 6336,
+        "median": 6336.0,
+        "min": 6336,
+        "n": 1,
+        "p90": 6336.0,
+        "p95": 6336.0,
+        "p99": 6336.0
+      },
+      "static_polygons": 171
+    },
+    {
+      "area": "AREA04",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 9753,
+        "median": 9753.0,
+        "min": 9753,
+        "n": 1,
+        "p90": 9753.0,
+        "p95": 9753.0,
+        "p99": 9753.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 19,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 8030
+        },
+        "indexed": {
+          "bytes": 5998
+        },
+        "packed": {
+          "bytes": 5642
+        }
+      },
+      "runtime_section_candidate": 18,
+      "selected_for_viewer": false,
+      "source_bytes": 7152,
+      "source_static_bytes": 7152,
+      "static_only_cell_bytes": {
+        "max": 6392,
+        "median": 6392.0,
+        "min": 6392,
+        "n": 1,
+        "p90": 6392.0,
+        "p95": 6392.0,
+        "p99": 6392.0
+      },
+      "static_polygons": 171
+    },
+    {
+      "area": "AREA04",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 11169,
+        "median": 11169.0,
+        "min": 11169,
+        "n": 1,
+        "p90": 11169.0,
+        "p95": 11169.0,
+        "p99": 11169.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 20,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 9698
+        },
+        "indexed": {
+          "bytes": 7312
+        },
+        "packed": {
+          "bytes": 6890
+        }
+      },
+      "runtime_section_candidate": 19,
+      "selected_for_viewer": false,
+      "source_bytes": 10348,
+      "source_static_bytes": 10348,
+      "static_only_cell_bytes": {
+        "max": 7808,
+        "median": 7808.0,
+        "min": 7808,
+        "n": 1,
+        "p90": 7808.0,
+        "p95": 7808.0,
+        "p99": 7808.0
+      },
+      "static_polygons": 213
+    },
+    {
+      "area": "AREA05",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 536,
+        "median": 536.0,
+        "min": 536,
+        "n": 1,
+        "p90": 536.0,
+        "p95": 536.0,
+        "p99": 536.0
+      },
+      "dynamic_bank_bytes": 502,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 1,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 0
+        },
+        "indexed": {
+          "bytes": 0
+        },
+        "packed": {
+          "bytes": 0
+        }
+      },
+      "runtime_section_candidate": 0,
+      "selected_for_viewer": true,
+      "source_bytes": 0,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA05",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 3395,
+        "median": 3395.0,
+        "min": 3395,
+        "n": 1,
+        "p90": 3395.0,
+        "p95": 3395.0,
+        "p99": 3395.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 2,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 3162
+        },
+        "indexed": {
+          "bytes": 3174
+        },
+        "packed": {
+          "bytes": 2859
+        }
+      },
+      "runtime_section_candidate": 1,
+      "selected_for_viewer": false,
+      "source_bytes": 4028,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA05",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 536,
+        "median": 536.0,
+        "min": 536,
+        "n": 1,
+        "p90": 536.0,
+        "p95": 536.0,
+        "p99": 536.0
+      },
+      "dynamic_bank_bytes": 502,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 3,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 0
+        },
+        "indexed": {
+          "bytes": 0
+        },
+        "packed": {
+          "bytes": 0
+        }
+      },
+      "runtime_section_candidate": 2,
+      "selected_for_viewer": true,
+      "source_bytes": 0,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA05",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 3395,
+        "median": 3395.0,
+        "min": 3395,
+        "n": 1,
+        "p90": 3395.0,
+        "p95": 3395.0,
+        "p99": 3395.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 4,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 3162
+        },
+        "indexed": {
+          "bytes": 3174
+        },
+        "packed": {
+          "bytes": 2859
+        }
+      },
+      "runtime_section_candidate": 3,
+      "selected_for_viewer": false,
+      "source_bytes": 4028,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA06",
+      "cell_count": 10,
+      "cells_working_set_bytes": {
+        "max": 342222,
+        "median": 236188.0,
+        "min": 173819,
+        "n": 10,
+        "p90": 323943.0,
+        "p95": 333082.5,
+        "p99": 340394.1
+      },
+      "dynamic_bank_bytes": 56446,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 1,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 344924
+        },
+        "indexed": {
+          "bytes": 293922
+        },
+        "packed": {
+          "bytes": 285194
+        }
+      },
+      "runtime_section_candidate": 0,
+      "selected_for_viewer": true,
+      "source_bytes": 327132,
+      "source_static_bytes": 327132,
+      "static_only_cell_bytes": {
+        "max": 285776,
+        "median": 179742.0,
+        "min": 117373,
+        "n": 10,
+        "p90": 267497.0,
+        "p95": 276636.5,
+        "p99": 283948.1
+      },
+      "static_polygons": 6910
+    },
+    {
+      "area": "AREA06",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 59339,
+        "median": 59339.0,
+        "min": 59339,
+        "n": 1,
+        "p90": 59339.0,
+        "p95": 59339.0,
+        "p99": 59339.0
+      },
+      "dynamic_bank_bytes": 59305,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 2,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 3162
+        },
+        "indexed": {
+          "bytes": 3174
+        },
+        "packed": {
+          "bytes": 2859
+        }
+      },
+      "runtime_section_candidate": 1,
+      "selected_for_viewer": false,
+      "source_bytes": 4028,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA06",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 59339,
+        "median": 59339.0,
+        "min": 59339,
+        "n": 1,
+        "p90": 59339.0,
+        "p95": 59339.0,
+        "p99": 59339.0
+      },
+      "dynamic_bank_bytes": 59305,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 3,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 3162
+        },
+        "indexed": {
+          "bytes": 3174
+        },
+        "packed": {
+          "bytes": 2859
+        }
+      },
+      "runtime_section_candidate": 2,
+      "selected_for_viewer": false,
+      "source_bytes": 4028,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA07",
+      "cell_count": 9,
+      "cells_working_set_bytes": {
+        "max": 133065,
+        "median": 98153.0,
+        "min": 48202,
+        "n": 9,
+        "p90": 121893.0,
+        "p95": 127479.0,
+        "p99": 131947.8
+      },
+      "dynamic_bank_bytes": 17131,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 1,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 151144
+        },
+        "indexed": {
+          "bytes": 122808
+        },
+        "packed": {
+          "bytes": 115701
+        }
+      },
+      "runtime_section_candidate": 0,
+      "selected_for_viewer": false,
+      "source_bytes": 167840,
+      "source_static_bytes": 147008,
+      "static_only_cell_bytes": {
+        "max": 115934,
+        "median": 81022.0,
+        "min": 31071,
+        "n": 9,
+        "p90": 104762.0,
+        "p95": 110348.0,
+        "p99": 114816.8
+      },
+      "static_polygons": 3020
+    },
+    {
+      "area": "AREA07",
+      "cell_count": 9,
+      "cells_working_set_bytes": {
+        "max": 133065,
+        "median": 98153.0,
+        "min": 48202,
+        "n": 9,
+        "p90": 121893.0,
+        "p95": 127479.0,
+        "p99": 131947.8
+      },
+      "dynamic_bank_bytes": 17131,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 2,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 151144
+        },
+        "indexed": {
+          "bytes": 122808
+        },
+        "packed": {
+          "bytes": 115701
+        }
+      },
+      "runtime_section_candidate": 1,
+      "selected_for_viewer": false,
+      "source_bytes": 167840,
+      "source_static_bytes": 147008,
+      "static_only_cell_bytes": {
+        "max": 115934,
+        "median": 81022.0,
+        "min": 31071,
+        "n": 9,
+        "p90": 104762.0,
+        "p95": 110348.0,
+        "p99": 114816.8
+      },
+      "static_polygons": 3020
+    },
+    {
+      "area": "AREA07",
+      "cell_count": 4,
+      "cells_working_set_bytes": {
+        "max": 121621,
+        "median": 121621.0,
+        "min": 121621,
+        "n": 4,
+        "p90": 121621.0,
+        "p95": 121621.0,
+        "p99": 121621.0
+      },
+      "dynamic_bank_bytes": 30736,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 3,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 128720
+        },
+        "indexed": {
+          "bytes": 112186
+        },
+        "packed": {
+          "bytes": 105854
+        }
+      },
+      "runtime_section_candidate": 2,
+      "selected_for_viewer": false,
+      "source_bytes": 150268,
+      "source_static_bytes": 112592,
+      "static_only_cell_bytes": {
+        "max": 90885,
+        "median": 90885.0,
+        "min": 90885,
+        "n": 4,
+        "p90": 90885.0,
+        "p95": 90885.0,
+        "p99": 90885.0
+      },
+      "static_polygons": 2507
+    },
+    {
+      "area": "AREA07",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 160095,
+        "median": 160095.0,
+        "min": 160095,
+        "n": 1,
+        "p90": 160095.0,
+        "p95": 160095.0,
+        "p99": 160095.0
+      },
+      "dynamic_bank_bytes": 19329,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 4,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 184350
+        },
+        "indexed": {
+          "bytes": 151128
+        },
+        "packed": {
+          "bytes": 142892
+        }
+      },
+      "runtime_section_candidate": 3,
+      "selected_for_viewer": false,
+      "source_bytes": 192688,
+      "source_static_bytes": 169416,
+      "static_only_cell_bytes": {
+        "max": 140766,
+        "median": 140766.0,
+        "min": 140766,
+        "n": 1,
+        "p90": 140766.0,
+        "p95": 140766.0,
+        "p99": 140766.0
+      },
+      "static_polygons": 3444
+    },
+    {
+      "area": "AREA07",
+      "cell_count": 6,
+      "cells_working_set_bytes": {
+        "max": 112572,
+        "median": 105802.5,
+        "min": 88237,
+        "n": 6,
+        "p90": 112572.0,
+        "p95": 112572.0,
+        "p99": 112572.0
+      },
+      "dynamic_bank_bytes": 22940,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 5,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 128834
+        },
+        "indexed": {
+          "bytes": 99886
+        },
+        "packed": {
+          "bytes": 93841
+        }
+      },
+      "runtime_section_candidate": 4,
+      "selected_for_viewer": false,
+      "source_bytes": 137680,
+      "source_static_bytes": 113092,
+      "static_only_cell_bytes": {
+        "max": 89632,
+        "median": 82862.5,
+        "min": 65297,
+        "n": 6,
+        "p90": 89632.0,
+        "p95": 89632.0,
+        "p99": 89632.0
+      },
+      "static_polygons": 2364
+    },
+    {
+      "area": "AREA08",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 536,
+        "median": 536.0,
+        "min": 536,
+        "n": 1,
+        "p90": 536.0,
+        "p95": 536.0,
+        "p99": 536.0
+      },
+      "dynamic_bank_bytes": 502,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 1,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 0
+        },
+        "indexed": {
+          "bytes": 0
+        },
+        "packed": {
+          "bytes": 0
+        }
+      },
+      "runtime_section_candidate": 0,
+      "selected_for_viewer": false,
+      "source_bytes": 0,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA08",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 3395,
+        "median": 3395.0,
+        "min": 3395,
+        "n": 1,
+        "p90": 3395.0,
+        "p95": 3395.0,
+        "p99": 3395.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 2,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 3162
+        },
+        "indexed": {
+          "bytes": 3174
+        },
+        "packed": {
+          "bytes": 2859
+        }
+      },
+      "runtime_section_candidate": 1,
+      "selected_for_viewer": false,
+      "source_bytes": 4028,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA08",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 536,
+        "median": 536.0,
+        "min": 536,
+        "n": 1,
+        "p90": 536.0,
+        "p95": 536.0,
+        "p99": 536.0
+      },
+      "dynamic_bank_bytes": 502,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 3,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 0
+        },
+        "indexed": {
+          "bytes": 0
+        },
+        "packed": {
+          "bytes": 0
+        }
+      },
+      "runtime_section_candidate": 2,
+      "selected_for_viewer": false,
+      "source_bytes": 0,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA08",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 3395,
+        "median": 3395.0,
+        "min": 3395,
+        "n": 1,
+        "p90": 3395.0,
+        "p95": 3395.0,
+        "p99": 3395.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 4,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 3162
+        },
+        "indexed": {
+          "bytes": 3174
+        },
+        "packed": {
+          "bytes": 2859
+        }
+      },
+      "runtime_section_candidate": 3,
+      "selected_for_viewer": false,
+      "source_bytes": 4028,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA09",
+      "cell_count": 8,
+      "cells_working_set_bytes": {
+        "max": 256278,
+        "median": 223306.5,
+        "min": 175657,
+        "n": 8,
+        "p90": 251782.6,
+        "p95": 254030.3,
+        "p99": 255828.46
+      },
+      "dynamic_bank_bytes": 97923,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 1,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 278016
+        },
+        "indexed": {
+          "bytes": 252766
+        },
+        "packed": {
+          "bytes": 239418
+        }
+      },
+      "runtime_section_candidate": 0,
+      "selected_for_viewer": true,
+      "source_bytes": 297972,
+      "source_static_bytes": 196908,
+      "static_only_cell_bytes": {
+        "max": 158355,
+        "median": 125383.5,
+        "min": 77734,
+        "n": 8,
+        "p90": 153859.6,
+        "p95": 156107.3,
+        "p99": 157905.46
+      },
+      "static_polygons": 4124
+    },
+    {
+      "area": "AREA09",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 4005,
+        "median": 4005.0,
+        "min": 4005,
+        "n": 1,
+        "p90": 4005.0,
+        "p95": 4005.0,
+        "p99": 4005.0
+      },
+      "dynamic_bank_bytes": 3971,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 2,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 748
+        },
+        "indexed": {
+          "bytes": 682
+        },
+        "packed": {
+          "bytes": 610
+        }
+      },
+      "runtime_section_candidate": 1,
+      "selected_for_viewer": true,
+      "source_bytes": 660,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA09",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 6175,
+        "median": 6175.0,
+        "min": 6175,
+        "n": 1,
+        "p90": 6175.0,
+        "p95": 6175.0,
+        "p99": 6175.0
+      },
+      "dynamic_bank_bytes": 6141,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 3,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 2912
+        },
+        "indexed": {
+          "bytes": 2960
+        },
+        "packed": {
+          "bytes": 2780
+        }
+      },
+      "runtime_section_candidate": 2,
+      "selected_for_viewer": false,
+      "source_bytes": 3248,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA09",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 3395,
+        "median": 3395.0,
+        "min": 3395,
+        "n": 1,
+        "p90": 3395.0,
+        "p95": 3395.0,
+        "p99": 3395.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 4,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 0
+        },
+        "indexed": {
+          "bytes": 0
+        },
+        "packed": {
+          "bytes": 0
+        }
+      },
+      "runtime_section_candidate": 3,
+      "selected_for_viewer": false,
+      "source_bytes": 0,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA09",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 3395,
+        "median": 3395.0,
+        "min": 3395,
+        "n": 1,
+        "p90": 3395.0,
+        "p95": 3395.0,
+        "p99": 3395.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 5,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 0
+        },
+        "indexed": {
+          "bytes": 0
+        },
+        "packed": {
+          "bytes": 0
+        }
+      },
+      "runtime_section_candidate": 4,
+      "selected_for_viewer": false,
+      "source_bytes": 0,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA09",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 3395,
+        "median": 3395.0,
+        "min": 3395,
+        "n": 1,
+        "p90": 3395.0,
+        "p95": 3395.0,
+        "p99": 3395.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 6,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 0
+        },
+        "indexed": {
+          "bytes": 0
+        },
+        "packed": {
+          "bytes": 0
+        }
+      },
+      "runtime_section_candidate": 5,
+      "selected_for_viewer": false,
+      "source_bytes": 0,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA09",
+      "cell_count": 8,
+      "cells_working_set_bytes": {
+        "max": 65242,
+        "median": 49928.5,
+        "min": 34500,
+        "n": 8,
+        "p90": 59381.6,
+        "p95": 62311.799999999996,
+        "p99": 64655.96
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 7,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 54632
+        },
+        "indexed": {
+          "bytes": 60892
+        },
+        "packed": {
+          "bytes": 57081
+        }
+      },
+      "runtime_section_candidate": 6,
+      "selected_for_viewer": false,
+      "source_bytes": 92200,
+      "source_static_bytes": 92200,
+      "static_only_cell_bytes": {
+        "max": 61881,
+        "median": 46567.5,
+        "min": 31139,
+        "n": 8,
+        "p90": 56020.6,
+        "p95": 58950.799999999996,
+        "p99": 61294.96
+      },
+      "static_polygons": 2160
+    },
+    {
+      "area": "AREA10",
+      "cell_count": 8,
+      "cells_working_set_bytes": {
+        "max": 107967,
+        "median": 83889.0,
+        "min": 57362,
+        "n": 8,
+        "p90": 102677.1,
+        "p95": 105322.04999999999,
+        "p99": 107438.01
+      },
+      "dynamic_bank_bytes": 15640,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 1,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 116832
+        },
+        "indexed": {
+          "bytes": 95134
+        },
+        "packed": {
+          "bytes": 86743
+        }
+      },
+      "runtime_section_candidate": 0,
+      "selected_for_viewer": false,
+      "source_bytes": 130720,
+      "source_static_bytes": 114532,
+      "static_only_cell_bytes": {
+        "max": 92327,
+        "median": 68249.0,
+        "min": 41722,
+        "n": 8,
+        "p90": 87037.1,
+        "p95": 89682.04999999999,
+        "p99": 91798.01
+      },
+      "static_polygons": 2248
+    },
+    {
+      "area": "AREA10",
+      "cell_count": 2,
+      "cells_working_set_bytes": {
+        "max": 32611,
+        "median": 32611.0,
+        "min": 32611,
+        "n": 2,
+        "p90": 32611.0,
+        "p95": 32611.0,
+        "p99": 32611.0
+      },
+      "dynamic_bank_bytes": 9147,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 2,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 37158
+        },
+        "indexed": {
+          "bytes": 29018
+        },
+        "packed": {
+          "bytes": 26803
+        }
+      },
+      "runtime_section_candidate": 1,
+      "selected_for_viewer": false,
+      "source_bytes": 38016,
+      "source_static_bytes": 29744,
+      "static_only_cell_bytes": {
+        "max": 23464,
+        "median": 23464.0,
+        "min": 23464,
+        "n": 2,
+        "p90": 23464.0,
+        "p95": 23464.0,
+        "p99": 23464.0
+      },
+      "static_polygons": 640
+    },
+    {
+      "area": "AREA10",
+      "cell_count": 4,
+      "cells_working_set_bytes": {
+        "max": 67369,
+        "median": 67369.0,
+        "min": 67369,
+        "n": 4,
+        "p90": 67369.0,
+        "p95": 67369.0,
+        "p99": 67369.0
+      },
+      "dynamic_bank_bytes": 12966,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 3,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 75500
+        },
+        "indexed": {
+          "bytes": 61126
+        },
+        "packed": {
+          "bytes": 55789
+        }
+      },
+      "runtime_section_candidate": 2,
+      "selected_for_viewer": false,
+      "source_bytes": 80064,
+      "source_static_bytes": 64936,
+      "static_only_cell_bytes": {
+        "max": 54403,
+        "median": 54403.0,
+        "min": 54403,
+        "n": 4,
+        "p90": 54403.0,
+        "p95": 54403.0,
+        "p99": 54403.0
+      },
+      "static_polygons": 1410
+    },
+    {
+      "area": "AREA10",
+      "cell_count": 5,
+      "cells_working_set_bytes": {
+        "max": 170415,
+        "median": 170415.0,
+        "min": 145803,
+        "n": 5,
+        "p90": 170415.0,
+        "p95": 170415.0,
+        "p99": 170415.0
+      },
+      "dynamic_bank_bytes": 27626,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 4,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 200638
+        },
+        "indexed": {
+          "bytes": 157348
+        },
+        "packed": {
+          "bytes": 147701
+        }
+      },
+      "runtime_section_candidate": 3,
+      "selected_for_viewer": false,
+      "source_bytes": 214688,
+      "source_static_bytes": 173712,
+      "static_only_cell_bytes": {
+        "max": 142789,
+        "median": 142789.0,
+        "min": 118177,
+        "n": 5,
+        "p90": 142789.0,
+        "p95": 142789.0,
+        "p99": 142789.0
+      },
+      "static_polygons": 3659
+    },
+    {
+      "area": "AREA10",
+      "cell_count": 8,
+      "cells_working_set_bytes": {
+        "max": 106719,
+        "median": 82869.0,
+        "min": 56774,
+        "n": 8,
+        "p90": 101403.9,
+        "p95": 104061.45,
+        "p99": 106187.48999999999
+      },
+      "dynamic_bank_bytes": 15640,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 5,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 116316
+        },
+        "indexed": {
+          "bytes": 94618
+        },
+        "packed": {
+          "bytes": 86227
+        }
+      },
+      "runtime_section_candidate": 4,
+      "selected_for_viewer": false,
+      "source_bytes": 128896,
+      "source_static_bytes": 112708,
+      "static_only_cell_bytes": {
+        "max": 91079,
+        "median": 67229.0,
+        "min": 41134,
+        "n": 8,
+        "p90": 85763.9,
+        "p95": 88421.45,
+        "p99": 90547.48999999999
+      },
+      "static_polygons": 2248
+    },
+    {
+      "area": "AREA10",
+      "cell_count": 2,
+      "cells_working_set_bytes": {
+        "max": 32491,
+        "median": 32491.0,
+        "min": 32491,
+        "n": 2,
+        "p90": 32491.0,
+        "p95": 32491.0,
+        "p99": 32491.0
+      },
+      "dynamic_bank_bytes": 9147,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 6,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 37038
+        },
+        "indexed": {
+          "bytes": 28898
+        },
+        "packed": {
+          "bytes": 26683
+        }
+      },
+      "runtime_section_candidate": 5,
+      "selected_for_viewer": false,
+      "source_bytes": 37752,
+      "source_static_bytes": 29480,
+      "static_only_cell_bytes": {
+        "max": 23344,
+        "median": 23344.0,
+        "min": 23344,
+        "n": 2,
+        "p90": 23344.0,
+        "p95": 23344.0,
+        "p99": 23344.0
+      },
+      "static_polygons": 640
+    },
+    {
+      "area": "AREA10",
+      "cell_count": 4,
+      "cells_working_set_bytes": {
+        "max": 67369,
+        "median": 67369.0,
+        "min": 67369,
+        "n": 4,
+        "p90": 67369.0,
+        "p95": 67369.0,
+        "p99": 67369.0
+      },
+      "dynamic_bank_bytes": 12966,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 7,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 75500
+        },
+        "indexed": {
+          "bytes": 61126
+        },
+        "packed": {
+          "bytes": 55789
+        }
+      },
+      "runtime_section_candidate": 6,
+      "selected_for_viewer": false,
+      "source_bytes": 80064,
+      "source_static_bytes": 64936,
+      "static_only_cell_bytes": {
+        "max": 54403,
+        "median": 54403.0,
+        "min": 54403,
+        "n": 4,
+        "p90": 54403.0,
+        "p95": 54403.0,
+        "p99": 54403.0
+      },
+      "static_polygons": 1410
+    },
+    {
+      "area": "AREA10",
+      "cell_count": 5,
+      "cells_working_set_bytes": {
+        "max": 150033,
+        "median": 150033.0,
+        "min": 129216,
+        "n": 5,
+        "p90": 150033.0,
+        "p95": 150033.0,
+        "p99": 150033.0
+      },
+      "dynamic_bank_bytes": 27626,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 8,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 179122
+        },
+        "indexed": {
+          "bytes": 138516
+        },
+        "packed": {
+          "bytes": 130045
+        }
+      },
+      "runtime_section_candidate": 7,
+      "selected_for_viewer": false,
+      "source_bytes": 188544,
+      "source_static_bytes": 147568,
+      "static_only_cell_bytes": {
+        "max": 122407,
+        "median": 122407.0,
+        "min": 101590,
+        "n": 5,
+        "p90": 122407.0,
+        "p95": 122407.0,
+        "p99": 122407.0
+      },
+      "static_polygons": 3050
+    },
+    {
+      "area": "AREA10",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 3395,
+        "median": 3395.0,
+        "min": 3395,
+        "n": 1,
+        "p90": 3395.0,
+        "p95": 3395.0,
+        "p99": 3395.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 9,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 0
+        },
+        "indexed": {
+          "bytes": 0
+        },
+        "packed": {
+          "bytes": 0
+        }
+      },
+      "runtime_section_candidate": 8,
+      "selected_for_viewer": false,
+      "source_bytes": 0,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA11",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 3395,
+        "median": 3395.0,
+        "min": 3395,
+        "n": 1,
+        "p90": 3395.0,
+        "p95": 3395.0,
+        "p99": 3395.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 1,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 0
+        },
+        "indexed": {
+          "bytes": 0
+        },
+        "packed": {
+          "bytes": 0
+        }
+      },
+      "runtime_section_candidate": 0,
+      "selected_for_viewer": false,
+      "source_bytes": 0,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA11",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 37142,
+        "median": 37142.0,
+        "min": 37142,
+        "n": 1,
+        "p90": 37142.0,
+        "p95": 37142.0,
+        "p99": 37142.0
+      },
+      "dynamic_bank_bytes": 37108,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 2,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 33378
+        },
+        "indexed": {
+          "bytes": 39172
+        },
+        "packed": {
+          "bytes": 36606
+        }
+      },
+      "runtime_section_candidate": 1,
+      "selected_for_viewer": false,
+      "source_bytes": 88340,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA11",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 3395,
+        "median": 3395.0,
+        "min": 3395,
+        "n": 1,
+        "p90": 3395.0,
+        "p95": 3395.0,
+        "p99": 3395.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 3,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 3162
+        },
+        "indexed": {
+          "bytes": 3174
+        },
+        "packed": {
+          "bytes": 2859
+        }
+      },
+      "runtime_section_candidate": 2,
+      "selected_for_viewer": false,
+      "source_bytes": 4028,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA11",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 3395,
+        "median": 3395.0,
+        "min": 3395,
+        "n": 1,
+        "p90": 3395.0,
+        "p95": 3395.0,
+        "p99": 3395.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 4,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 0
+        },
+        "indexed": {
+          "bytes": 0
+        },
+        "packed": {
+          "bytes": 0
+        }
+      },
+      "runtime_section_candidate": 3,
+      "selected_for_viewer": false,
+      "source_bytes": 0,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA11",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 3395,
+        "median": 3395.0,
+        "min": 3395,
+        "n": 1,
+        "p90": 3395.0,
+        "p95": 3395.0,
+        "p99": 3395.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 5,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 0
+        },
+        "indexed": {
+          "bytes": 0
+        },
+        "packed": {
+          "bytes": 0
+        }
+      },
+      "runtime_section_candidate": 4,
+      "selected_for_viewer": false,
+      "source_bytes": 0,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA12",
+      "cell_count": 2,
+      "cells_working_set_bytes": {
+        "max": 173922,
+        "median": 173922.0,
+        "min": 173922,
+        "n": 2,
+        "p90": 173922.0,
+        "p95": 173922.0,
+        "p99": 173922.0
+      },
+      "dynamic_bank_bytes": 23420,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 1,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 208664
+        },
+        "indexed": {
+          "bytes": 161604
+        },
+        "packed": {
+          "bytes": 153469
+        }
+      },
+      "runtime_section_candidate": 0,
+      "selected_for_viewer": false,
+      "source_bytes": 216824,
+      "source_static_bytes": 186704,
+      "static_only_cell_bytes": {
+        "max": 150502,
+        "median": 150502.0,
+        "min": 150502,
+        "n": 2,
+        "p90": 150502.0,
+        "p95": 150502.0,
+        "p99": 150502.0
+      },
+      "static_polygons": 3679
+    },
+    {
+      "area": "AREA12",
+      "cell_count": 2,
+      "cells_working_set_bytes": {
+        "max": 173922,
+        "median": 173922.0,
+        "min": 173922,
+        "n": 2,
+        "p90": 173922.0,
+        "p95": 173922.0,
+        "p99": 173922.0
+      },
+      "dynamic_bank_bytes": 23420,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 2,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 208664
+        },
+        "indexed": {
+          "bytes": 161604
+        },
+        "packed": {
+          "bytes": 153469
+        }
+      },
+      "runtime_section_candidate": 1,
+      "selected_for_viewer": false,
+      "source_bytes": 216824,
+      "source_static_bytes": 186704,
+      "static_only_cell_bytes": {
+        "max": 150502,
+        "median": 150502.0,
+        "min": 150502,
+        "n": 2,
+        "p90": 150502.0,
+        "p95": 150502.0,
+        "p99": 150502.0
+      },
+      "static_polygons": 3679
+    },
+    {
+      "area": "AREA12",
+      "cell_count": 2,
+      "cells_working_set_bytes": {
+        "max": 168542,
+        "median": 168542.0,
+        "min": 168542,
+        "n": 2,
+        "p90": 168542.0,
+        "p95": 168542.0,
+        "p99": 168542.0
+      },
+      "dynamic_bank_bytes": 23420,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 3,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 201004
+        },
+        "indexed": {
+          "bytes": 156484
+        },
+        "packed": {
+          "bytes": 148701
+        }
+      },
+      "runtime_section_candidate": 2,
+      "selected_for_viewer": false,
+      "source_bytes": 208072,
+      "source_static_bytes": 177952,
+      "static_only_cell_bytes": {
+        "max": 145122,
+        "median": 145122.0,
+        "min": 145122,
+        "n": 2,
+        "p90": 145122.0,
+        "p95": 145122.0,
+        "p99": 145122.0
+      },
+      "static_polygons": 3513
+    },
+    {
+      "area": "AREA12",
+      "cell_count": 2,
+      "cells_working_set_bytes": {
+        "max": 168542,
+        "median": 168542.0,
+        "min": 168542,
+        "n": 2,
+        "p90": 168542.0,
+        "p95": 168542.0,
+        "p99": 168542.0
+      },
+      "dynamic_bank_bytes": 23420,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 4,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 201004
+        },
+        "indexed": {
+          "bytes": 156484
+        },
+        "packed": {
+          "bytes": 148701
+        }
+      },
+      "runtime_section_candidate": 3,
+      "selected_for_viewer": false,
+      "source_bytes": 208072,
+      "source_static_bytes": 177952,
+      "static_only_cell_bytes": {
+        "max": 145122,
+        "median": 145122.0,
+        "min": 145122,
+        "n": 2,
+        "p90": 145122.0,
+        "p95": 145122.0,
+        "p99": 145122.0
+      },
+      "static_polygons": 3513
+    },
+    {
+      "area": "AREA12",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 14135,
+        "median": 14135.0,
+        "min": 14135,
+        "n": 1,
+        "p90": 14135.0,
+        "p95": 14135.0,
+        "p99": 14135.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 5,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 12422
+        },
+        "indexed": {
+          "bytes": 10100
+        },
+        "packed": {
+          "bytes": 9488
+        }
+      },
+      "runtime_section_candidate": 4,
+      "selected_for_viewer": false,
+      "source_bytes": 13184,
+      "source_static_bytes": 13184,
+      "static_only_cell_bytes": {
+        "max": 10774,
+        "median": 10774.0,
+        "min": 10774,
+        "n": 1,
+        "p90": 10774.0,
+        "p95": 10774.0,
+        "p99": 10774.0
+      },
+      "static_polygons": 305
+    },
+    {
+      "area": "AREA12",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 9653,
+        "median": 9653.0,
+        "min": 9653,
+        "n": 1,
+        "p90": 9653.0,
+        "p95": 9653.0,
+        "p99": 9653.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 6,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 7930
+        },
+        "indexed": {
+          "bytes": 5898
+        },
+        "packed": {
+          "bytes": 5542
+        }
+      },
+      "runtime_section_candidate": 5,
+      "selected_for_viewer": false,
+      "source_bytes": 7152,
+      "source_static_bytes": 7152,
+      "static_only_cell_bytes": {
+        "max": 6292,
+        "median": 6292.0,
+        "min": 6292,
+        "n": 1,
+        "p90": 6292.0,
+        "p95": 6292.0,
+        "p99": 6292.0
+      },
+      "static_polygons": 171
+    },
+    {
+      "area": "AREA12",
+      "cell_count": 2,
+      "cells_working_set_bytes": {
+        "max": 22402,
+        "median": 22402.0,
+        "min": 22402,
+        "n": 2,
+        "p90": 22402.0,
+        "p95": 22402.0,
+        "p99": 22402.0
+      },
+      "dynamic_bank_bytes": 4880,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 7,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 19660
+        },
+        "indexed": {
+          "bytes": 17664
+        },
+        "packed": {
+          "bytes": 16307
+        }
+      },
+      "runtime_section_candidate": 6,
+      "selected_for_viewer": false,
+      "source_bytes": 23588,
+      "source_static_bytes": 21316,
+      "static_only_cell_bytes": {
+        "max": 17522,
+        "median": 17522.0,
+        "min": 17522,
+        "n": 2,
+        "p90": 17522.0,
+        "p95": 17522.0,
+        "p99": 17522.0
+      },
+      "static_polygons": 493
+    },
+    {
+      "area": "AREA12",
+      "cell_count": 2,
+      "cells_working_set_bytes": {
+        "max": 25566,
+        "median": 25566.0,
+        "min": 25566,
+        "n": 2,
+        "p90": 25566.0,
+        "p95": 25566.0,
+        "p99": 25566.0
+      },
+      "dynamic_bank_bytes": 5718,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 8,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 23754
+        },
+        "indexed": {
+          "bytes": 20662
+        },
+        "packed": {
+          "bytes": 19135
+        }
+      },
+      "runtime_section_candidate": 7,
+      "selected_for_viewer": false,
+      "source_bytes": 27740,
+      "source_static_bytes": 24172,
+      "static_only_cell_bytes": {
+        "max": 19848,
+        "median": 19848.0,
+        "min": 19848,
+        "n": 2,
+        "p90": 19848.0,
+        "p95": 19848.0,
+        "p99": 19848.0
+      },
+      "static_polygons": 547
+    },
+    {
+      "area": "AREA12",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 16222,
+        "median": 16222.0,
+        "min": 16222,
+        "n": 1,
+        "p90": 16222.0,
+        "p95": 16222.0,
+        "p99": 16222.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 9,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 14418
+        },
+        "indexed": {
+          "bytes": 11954
+        },
+        "packed": {
+          "bytes": 11259
+        }
+      },
+      "runtime_section_candidate": 8,
+      "selected_for_viewer": false,
+      "source_bytes": 16036,
+      "source_static_bytes": 16036,
+      "static_only_cell_bytes": {
+        "max": 12861,
+        "median": 12861.0,
+        "min": 12861,
+        "n": 1,
+        "p90": 12861.0,
+        "p95": 12861.0,
+        "p99": 12861.0
+      },
+      "static_polygons": 384
+    },
+    {
+      "area": "AREA12",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 16493,
+        "median": 16493.0,
+        "min": 16493,
+        "n": 1,
+        "p90": 16493.0,
+        "p95": 16493.0,
+        "p99": 16493.0
+      },
+      "dynamic_bank_bytes": 7905,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 10,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 15788
+        },
+        "indexed": {
+          "bytes": 13030
+        },
+        "packed": {
+          "bytes": 12106
+        }
+      },
+      "runtime_section_candidate": 9,
+      "selected_for_viewer": false,
+      "source_bytes": 16076,
+      "source_static_bytes": 10464,
+      "static_only_cell_bytes": {
+        "max": 8588,
+        "median": 8588.0,
+        "min": 8588,
+        "n": 1,
+        "p90": 8588.0,
+        "p95": 8588.0,
+        "p99": 8588.0
+      },
+      "static_polygons": 240
+    },
+    {
+      "area": "AREA12",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 14404,
+        "median": 14404.0,
+        "min": 14404,
+        "n": 1,
+        "p90": 14404.0,
+        "p95": 14404.0,
+        "p99": 14404.0
+      },
+      "dynamic_bank_bytes": 6720,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 11,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 13116
+        },
+        "indexed": {
+          "bytes": 10772
+        },
+        "packed": {
+          "bytes": 10125
+        }
+      },
+      "runtime_section_candidate": 10,
+      "selected_for_viewer": false,
+      "source_bytes": 13524,
+      "source_static_bytes": 9204,
+      "static_only_cell_bytes": {
+        "max": 7684,
+        "median": 7684.0,
+        "min": 7684,
+        "n": 1,
+        "p90": 7684.0,
+        "p95": 7684.0,
+        "p99": 7684.0
+      },
+      "static_polygons": 213
+    },
+    {
+      "area": "AREA12",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 18107,
+        "median": 18107.0,
+        "min": 18107,
+        "n": 1,
+        "p90": 18107.0,
+        "p95": 18107.0,
+        "p99": 18107.0
+      },
+      "dynamic_bank_bytes": 6720,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 12,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 17630
+        },
+        "indexed": {
+          "bytes": 14324
+        },
+        "packed": {
+          "bytes": 13480
+        }
+      },
+      "runtime_section_candidate": 11,
+      "selected_for_viewer": false,
+      "source_bytes": 18040,
+      "source_static_bytes": 13720,
+      "static_only_cell_bytes": {
+        "max": 11387,
+        "median": 11387.0,
+        "min": 11387,
+        "n": 1,
+        "p90": 11387.0,
+        "p95": 11387.0,
+        "p99": 11387.0
+      },
+      "static_polygons": 300
+    },
+    {
+      "area": "AREA12",
+      "cell_count": 2,
+      "cells_working_set_bytes": {
+        "max": 17695,
+        "median": 17695.0,
+        "min": 17695,
+        "n": 2,
+        "p90": 17695.0,
+        "p95": 17695.0,
+        "p99": 17695.0
+      },
+      "dynamic_bank_bytes": 4898,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 13,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 16684
+        },
+        "indexed": {
+          "bytes": 13126
+        },
+        "packed": {
+          "bytes": 12230
+        }
+      },
+      "runtime_section_candidate": 12,
+      "selected_for_viewer": false,
+      "source_bytes": 17180,
+      "source_static_bytes": 15180,
+      "static_only_cell_bytes": {
+        "max": 12797,
+        "median": 12797.0,
+        "min": 12797,
+        "n": 2,
+        "p90": 12797.0,
+        "p95": 12797.0,
+        "p99": 12797.0
+      },
+      "static_polygons": 362
+    },
+    {
+      "area": "AREA12",
+      "cell_count": 2,
+      "cells_working_set_bytes": {
+        "max": 16651,
+        "median": 16651.0,
+        "min": 16651,
+        "n": 2,
+        "p90": 16651.0,
+        "p95": 16651.0,
+        "p99": 16651.0
+      },
+      "dynamic_bank_bytes": 5224,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 14,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 15554
+        },
+        "indexed": {
+          "bytes": 12064
+        },
+        "packed": {
+          "bytes": 11215
+        }
+      },
+      "runtime_section_candidate": 13,
+      "selected_for_viewer": false,
+      "source_bytes": 16904,
+      "source_static_bytes": 14136,
+      "static_only_cell_bytes": {
+        "max": 11427,
+        "median": 11427.0,
+        "min": 11427,
+        "n": 2,
+        "p90": 11427.0,
+        "p95": 11427.0,
+        "p99": 11427.0
+      },
+      "static_polygons": 325
+    },
+    {
+      "area": "AREA12",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 11345,
+        "median": 11345.0,
+        "min": 11345,
+        "n": 1,
+        "p90": 11345.0,
+        "p95": 11345.0,
+        "p99": 11345.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 15,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 9322
+        },
+        "indexed": {
+          "bytes": 7514
+        },
+        "packed": {
+          "bytes": 7058
+        }
+      },
+      "runtime_section_candidate": 14,
+      "selected_for_viewer": false,
+      "source_bytes": 9480,
+      "source_static_bytes": 9480,
+      "static_only_cell_bytes": {
+        "max": 7984,
+        "median": 7984.0,
+        "min": 7984,
+        "n": 1,
+        "p90": 7984.0,
+        "p95": 7984.0,
+        "p99": 7984.0
+      },
+      "static_polygons": 215
+    },
+    {
+      "area": "AREA12",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 9725,
+        "median": 9725.0,
+        "min": 9725,
+        "n": 1,
+        "p90": 9725.0,
+        "p95": 9725.0,
+        "p99": 9725.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 16,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 8002
+        },
+        "indexed": {
+          "bytes": 5970
+        },
+        "packed": {
+          "bytes": 5614
+        }
+      },
+      "runtime_section_candidate": 15,
+      "selected_for_viewer": false,
+      "source_bytes": 7152,
+      "source_static_bytes": 7152,
+      "static_only_cell_bytes": {
+        "max": 6364,
+        "median": 6364.0,
+        "min": 6364,
+        "n": 1,
+        "p90": 6364.0,
+        "p95": 6364.0,
+        "p99": 6364.0
+      },
+      "static_polygons": 171
+    },
+    {
+      "area": "AREA12",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 13867,
+        "median": 13867.0,
+        "min": 13867,
+        "n": 1,
+        "p90": 13867.0,
+        "p95": 13867.0,
+        "p99": 13867.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 17,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 12162
+        },
+        "indexed": {
+          "bytes": 9832
+        },
+        "packed": {
+          "bytes": 9220
+        }
+      },
+      "runtime_section_candidate": 16,
+      "selected_for_viewer": false,
+      "source_bytes": 13168,
+      "source_static_bytes": 13168,
+      "static_only_cell_bytes": {
+        "max": 10506,
+        "median": 10506.0,
+        "min": 10506,
+        "n": 1,
+        "p90": 10506.0,
+        "p95": 10506.0,
+        "p99": 10506.0
+      },
+      "static_polygons": 305
+    },
+    {
+      "area": "AREA12",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 9697,
+        "median": 9697.0,
+        "min": 9697,
+        "n": 1,
+        "p90": 9697.0,
+        "p95": 9697.0,
+        "p99": 9697.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 18,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 7974
+        },
+        "indexed": {
+          "bytes": 5942
+        },
+        "packed": {
+          "bytes": 5586
+        }
+      },
+      "runtime_section_candidate": 17,
+      "selected_for_viewer": false,
+      "source_bytes": 7152,
+      "source_static_bytes": 7152,
+      "static_only_cell_bytes": {
+        "max": 6336,
+        "median": 6336.0,
+        "min": 6336,
+        "n": 1,
+        "p90": 6336.0,
+        "p95": 6336.0,
+        "p99": 6336.0
+      },
+      "static_polygons": 171
+    },
+    {
+      "area": "AREA12",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 9753,
+        "median": 9753.0,
+        "min": 9753,
+        "n": 1,
+        "p90": 9753.0,
+        "p95": 9753.0,
+        "p99": 9753.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 19,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 8030
+        },
+        "indexed": {
+          "bytes": 5998
+        },
+        "packed": {
+          "bytes": 5642
+        }
+      },
+      "runtime_section_candidate": 18,
+      "selected_for_viewer": false,
+      "source_bytes": 7152,
+      "source_static_bytes": 7152,
+      "static_only_cell_bytes": {
+        "max": 6392,
+        "median": 6392.0,
+        "min": 6392,
+        "n": 1,
+        "p90": 6392.0,
+        "p95": 6392.0,
+        "p99": 6392.0
+      },
+      "static_polygons": 171
+    },
+    {
+      "area": "AREA12",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 11169,
+        "median": 11169.0,
+        "min": 11169,
+        "n": 1,
+        "p90": 11169.0,
+        "p95": 11169.0,
+        "p99": 11169.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 20,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 9698
+        },
+        "indexed": {
+          "bytes": 7312
+        },
+        "packed": {
+          "bytes": 6890
+        }
+      },
+      "runtime_section_candidate": 19,
+      "selected_for_viewer": false,
+      "source_bytes": 10348,
+      "source_static_bytes": 10348,
+      "static_only_cell_bytes": {
+        "max": 7808,
+        "median": 7808.0,
+        "min": 7808,
+        "n": 1,
+        "p90": 7808.0,
+        "p95": 7808.0,
+        "p99": 7808.0
+      },
+      "static_polygons": 213
+    },
+    {
+      "area": "AREA13",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 16039,
+        "median": 16039.0,
+        "min": 16039,
+        "n": 1,
+        "p90": 16039.0,
+        "p95": 16039.0,
+        "p99": 16039.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 1,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 13234
+        },
+        "indexed": {
+          "bytes": 11856
+        },
+        "packed": {
+          "bytes": 11132
+        }
+      },
+      "runtime_section_candidate": 0,
+      "selected_for_viewer": false,
+      "source_bytes": 14600,
+      "source_static_bytes": 14600,
+      "static_only_cell_bytes": {
+        "max": 12678,
+        "median": 12678.0,
+        "min": 12678,
+        "n": 1,
+        "p90": 12678.0,
+        "p95": 12678.0,
+        "p99": 12678.0
+      },
+      "static_polygons": 370
+    },
+    {
+      "area": "AREA13",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 3395,
+        "median": 3395.0,
+        "min": 3395,
+        "n": 1,
+        "p90": 3395.0,
+        "p95": 3395.0,
+        "p99": 3395.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 2,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 0
+        },
+        "indexed": {
+          "bytes": 0
+        },
+        "packed": {
+          "bytes": 0
+        }
+      },
+      "runtime_section_candidate": 1,
+      "selected_for_viewer": false,
+      "source_bytes": 0,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA14",
+      "cell_count": 2,
+      "cells_working_set_bytes": {
+        "max": 64333,
+        "median": 64333.0,
+        "min": 64333,
+        "n": 2,
+        "p90": 64333.0,
+        "p95": 64333.0,
+        "p99": 64333.0
+      },
+      "dynamic_bank_bytes": 10766,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 1,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 64312
+        },
+        "indexed": {
+          "bytes": 58152
+        },
+        "packed": {
+          "bytes": 55275
+        }
+      },
+      "runtime_section_candidate": 0,
+      "selected_for_viewer": false,
+      "source_bytes": 68376,
+      "source_static_bytes": 57852,
+      "static_only_cell_bytes": {
+        "max": 53567,
+        "median": 53567.0,
+        "min": 53567,
+        "n": 2,
+        "p90": 53567.0,
+        "p95": 53567.0,
+        "p99": 53567.0
+      },
+      "static_polygons": 1283
+    },
+    {
+      "area": "AREA14",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 25363,
+        "median": 25363.0,
+        "min": 25363,
+        "n": 1,
+        "p90": 25363.0,
+        "p95": 25363.0,
+        "p99": 25363.0
+      },
+      "dynamic_bank_bytes": 5014,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 2,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 23936
+        },
+        "indexed": {
+          "bytes": 21448
+        },
+        "packed": {
+          "bytes": 20196
+        }
+      },
+      "runtime_section_candidate": 1,
+      "selected_for_viewer": false,
+      "source_bytes": 22500,
+      "source_static_bytes": 20704,
+      "static_only_cell_bytes": {
+        "max": 20349,
+        "median": 20349.0,
+        "min": 20349,
+        "n": 1,
+        "p90": 20349.0,
+        "p95": 20349.0,
+        "p99": 20349.0
+      },
+      "static_polygons": 435
+    },
+    {
+      "area": "AREA14",
+      "cell_count": 3,
+      "cells_working_set_bytes": {
+        "max": 27959,
+        "median": 27959.0,
+        "min": 27959,
+        "n": 3,
+        "p90": 27959.0,
+        "p95": 27959.0,
+        "p99": 27959.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 3,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 26734
+        },
+        "indexed": {
+          "bytes": 23342
+        },
+        "packed": {
+          "bytes": 22288
+        }
+      },
+      "runtime_section_candidate": 2,
+      "selected_for_viewer": false,
+      "source_bytes": 23180,
+      "source_static_bytes": 23180,
+      "static_only_cell_bytes": {
+        "max": 24598,
+        "median": 24598.0,
+        "min": 24598,
+        "n": 3,
+        "p90": 24598.0,
+        "p95": 24598.0,
+        "p99": 24598.0
+      },
+      "static_polygons": 493
+    },
+    {
+      "area": "AREA14",
+      "cell_count": 3,
+      "cells_working_set_bytes": {
+        "max": 35316,
+        "median": 35316.0,
+        "min": 35316,
+        "n": 3,
+        "p90": 35316.0,
+        "p95": 35316.0,
+        "p99": 35316.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 4,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 33264
+        },
+        "indexed": {
+          "bytes": 29918
+        },
+        "packed": {
+          "bytes": 28019
+        }
+      },
+      "runtime_section_candidate": 3,
+      "selected_for_viewer": false,
+      "source_bytes": 33636,
+      "source_static_bytes": 33636,
+      "static_only_cell_bytes": {
+        "max": 31955,
+        "median": 31955.0,
+        "min": 31955,
+        "n": 3,
+        "p90": 31955.0,
+        "p95": 31955.0,
+        "p99": 31955.0
+      },
+      "static_polygons": 719
+    },
+    {
+      "area": "AREA14",
+      "cell_count": 6,
+      "cells_working_set_bytes": {
+        "max": 30854,
+        "median": 30638.5,
+        "min": 26011,
+        "n": 6,
+        "p90": 30854.0,
+        "p95": 30854.0,
+        "p99": 30854.0
+      },
+      "dynamic_bank_bytes": 7981,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 5,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 29624
+        },
+        "indexed": {
+          "bytes": 26694
+        },
+        "packed": {
+          "bytes": 24188
+        }
+      },
+      "runtime_section_candidate": 4,
+      "selected_for_viewer": false,
+      "source_bytes": 29640,
+      "source_static_bytes": 23564,
+      "static_only_cell_bytes": {
+        "max": 22873,
+        "median": 22657.5,
+        "min": 18030,
+        "n": 6,
+        "p90": 22873.0,
+        "p95": 22873.0,
+        "p99": 22873.0
+      },
+      "static_polygons": 490
+    },
+    {
+      "area": "AREA14",
+      "cell_count": 6,
+      "cells_working_set_bytes": {
+        "max": 33096,
+        "median": 32836.0,
+        "min": 27564,
+        "n": 6,
+        "p90": 33096.0,
+        "p95": 33096.0,
+        "p99": 33096.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 6,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 31224
+        },
+        "indexed": {
+          "bytes": 26220
+        },
+        "packed": {
+          "bytes": 24649
+        }
+      },
+      "runtime_section_candidate": 5,
+      "selected_for_viewer": false,
+      "source_bytes": 31824,
+      "source_static_bytes": 31824,
+      "static_only_cell_bytes": {
+        "max": 29735,
+        "median": 29475.0,
+        "min": 24203,
+        "n": 6,
+        "p90": 29735.0,
+        "p95": 29735.0,
+        "p99": 29735.0
+      },
+      "static_polygons": 646
+    },
+    {
+      "area": "AREA14",
+      "cell_count": 2,
+      "cells_working_set_bytes": {
+        "max": 59880,
+        "median": 59880.0,
+        "min": 59880,
+        "n": 2,
+        "p90": 59880.0,
+        "p95": 59880.0,
+        "p99": 59880.0
+      },
+      "dynamic_bank_bytes": 8180,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 7,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 64918
+        },
+        "indexed": {
+          "bytes": 52716
+        },
+        "packed": {
+          "bytes": 49248
+        }
+      },
+      "runtime_section_candidate": 6,
+      "selected_for_viewer": false,
+      "source_bytes": 66644,
+      "source_static_bytes": 57324,
+      "static_only_cell_bytes": {
+        "max": 51700,
+        "median": 51700.0,
+        "min": 51700,
+        "n": 2,
+        "p90": 51700.0,
+        "p95": 51700.0,
+        "p99": 51700.0
+      },
+      "static_polygons": 1294
+    },
+    {
+      "area": "AREA14",
+      "cell_count": 4,
+      "cells_working_set_bytes": {
+        "max": 59947,
+        "median": 59947.0,
+        "min": 59947,
+        "n": 4,
+        "p90": 59947.0,
+        "p95": 59947.0,
+        "p99": 59947.0
+      },
+      "dynamic_bank_bytes": 14667,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 8,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 62488
+        },
+        "indexed": {
+          "bytes": 55222
+        },
+        "packed": {
+          "bytes": 51742
+        }
+      },
+      "runtime_section_candidate": 7,
+      "selected_for_viewer": true,
+      "source_bytes": 64044,
+      "source_static_bytes": 46584,
+      "static_only_cell_bytes": {
+        "max": 45280,
+        "median": 45280.0,
+        "min": 45280,
+        "n": 4,
+        "p90": 45280.0,
+        "p95": 45280.0,
+        "p99": 45280.0
+      },
+      "static_polygons": 980
+    },
+    {
+      "area": "AREA16",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 536,
+        "median": 536.0,
+        "min": 536,
+        "n": 1,
+        "p90": 536.0,
+        "p95": 536.0,
+        "p99": 536.0
+      },
+      "dynamic_bank_bytes": 502,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 1,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 0
+        },
+        "indexed": {
+          "bytes": 0
+        },
+        "packed": {
+          "bytes": 0
+        }
+      },
+      "runtime_section_candidate": 0,
+      "selected_for_viewer": false,
+      "source_bytes": 0,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA16",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 536,
+        "median": 536.0,
+        "min": 536,
+        "n": 1,
+        "p90": 536.0,
+        "p95": 536.0,
+        "p99": 536.0
+      },
+      "dynamic_bank_bytes": 502,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 2,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 0
+        },
+        "indexed": {
+          "bytes": 0
+        },
+        "packed": {
+          "bytes": 0
+        }
+      },
+      "runtime_section_candidate": 1,
+      "selected_for_viewer": false,
+      "source_bytes": 0,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA16",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 536,
+        "median": 536.0,
+        "min": 536,
+        "n": 1,
+        "p90": 536.0,
+        "p95": 536.0,
+        "p99": 536.0
+      },
+      "dynamic_bank_bytes": 502,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 3,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 0
+        },
+        "indexed": {
+          "bytes": 0
+        },
+        "packed": {
+          "bytes": 0
+        }
+      },
+      "runtime_section_candidate": 2,
+      "selected_for_viewer": false,
+      "source_bytes": 0,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA16",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 3395,
+        "median": 3395.0,
+        "min": 3395,
+        "n": 1,
+        "p90": 3395.0,
+        "p95": 3395.0,
+        "p99": 3395.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 4,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 3162
+        },
+        "indexed": {
+          "bytes": 3174
+        },
+        "packed": {
+          "bytes": 2859
+        }
+      },
+      "runtime_section_candidate": 3,
+      "selected_for_viewer": false,
+      "source_bytes": 4028,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA16",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 3395,
+        "median": 3395.0,
+        "min": 3395,
+        "n": 1,
+        "p90": 3395.0,
+        "p95": 3395.0,
+        "p99": 3395.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 5,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 3162
+        },
+        "indexed": {
+          "bytes": 3174
+        },
+        "packed": {
+          "bytes": 2859
+        }
+      },
+      "runtime_section_candidate": 4,
+      "selected_for_viewer": false,
+      "source_bytes": 4028,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA16",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 6175,
+        "median": 6175.0,
+        "min": 6175,
+        "n": 1,
+        "p90": 6175.0,
+        "p95": 6175.0,
+        "p99": 6175.0
+      },
+      "dynamic_bank_bytes": 6141,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 6,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 6074
+        },
+        "indexed": {
+          "bytes": 6134
+        },
+        "packed": {
+          "bytes": 5639
+        }
+      },
+      "runtime_section_candidate": 5,
+      "selected_for_viewer": false,
+      "source_bytes": 7276,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA16",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 3395,
+        "median": 3395.0,
+        "min": 3395,
+        "n": 1,
+        "p90": 3395.0,
+        "p95": 3395.0,
+        "p99": 3395.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 7,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 3162
+        },
+        "indexed": {
+          "bytes": 3174
+        },
+        "packed": {
+          "bytes": 2859
+        }
+      },
+      "runtime_section_candidate": 6,
+      "selected_for_viewer": false,
+      "source_bytes": 4028,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA17",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 536,
+        "median": 536.0,
+        "min": 536,
+        "n": 1,
+        "p90": 536.0,
+        "p95": 536.0,
+        "p99": 536.0
+      },
+      "dynamic_bank_bytes": 502,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 1,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 0
+        },
+        "indexed": {
+          "bytes": 0
+        },
+        "packed": {
+          "bytes": 0
+        }
+      },
+      "runtime_section_candidate": 0,
+      "selected_for_viewer": false,
+      "source_bytes": 0,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA17",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 3395,
+        "median": 3395.0,
+        "min": 3395,
+        "n": 1,
+        "p90": 3395.0,
+        "p95": 3395.0,
+        "p99": 3395.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 2,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 3162
+        },
+        "indexed": {
+          "bytes": 3174
+        },
+        "packed": {
+          "bytes": 2859
+        }
+      },
+      "runtime_section_candidate": 1,
+      "selected_for_viewer": false,
+      "source_bytes": 4028,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA17",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 3395,
+        "median": 3395.0,
+        "min": 3395,
+        "n": 1,
+        "p90": 3395.0,
+        "p95": 3395.0,
+        "p99": 3395.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 3,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 3162
+        },
+        "indexed": {
+          "bytes": 3174
+        },
+        "packed": {
+          "bytes": 2859
+        }
+      },
+      "runtime_section_candidate": 2,
+      "selected_for_viewer": false,
+      "source_bytes": 4028,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA17",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 3395,
+        "median": 3395.0,
+        "min": 3395,
+        "n": 1,
+        "p90": 3395.0,
+        "p95": 3395.0,
+        "p99": 3395.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 4,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 3162
+        },
+        "indexed": {
+          "bytes": 3174
+        },
+        "packed": {
+          "bytes": 2859
+        }
+      },
+      "runtime_section_candidate": 3,
+      "selected_for_viewer": false,
+      "source_bytes": 4028,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA17",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 3395,
+        "median": 3395.0,
+        "min": 3395,
+        "n": 1,
+        "p90": 3395.0,
+        "p95": 3395.0,
+        "p99": 3395.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 5,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 3162
+        },
+        "indexed": {
+          "bytes": 3174
+        },
+        "packed": {
+          "bytes": 2859
+        }
+      },
+      "runtime_section_candidate": 4,
+      "selected_for_viewer": false,
+      "source_bytes": 4028,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA17",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 3395,
+        "median": 3395.0,
+        "min": 3395,
+        "n": 1,
+        "p90": 3395.0,
+        "p95": 3395.0,
+        "p99": 3395.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 6,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 3162
+        },
+        "indexed": {
+          "bytes": 3174
+        },
+        "packed": {
+          "bytes": 2859
+        }
+      },
+      "runtime_section_candidate": 5,
+      "selected_for_viewer": false,
+      "source_bytes": 4028,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA17",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 536,
+        "median": 536.0,
+        "min": 536,
+        "n": 1,
+        "p90": 536.0,
+        "p95": 536.0,
+        "p99": 536.0
+      },
+      "dynamic_bank_bytes": 502,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 7,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 0
+        },
+        "indexed": {
+          "bytes": 0
+        },
+        "packed": {
+          "bytes": 0
+        }
+      },
+      "runtime_section_candidate": 6,
+      "selected_for_viewer": false,
+      "source_bytes": 0,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA17",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 536,
+        "median": 536.0,
+        "min": 536,
+        "n": 1,
+        "p90": 536.0,
+        "p95": 536.0,
+        "p99": 536.0
+      },
+      "dynamic_bank_bytes": 502,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 8,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 0
+        },
+        "indexed": {
+          "bytes": 0
+        },
+        "packed": {
+          "bytes": 0
+        }
+      },
+      "runtime_section_candidate": 7,
+      "selected_for_viewer": false,
+      "source_bytes": 0,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA17",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 536,
+        "median": 536.0,
+        "min": 536,
+        "n": 1,
+        "p90": 536.0,
+        "p95": 536.0,
+        "p99": 536.0
+      },
+      "dynamic_bank_bytes": 502,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 9,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 0
+        },
+        "indexed": {
+          "bytes": 0
+        },
+        "packed": {
+          "bytes": 0
+        }
+      },
+      "runtime_section_candidate": 8,
+      "selected_for_viewer": false,
+      "source_bytes": 0,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA17",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 536,
+        "median": 536.0,
+        "min": 536,
+        "n": 1,
+        "p90": 536.0,
+        "p95": 536.0,
+        "p99": 536.0
+      },
+      "dynamic_bank_bytes": 502,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 10,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 0
+        },
+        "indexed": {
+          "bytes": 0
+        },
+        "packed": {
+          "bytes": 0
+        }
+      },
+      "runtime_section_candidate": 9,
+      "selected_for_viewer": false,
+      "source_bytes": 0,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA17",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 536,
+        "median": 536.0,
+        "min": 536,
+        "n": 1,
+        "p90": 536.0,
+        "p95": 536.0,
+        "p99": 536.0
+      },
+      "dynamic_bank_bytes": 502,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 11,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 0
+        },
+        "indexed": {
+          "bytes": 0
+        },
+        "packed": {
+          "bytes": 0
+        }
+      },
+      "runtime_section_candidate": 10,
+      "selected_for_viewer": false,
+      "source_bytes": 0,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA18",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 536,
+        "median": 536.0,
+        "min": 536,
+        "n": 1,
+        "p90": 536.0,
+        "p95": 536.0,
+        "p99": 536.0
+      },
+      "dynamic_bank_bytes": 502,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 1,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 0
+        },
+        "indexed": {
+          "bytes": 0
+        },
+        "packed": {
+          "bytes": 0
+        }
+      },
+      "runtime_section_candidate": 0,
+      "selected_for_viewer": false,
+      "source_bytes": 0,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA18",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 16324,
+        "median": 16324.0,
+        "min": 16324,
+        "n": 1,
+        "p90": 16324.0,
+        "p95": 16324.0,
+        "p99": 16324.0
+      },
+      "dynamic_bank_bytes": 5108,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 2,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 18168
+        },
+        "indexed": {
+          "bytes": 15954
+        },
+        "packed": {
+          "bytes": 14732
+        }
+      },
+      "runtime_section_candidate": 1,
+      "selected_for_viewer": false,
+      "source_bytes": 18808,
+      "source_static_bytes": 12584,
+      "static_only_cell_bytes": {
+        "max": 11216,
+        "median": 11216.0,
+        "min": 11216,
+        "n": 1,
+        "p90": 11216.0,
+        "p95": 11216.0,
+        "p99": 11216.0
+      },
+      "static_polygons": 256
+    },
+    {
+      "area": "AREA18",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 3395,
+        "median": 3395.0,
+        "min": 3395,
+        "n": 1,
+        "p90": 3395.0,
+        "p95": 3395.0,
+        "p99": 3395.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 3,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 3162
+        },
+        "indexed": {
+          "bytes": 3174
+        },
+        "packed": {
+          "bytes": 2859
+        }
+      },
+      "runtime_section_candidate": 2,
+      "selected_for_viewer": false,
+      "source_bytes": 4028,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA19",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 536,
+        "median": 536.0,
+        "min": 536,
+        "n": 1,
+        "p90": 536.0,
+        "p95": 536.0,
+        "p99": 536.0
+      },
+      "dynamic_bank_bytes": 502,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 1,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 0
+        },
+        "indexed": {
+          "bytes": 0
+        },
+        "packed": {
+          "bytes": 0
+        }
+      },
+      "runtime_section_candidate": 0,
+      "selected_for_viewer": false,
+      "source_bytes": 0,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA19",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 3395,
+        "median": 3395.0,
+        "min": 3395,
+        "n": 1,
+        "p90": 3395.0,
+        "p95": 3395.0,
+        "p99": 3395.0
+      },
+      "dynamic_bank_bytes": 3361,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 2,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 3162
+        },
+        "indexed": {
+          "bytes": 3174
+        },
+        "packed": {
+          "bytes": 2859
+        }
+      },
+      "runtime_section_candidate": 1,
+      "selected_for_viewer": false,
+      "source_bytes": 4028,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    },
+    {
+      "area": "AREA19",
+      "cell_count": 1,
+      "cells_working_set_bytes": {
+        "max": 536,
+        "median": 536.0,
+        "min": 536,
+        "n": 1,
+        "p90": 536.0,
+        "p95": 536.0,
+        "p99": 536.0
+      },
+      "dynamic_bank_bytes": 502,
+      "dynamic_residency": "all_unique_base_and_section_banks_upper_bound_not_observed_active",
+      "evidence": "berechnet/simuliert",
+      "group": 3,
+      "layouts": {
+        "corner_indexed": {
+          "bytes": 0
+        },
+        "indexed": {
+          "bytes": 0
+        },
+        "packed": {
+          "bytes": 0
+        }
+      },
+      "runtime_section_candidate": 2,
+      "selected_for_viewer": false,
+      "source_bytes": 0,
+      "source_static_bytes": 0,
+      "static_only_cell_bytes": {
+        "max": 34,
+        "median": 34.0,
+        "min": 34,
+        "n": 1,
+        "p90": 34.0,
+        "p95": 34.0,
+        "p99": 34.0
+      },
+      "static_polygons": 0
+    }
+  ],
+  "input_language_index": 0,
+  "layouts_totals_load_records": {
+    "corner_indexed": 7742248,
+    "indexed": 6539896,
+    "packed": 6173439
+  },
+  "limitations": [
+    "No claim of real gameplay visibility, frame rate or real dynamic residency.",
+    "Static candidate kind 0x50 does not prove absence of scripted movement/deformation.",
+    "FOUR, WHM, APD, WSS, textures and audio are not modified; dynamic bindings remain unknown.",
+    "Packed geometry retains exact Q0 source coordinates, UVs, colors, normals, commands and padding.",
+    "Chunk-local source ordinal maps cost 4 bytes per polygon; source manifest is held off device.",
+    "Budgets must additionally include converter consumer code, staging, transforms, render lists and other pools."
+  ],
+  "runtime_gameplay": false,
+  "schema_version": 1,
+  "selected_viewer_groups": [
+    {
+      "area": "AREA00",
+      "group": 1
+    },
+    {
+      "area": "AREA00",
+      "group": 2
+    },
+    {
+      "area": "AREA00",
+      "group": 3
+    },
+    {
+      "area": "AREA03",
+      "group": 5
+    },
+    {
+      "area": "AREA04",
+      "group": 6
+    },
+    {
+      "area": "AREA05",
+      "group": 1
+    },
+    {
+      "area": "AREA05",
+      "group": 3
+    },
+    {
+      "area": "AREA06",
+      "group": 1
+    },
+    {
+      "area": "AREA09",
+      "group": 1
+    },
+    {
+      "area": "AREA09",
+      "group": 2
+    },
+    {
+      "area": "AREA14",
+      "group": 8
+    }
+  ],
+  "source_bytes_load_records": 8424760,
+  "sources": [
+    {
+      "path": "reports/resources/resource_blocks.json",
+      "sha256": "18530a51aa0bacbcc6b2b675122491a256d47c2eefd1bc5701ebee166787acd0"
+    },
+    {
+      "path": "reports/resources/assets.json",
+      "sha256": "bd3ac7089557b4890d852c1f0af6b8679e32a2f28be13844185ab738d8ed3110"
+    },
+    {
+      "path": "reports/resources/load_groups.json",
+      "sha256": "15311cfe2caa5b252f38ad7ef8841a2dc470eb368f5a8ba47d0507c307f1f7cf"
+    }
+  ],
+  "unique_source_meshes": 109
+}

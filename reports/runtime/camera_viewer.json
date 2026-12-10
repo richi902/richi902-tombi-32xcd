@@ -1,0 +1,449 @@
+{
+  "schema_version": 1,
+  "evidence": "gemessen_HLE_scroll_words_and_berechnet_fixedpoint_values",
+  "mode": "scroll_coordinates_only_no_world_camera_inference",
+  "trace_sha256": "791a93949a2e1c11aa69c2b79f9e0aa455a407b6002100151e8530d9149ec5de",
+  "source_evidence": [
+    {
+      "reference_commit": "354570dd193441a81a77d1f9b83fe32743942b02",
+      "path": "include/tomba/camera.h",
+      "sha256": "9e6a532f1f5d8e63a30998d6e8152d95860151b853eb0ffd58a627565957a06a"
+    },
+    {
+      "reference_commit": "354570dd193441a81a77d1f9b83fe32743942b02",
+      "path": "src/initSectionCamera.c",
+      "sha256": "29d18c345e95f0d16bfec08558580861ea2dfffbffd08c9739620d77b1c3bf35"
+    },
+    {
+      "reference_commit": "354570dd193441a81a77d1f9b83fe32743942b02",
+      "path": "src/computeCameraMatrix.c",
+      "sha256": "430e6e2d03db225901b1312990dcce17ff762df1dd1f9b1a26491a6c0abc2c15"
+    }
+  ],
+  "coverage": {
+    "draw_table_rows": 5757,
+    "excluded_tables": {
+      "unsupported_trace_class": 906,
+      "gameplay_running_not_confirmed": 1902
+    },
+    "source_counter_key": "frame",
+    "counter_unit": "one_DrawOTag_table_submission_not_video_frame"
+  },
+  "segments": [
+    {
+      "area": 0,
+      "group": 1,
+      "section": 0,
+      "trace_class": "normal_new_game_input",
+      "category": "normal_input_hle_observed",
+      "scenario": "new_game",
+      "samples": 921,
+      "first_table_counter": 1054,
+      "last_table_counter": 1974,
+      "source_geometry_sha256": "fb1d3df7123045847c1f66414610a86a21538a9c78f894ec7ec03e28e625a23f",
+      "outside_cells_count": null,
+      "cell_membership_status": "not_evaluated_scroll_is_not_world_camera",
+      "world_overlay_applied": false,
+      "artifacts": [
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-runtime-v3/000_normal_new_game_input_AREA00_1/viewer.json",
+          "sha256": "8a1ce0bfbf2b10357058ef747e7b23b83cafc5eef5d0942348933a60f376972f"
+        },
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-runtime-v3/000_normal_new_game_input_AREA00_1/geometry.html",
+          "sha256": "12407c14246bc5f4a9ff324d4e5bb81cab81ddd4217fa015303e63f3f595e43e"
+        },
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-runtime-v3/000_normal_new_game_input_AREA00_1/index.html",
+          "sha256": "a07406d7f1bb89865516bd2a032bec6953567285c73d3e59637dd1c6872d960c"
+        }
+      ]
+    },
+    {
+      "area": 6,
+      "group": 1,
+      "section": 0,
+      "trace_class": "artificial_debug_select",
+      "category": "artificial_debug_select_hle_observed",
+      "scenario": "AREA06/group1",
+      "samples": 180,
+      "first_table_counter": 1237,
+      "last_table_counter": 1416,
+      "source_geometry_sha256": "c3cf2c14b4cdf57b0e312b23adbcad7eb64cbd9396019c99702943d9551e9719",
+      "outside_cells_count": null,
+      "cell_membership_status": "not_evaluated_scroll_is_not_world_camera",
+      "world_overlay_applied": false,
+      "artifacts": [
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-runtime-v3/001_artificial_debug_select_AREA06_1/viewer.json",
+          "sha256": "7445c5748eb3e649099053b6f4123f03d43fc710c3b2670f79189e3e77708022"
+        },
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-runtime-v3/001_artificial_debug_select_AREA06_1/geometry.html",
+          "sha256": "61464fc1c5d443d7f9def80b906fe23a8a8819c928a9fbb6bacbfc7690c6a7e1"
+        },
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-runtime-v3/001_artificial_debug_select_AREA06_1/index.html",
+          "sha256": "4145bd2d9263ead7deb88ff0d518ebf90c8264f8c5ce44e50157650660400af6"
+        }
+      ]
+    },
+    {
+      "area": 9,
+      "group": 1,
+      "section": 0,
+      "trace_class": "artificial_debug_select",
+      "category": "artificial_debug_select_hle_observed",
+      "scenario": "AREA09/group1",
+      "samples": 163,
+      "first_table_counter": 1237,
+      "last_table_counter": 1399,
+      "source_geometry_sha256": "55276f2971264a518098aaeccec1c6005583ba9d074e64c25217a85ffa431098",
+      "outside_cells_count": null,
+      "cell_membership_status": "not_evaluated_scroll_is_not_world_camera",
+      "world_overlay_applied": false,
+      "artifacts": [
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-runtime-v3/002_artificial_debug_select_AREA09_1/viewer.json",
+          "sha256": "b32560ba95ce8d6c869f275a13ca1a25a33a0d9a5c7c060b71ec724b66393307"
+        },
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-runtime-v3/002_artificial_debug_select_AREA09_1/geometry.html",
+          "sha256": "1d71b478b024d5c20ffcb261d4a144346b6207fb8816139aea6076e22531366e"
+        },
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-runtime-v3/002_artificial_debug_select_AREA09_1/index.html",
+          "sha256": "ad52581d557386bc4a29b14fbe01473fb319321f1e837bdd1234f86622c2c3ea"
+        }
+      ]
+    },
+    {
+      "area": 3,
+      "group": 5,
+      "section": 4,
+      "trace_class": "artificial_debug_select",
+      "category": "artificial_debug_select_hle_observed",
+      "scenario": "AREA03/group5",
+      "samples": 164,
+      "first_table_counter": 1253,
+      "last_table_counter": 1416,
+      "source_geometry_sha256": "5f467fc33336b94c18de652fc01322b2dbf040f542d66bf260aee42eebc98c30",
+      "outside_cells_count": null,
+      "cell_membership_status": "not_evaluated_scroll_is_not_world_camera",
+      "world_overlay_applied": false,
+      "artifacts": [
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-runtime-v3/003_artificial_debug_select_AREA03_5/viewer.json",
+          "sha256": "9d3648bbd58b1d8bbcb91d38dd26255c6fa01f6953ac0c3c76348a628b67d738"
+        },
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-runtime-v3/003_artificial_debug_select_AREA03_5/geometry.html",
+          "sha256": "b7d329a016c0becd872066ff4cfe7df75f121141ee6a4324eaf04bba4ec7a530"
+        },
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-runtime-v3/003_artificial_debug_select_AREA03_5/index.html",
+          "sha256": "7c16067089f256baf9d22cb2ccdbc7bea9b90db67c55c535663174cb1f03bd6d"
+        }
+      ]
+    },
+    {
+      "area": 9,
+      "group": 2,
+      "section": 1,
+      "trace_class": "artificial_debug_select",
+      "category": "artificial_debug_select_hle_observed",
+      "scenario": "AREA09/group2",
+      "samples": 164,
+      "first_table_counter": 1253,
+      "last_table_counter": 1416,
+      "source_geometry_sha256": "225c1f714e1e457b1f262f6dfa2913c6a468b889e010509f6c225db399640cf0",
+      "outside_cells_count": null,
+      "cell_membership_status": "not_evaluated_scroll_is_not_world_camera",
+      "world_overlay_applied": false,
+      "artifacts": [
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-runtime-v3/004_artificial_debug_select_AREA09_2/viewer.json",
+          "sha256": "669474c0fce3b8bcad01812f33a72b022ab573e8e1e7152cb3799025232cf187"
+        },
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-runtime-v3/004_artificial_debug_select_AREA09_2/geometry.html",
+          "sha256": "cc4f8b03c49d36f2c60265cf586d7f612743ce3afd2d2d8db40f06dc3513a532"
+        },
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-runtime-v3/004_artificial_debug_select_AREA09_2/index.html",
+          "sha256": "a5cd4777da376e03d3ee6e69148c671a64a6293ced9e7ce519b173949ab17255"
+        }
+      ]
+    },
+    {
+      "area": 5,
+      "group": 1,
+      "section": 0,
+      "trace_class": "artificial_debug_select",
+      "category": "artificial_debug_select_hle_observed",
+      "scenario": "AREA05/group1",
+      "samples": 176,
+      "first_table_counter": 1241,
+      "last_table_counter": 1416,
+      "source_geometry_sha256": "9febed36007e5deaa1e479d319d9e44cc7f21aa753bbc1b0b72c96f450dc93bb",
+      "outside_cells_count": null,
+      "cell_membership_status": "not_evaluated_scroll_is_not_world_camera",
+      "world_overlay_applied": false,
+      "artifacts": [
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-runtime-v3/005_artificial_debug_select_AREA05_1/viewer.json",
+          "sha256": "23bc0a8327cf8128ecd8b1b5fb49a8ab6ad4973e3453fcb376ec77856210117d"
+        },
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-runtime-v3/005_artificial_debug_select_AREA05_1/geometry.html",
+          "sha256": "6996cf2d6ea8c6721f233546008e3e6c92f24e00732e250f6af5a63607dc25e5"
+        },
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-runtime-v3/005_artificial_debug_select_AREA05_1/index.html",
+          "sha256": "107d00829b6f49ded720a137514137cb2a3a3b5bc3bc8f6ee666396ac03ca18b"
+        }
+      ]
+    },
+    {
+      "area": 5,
+      "group": 3,
+      "section": 2,
+      "trace_class": "artificial_debug_select",
+      "category": "artificial_debug_select_hle_observed",
+      "scenario": "AREA05/group3",
+      "samples": 176,
+      "first_table_counter": 1241,
+      "last_table_counter": 1416,
+      "source_geometry_sha256": "93ca6d05fde2e56a079f4fd969a5a93e767674948903a45e8820e0dbca53418a",
+      "outside_cells_count": null,
+      "cell_membership_status": "not_evaluated_scroll_is_not_world_camera",
+      "world_overlay_applied": false,
+      "artifacts": [
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-runtime-v3/006_artificial_debug_select_AREA05_3/viewer.json",
+          "sha256": "fa7140b6ae3e9a8f385cd2a1739c69644367111fadfd6e992970f142a89e4d0c"
+        },
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-runtime-v3/006_artificial_debug_select_AREA05_3/geometry.html",
+          "sha256": "0e6101897e1efdd4ee8fe93acd76fabdd04f2986021bfff0690cf59b404b53c4"
+        },
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-runtime-v3/006_artificial_debug_select_AREA05_3/index.html",
+          "sha256": "cf3d05dacddae1f5c719c295cf4aa39dd8e3aecbfe8703b95a5fb7a97e1517a0"
+        }
+      ]
+    },
+    {
+      "area": 0,
+      "group": 1,
+      "section": 0,
+      "trace_class": "artificial_debug_select",
+      "category": "artificial_debug_select_hle_observed",
+      "scenario": "AREA00/group1",
+      "samples": 176,
+      "first_table_counter": 1235,
+      "last_table_counter": 1410,
+      "source_geometry_sha256": "fb1d3df7123045847c1f66414610a86a21538a9c78f894ec7ec03e28e625a23f",
+      "outside_cells_count": null,
+      "cell_membership_status": "not_evaluated_scroll_is_not_world_camera",
+      "world_overlay_applied": false,
+      "artifacts": [
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-runtime-v3/007_artificial_debug_select_AREA00_1/viewer.json",
+          "sha256": "d1f0921a1494f81160363fb8eb21d9fc9018f04317d1b90ab7ea9aa73a9129be"
+        },
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-runtime-v3/007_artificial_debug_select_AREA00_1/geometry.html",
+          "sha256": "75cb3c6bb63e6ed8321df4fe5ab2d6dc312e880d63cecd5699762086f039afb3"
+        },
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-runtime-v3/007_artificial_debug_select_AREA00_1/index.html",
+          "sha256": "2128c83fe23bbde046212c133f20c053efc2ae7db16a39dd7e71f9214df81453"
+        }
+      ]
+    },
+    {
+      "area": 0,
+      "group": 2,
+      "section": 1,
+      "trace_class": "artificial_debug_select",
+      "category": "artificial_debug_select_hle_observed",
+      "scenario": "AREA00/group2",
+      "samples": 131,
+      "first_table_counter": 1235,
+      "last_table_counter": 1365,
+      "source_geometry_sha256": "a4f1791ddbd499a7b99c3363f73ba217ff7790c9674362244a12544c5a6c905a",
+      "outside_cells_count": null,
+      "cell_membership_status": "not_evaluated_scroll_is_not_world_camera",
+      "world_overlay_applied": false,
+      "artifacts": [
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-runtime-v3/008_artificial_debug_select_AREA00_2/viewer.json",
+          "sha256": "267ca57b4f8c0d233c54f15cbc0665b0b4f3a106f6e501bb1ecff954cb72eeab"
+        },
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-runtime-v3/008_artificial_debug_select_AREA00_2/geometry.html",
+          "sha256": "68e9d6a71c04d77e58bff500714b486df9cf5261b7e45df72a5467c3c10f7031"
+        },
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-runtime-v3/008_artificial_debug_select_AREA00_2/index.html",
+          "sha256": "5261cfa6d901fc95d14e88cff687d3ba8622e979fc9cb0d0be5cd5cf8bedf0b0"
+        }
+      ]
+    },
+    {
+      "area": 0,
+      "group": 3,
+      "section": 2,
+      "trace_class": "artificial_debug_select",
+      "category": "artificial_debug_select_hle_observed",
+      "scenario": "AREA00/group3",
+      "samples": 163,
+      "first_table_counter": 1235,
+      "last_table_counter": 1397,
+      "source_geometry_sha256": "fa46300a8a1b82a6ade2e0d72019b68cd53736b1527bc86a03dec4b799d7e781",
+      "outside_cells_count": null,
+      "cell_membership_status": "not_evaluated_scroll_is_not_world_camera",
+      "world_overlay_applied": false,
+      "artifacts": [
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-runtime-v3/009_artificial_debug_select_AREA00_3/viewer.json",
+          "sha256": "e3b109729454c5fce346211e46485d46268862ccbd0621bc87eb667bf5732d5b"
+        },
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-runtime-v3/009_artificial_debug_select_AREA00_3/geometry.html",
+          "sha256": "09249ccb9725da053a17ee912075ba4775f39f320fa5d3469d6ab7effb091412"
+        },
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-runtime-v3/009_artificial_debug_select_AREA00_3/index.html",
+          "sha256": "ec3fefa915990bbe70f29b68f37b8f12548905b1558b8058d95e94c4584aee99"
+        }
+      ]
+    },
+    {
+      "area": 13,
+      "group": 1,
+      "section": 0,
+      "trace_class": "artificial_debug_select",
+      "category": "artificial_debug_select_hle_observed",
+      "scenario": "AREA13/group1",
+      "samples": 188,
+      "first_table_counter": 1229,
+      "last_table_counter": 1416,
+      "source_geometry_sha256": null,
+      "outside_cells_count": null,
+      "cell_membership_status": "not_evaluated_scroll_is_not_world_camera",
+      "world_overlay_applied": false,
+      "artifacts": [
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-runtime-v3/010_artificial_debug_select_AREA13_1/viewer.json",
+          "sha256": "bc12976cf1d7981478f1ab36dc0f85f61fff67baef6af9d8a15f9c25f7987de2"
+        },
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-runtime-v3/010_artificial_debug_select_AREA13_1/geometry.html",
+          "sha256": "21e7eb085c0fb2e1eb2d1912b57a23325aa2cf10d74f042de7044a9f0557466c"
+        },
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-runtime-v3/010_artificial_debug_select_AREA13_1/index.html",
+          "sha256": "fe945519d6a417ec99816fc2eccb06aa61fd813fdb1f8a81f9a0fb75826abe30"
+        }
+      ]
+    },
+    {
+      "area": 2,
+      "group": 2,
+      "section": 1,
+      "trace_class": "artificial_debug_select",
+      "category": "artificial_debug_select_hle_observed",
+      "scenario": "AREA02/group2",
+      "samples": 159,
+      "first_table_counter": 1258,
+      "last_table_counter": 1416,
+      "source_geometry_sha256": null,
+      "outside_cells_count": null,
+      "cell_membership_status": "not_evaluated_scroll_is_not_world_camera",
+      "world_overlay_applied": false,
+      "artifacts": [
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-runtime-v3/011_artificial_debug_select_AREA02_2/viewer.json",
+          "sha256": "d8edfaf1f19f6b80ee5cebfc1f5fb1595c7f3df7c2d4a3b10b56d1775c1eb379"
+        },
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-runtime-v3/011_artificial_debug_select_AREA02_2/geometry.html",
+          "sha256": "21e7eb085c0fb2e1eb2d1912b57a23325aa2cf10d74f042de7044a9f0557466c"
+        },
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-runtime-v3/011_artificial_debug_select_AREA02_2/index.html",
+          "sha256": "87d919253f92ecec6f5852fb211d8726cb4f80caa6f7d6947b796964e9e17f78"
+        }
+      ]
+    },
+    {
+      "area": 4,
+      "group": 15,
+      "section": 14,
+      "trace_class": "artificial_debug_select",
+      "category": "artificial_debug_select_hle_observed",
+      "scenario": "AREA04/group15",
+      "samples": 188,
+      "first_table_counter": 1229,
+      "last_table_counter": 1416,
+      "source_geometry_sha256": null,
+      "outside_cells_count": null,
+      "cell_membership_status": "not_evaluated_scroll_is_not_world_camera",
+      "world_overlay_applied": false,
+      "artifacts": [
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-runtime-v3/012_artificial_debug_select_AREA04_15/viewer.json",
+          "sha256": "66ab37ec32db79e5e0ea1c119fb58e41016b60c1648e81ff1b28b25715da9484"
+        },
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-runtime-v3/012_artificial_debug_select_AREA04_15/geometry.html",
+          "sha256": "21e7eb085c0fb2e1eb2d1912b57a23325aa2cf10d74f042de7044a9f0557466c"
+        },
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-runtime-v3/012_artificial_debug_select_AREA04_15/index.html",
+          "sha256": "c2c139583dca7e6a74f4abd9ce89a744313302e184a875d794155adf2face38b"
+        }
+      ]
+    }
+  ],
+  "missing_geometry": [
+    {
+      "area": 13,
+      "group": 1,
+      "trace_class": "artificial_debug_select",
+      "scenario": "AREA13/group1",
+      "samples": 188,
+      "reason": "no_selected_geometry_viewer_payload"
+    },
+    {
+      "area": 2,
+      "group": 2,
+      "trace_class": "artificial_debug_select",
+      "scenario": "AREA02/group2",
+      "samples": 159,
+      "reason": "no_selected_geometry_viewer_payload"
+    },
+    {
+      "area": 4,
+      "group": 15,
+      "trace_class": "artificial_debug_select",
+      "scenario": "AREA04/group15",
+      "samples": 188,
+      "reason": "no_selected_geometry_viewer_payload"
+    }
+  ],
+  "index": {
+    "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-runtime-v3/index.html",
+    "sha256": "4d1634c9ce50dcb3ded515881650ccbc4d5e381add28b2bf4be974b1adc9eecb"
+  },
+  "limitations": [
+    "HLE-observed reference behavior is not PS1 hardware or target-hardware performance.",
+    "Signed16.16 CAMERA_SCROLL.pos has offsets and potentially swapped axes, not a proven world-camera eye.",
+    "No coordinates were clamped, no nearest cells assigned; outside-cell counts are unknown because coordinate spaces differ.",
+    "Only gameplay_running=true DrawOTag-table samples in recognized normal-input or debug-select classes are exported.",
+    "The historical source key frame increments once per DrawOTag table submission, not per real video frame; no sampling rate is inferred.",
+    "Static geometry cell selection remains a separate synthetic diagnostic; it is not synchronized to observed scroll samples."
+  ]
+}

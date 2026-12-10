@@ -1,0 +1,418 @@
+{
+  "schema_version": 1,
+  "evidence": "berechnet",
+  "status": "offline_diagnostic_not_gameplay",
+  "sections": [
+    {
+      "area": "AREA00",
+      "group": 1,
+      "input_sha256": "fb1d3df7123045847c1f66414610a86a21538a9c78f894ec7ec03e28e625a23f",
+      "comparison": {
+        "status": "berechnet",
+        "original_polygons": 3721,
+        "converted_polygons": 3721,
+        "mismatched_polygons": 0,
+        "exact_coordinate_attribute_order_match": true,
+        "comparison_fields": [
+          "batch",
+          "colors",
+          "corner_tail_hex",
+          "material",
+          "object",
+          "prefix_hex",
+          "trailer_hex",
+          "vertices"
+        ],
+        "limitation": "Complete payload record equality includes raw corner/prefix/trailer attributes when supplied; it is not texture rasterization, lighting, draw-order, animation or gameplay equivalence."
+      },
+      "path_kind": "synthetic_aabb_sweep_not_gameplay",
+      "geometry_scope": "kind_0x50_static_candidate_only_unplaced_dynamic_banks_excluded",
+      "camera_samples": 7,
+      "cells": 7,
+      "artifacts": [
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-v2/AREA00_1/viewer.html",
+          "sha256": "7b5a65d3ac2462879fd7c8eb6af55898347bd050481e88aa4f796e88ee3fdca5"
+        },
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-v2/AREA00_1/comparison.png",
+          "sha256": "d10be40c57c8d89643007e808482801b5411da87334dd8dd909dedd9a87cdea7"
+        }
+      ],
+      "evidence": "berechnet",
+      "image_mode": "orthographic_wireframe_same_projection_no_textures"
+    },
+    {
+      "area": "AREA00",
+      "group": 2,
+      "input_sha256": "a4f1791ddbd499a7b99c3363f73ba217ff7790c9674362244a12544c5a6c905a",
+      "comparison": {
+        "status": "berechnet",
+        "original_polygons": 3721,
+        "converted_polygons": 3721,
+        "mismatched_polygons": 0,
+        "exact_coordinate_attribute_order_match": true,
+        "comparison_fields": [
+          "batch",
+          "colors",
+          "corner_tail_hex",
+          "material",
+          "object",
+          "prefix_hex",
+          "trailer_hex",
+          "vertices"
+        ],
+        "limitation": "Complete payload record equality includes raw corner/prefix/trailer attributes when supplied; it is not texture rasterization, lighting, draw-order, animation or gameplay equivalence."
+      },
+      "path_kind": "synthetic_aabb_sweep_not_gameplay",
+      "geometry_scope": "kind_0x50_static_candidate_only_unplaced_dynamic_banks_excluded",
+      "camera_samples": 7,
+      "cells": 7,
+      "artifacts": [
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-v2/AREA00_2/viewer.html",
+          "sha256": "21adb7815d65b6e3dea06a58d54b068c663a55f6e812440716fac3137946340a"
+        },
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-v2/AREA00_2/comparison.png",
+          "sha256": "d84c8a16d1b141006c53d254584c821b26b8b363d868674aeb30346dc6f0df4f"
+        }
+      ],
+      "evidence": "berechnet",
+      "image_mode": "orthographic_wireframe_same_projection_no_textures"
+    },
+    {
+      "area": "AREA00",
+      "group": 3,
+      "input_sha256": "fa46300a8a1b82a6ade2e0d72019b68cd53736b1527bc86a03dec4b799d7e781",
+      "comparison": {
+        "status": "berechnet",
+        "original_polygons": 3721,
+        "converted_polygons": 3721,
+        "mismatched_polygons": 0,
+        "exact_coordinate_attribute_order_match": true,
+        "comparison_fields": [
+          "batch",
+          "colors",
+          "corner_tail_hex",
+          "material",
+          "object",
+          "prefix_hex",
+          "trailer_hex",
+          "vertices"
+        ],
+        "limitation": "Complete payload record equality includes raw corner/prefix/trailer attributes when supplied; it is not texture rasterization, lighting, draw-order, animation or gameplay equivalence."
+      },
+      "path_kind": "synthetic_aabb_sweep_not_gameplay",
+      "geometry_scope": "kind_0x50_static_candidate_only_unplaced_dynamic_banks_excluded",
+      "camera_samples": 7,
+      "cells": 7,
+      "artifacts": [
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-v2/AREA00_3/viewer.html",
+          "sha256": "4cf8ef1dcfec659a50bd3f136fd5680b631c302479b63a7072970d4df7c0278b"
+        },
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-v2/AREA00_3/comparison.png",
+          "sha256": "efbd517b28b68cc5bfafdb4821e4ffb3d7b2763e643979c58b8193a5058584a5"
+        }
+      ],
+      "evidence": "berechnet",
+      "image_mode": "orthographic_wireframe_same_projection_no_textures"
+    },
+    {
+      "area": "AREA03",
+      "group": 5,
+      "input_sha256": "5f467fc33336b94c18de652fc01322b2dbf040f542d66bf260aee42eebc98c30",
+      "comparison": {
+        "status": "berechnet",
+        "original_polygons": 5062,
+        "converted_polygons": 5062,
+        "mismatched_polygons": 0,
+        "exact_coordinate_attribute_order_match": true,
+        "comparison_fields": [
+          "batch",
+          "colors",
+          "corner_tail_hex",
+          "material",
+          "object",
+          "prefix_hex",
+          "trailer_hex",
+          "vertices"
+        ],
+        "limitation": "Complete payload record equality includes raw corner/prefix/trailer attributes when supplied; it is not texture rasterization, lighting, draw-order, animation or gameplay equivalence."
+      },
+      "path_kind": "synthetic_aabb_sweep_not_gameplay",
+      "geometry_scope": "kind_0x50_static_candidate_only_unplaced_dynamic_banks_excluded",
+      "camera_samples": 9,
+      "cells": 9,
+      "artifacts": [
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-v2/AREA03_5/viewer.html",
+          "sha256": "8de93989adbfa18bc66c41f6bdd4952c30ae8670618aeb272c65b6a59fce72a6"
+        },
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-v2/AREA03_5/comparison.png",
+          "sha256": "97f0686630e5de5287f2082479f51192d49e996f742aa81bda63e65bee752bfa"
+        }
+      ],
+      "evidence": "berechnet",
+      "image_mode": "orthographic_wireframe_same_projection_no_textures"
+    },
+    {
+      "area": "AREA04",
+      "group": 6,
+      "input_sha256": "bfce1387ac8c9f1f1421b89f90cf5135126d66ac06d9343d7bb984d7c7379bcc",
+      "comparison": {
+        "status": "berechnet",
+        "original_polygons": 171,
+        "converted_polygons": 171,
+        "mismatched_polygons": 0,
+        "exact_coordinate_attribute_order_match": true,
+        "comparison_fields": [
+          "batch",
+          "colors",
+          "corner_tail_hex",
+          "material",
+          "object",
+          "prefix_hex",
+          "trailer_hex",
+          "vertices"
+        ],
+        "limitation": "Complete payload record equality includes raw corner/prefix/trailer attributes when supplied; it is not texture rasterization, lighting, draw-order, animation or gameplay equivalence."
+      },
+      "path_kind": "synthetic_aabb_sweep_not_gameplay",
+      "geometry_scope": "kind_0x50_static_candidate_only_unplaced_dynamic_banks_excluded",
+      "camera_samples": 1,
+      "cells": 1,
+      "artifacts": [
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-v2/AREA04_6/viewer.html",
+          "sha256": "683752affa1b4a7b76a8ffa0b0e2fba9866a81d38a5e376126a309e8a0bc16eb"
+        },
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-v2/AREA04_6/comparison.png",
+          "sha256": "578ec54981405614d54ad03c07afc2d4a32a89c2591c29bab187076a632ba0c6"
+        }
+      ],
+      "evidence": "berechnet",
+      "image_mode": "orthographic_wireframe_same_projection_no_textures"
+    },
+    {
+      "area": "AREA05",
+      "group": 1,
+      "input_sha256": "9febed36007e5deaa1e479d319d9e44cc7f21aa753bbc1b0b72c96f450dc93bb",
+      "comparison": {
+        "status": "berechnet",
+        "original_polygons": 0,
+        "converted_polygons": 0,
+        "mismatched_polygons": 0,
+        "exact_coordinate_attribute_order_match": true,
+        "comparison_fields": [],
+        "limitation": "Complete payload record equality includes raw corner/prefix/trailer attributes when supplied; it is not texture rasterization, lighting, draw-order, animation or gameplay equivalence."
+      },
+      "path_kind": "synthetic_aabb_sweep_not_gameplay",
+      "geometry_scope": "kind_0x50_static_candidate_only_unplaced_dynamic_banks_excluded",
+      "camera_samples": 1,
+      "cells": 1,
+      "artifacts": [
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-v2/AREA05_1/viewer.html",
+          "sha256": "15093c211f54b3213c99e86b02ea59810176f424961c5a7e4139ee60f4f612f4"
+        },
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-v2/AREA05_1/comparison.png",
+          "sha256": "d4422a7af6c2778fb5b55084da0fcdc9d2674d669d14b21f6455d35c689e367e"
+        }
+      ],
+      "evidence": "berechnet",
+      "image_mode": "orthographic_wireframe_same_projection_no_textures"
+    },
+    {
+      "area": "AREA05",
+      "group": 3,
+      "input_sha256": "93ca6d05fde2e56a079f4fd969a5a93e767674948903a45e8820e0dbca53418a",
+      "comparison": {
+        "status": "berechnet",
+        "original_polygons": 0,
+        "converted_polygons": 0,
+        "mismatched_polygons": 0,
+        "exact_coordinate_attribute_order_match": true,
+        "comparison_fields": [],
+        "limitation": "Complete payload record equality includes raw corner/prefix/trailer attributes when supplied; it is not texture rasterization, lighting, draw-order, animation or gameplay equivalence."
+      },
+      "path_kind": "synthetic_aabb_sweep_not_gameplay",
+      "geometry_scope": "kind_0x50_static_candidate_only_unplaced_dynamic_banks_excluded",
+      "camera_samples": 1,
+      "cells": 1,
+      "artifacts": [
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-v2/AREA05_3/viewer.html",
+          "sha256": "b8f3c8f0dbc24b11ad09a54fc16bfe90d8bea3d1ccfba1de5e914d346c04080c"
+        },
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-v2/AREA05_3/comparison.png",
+          "sha256": "f347d8d4e7d172619f0cac975a43630e4dbf8aa692da7a93d02e5c84047fe038"
+        }
+      ],
+      "evidence": "berechnet",
+      "image_mode": "orthographic_wireframe_same_projection_no_textures"
+    },
+    {
+      "area": "AREA06",
+      "group": 1,
+      "input_sha256": "c3cf2c14b4cdf57b0e312b23adbcad7eb64cbd9396019c99702943d9551e9719",
+      "comparison": {
+        "status": "berechnet",
+        "original_polygons": 6910,
+        "converted_polygons": 6910,
+        "mismatched_polygons": 0,
+        "exact_coordinate_attribute_order_match": true,
+        "comparison_fields": [
+          "batch",
+          "colors",
+          "corner_tail_hex",
+          "material",
+          "object",
+          "prefix_hex",
+          "trailer_hex",
+          "vertices"
+        ],
+        "limitation": "Complete payload record equality includes raw corner/prefix/trailer attributes when supplied; it is not texture rasterization, lighting, draw-order, animation or gameplay equivalence."
+      },
+      "path_kind": "synthetic_aabb_sweep_not_gameplay",
+      "geometry_scope": "kind_0x50_static_candidate_only_unplaced_dynamic_banks_excluded",
+      "camera_samples": 10,
+      "cells": 10,
+      "artifacts": [
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-v2/AREA06_1/viewer.html",
+          "sha256": "fdd948a72b05654abd173341bf271468aa7bfbb292481157539ad257ba98fb76"
+        },
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-v2/AREA06_1/comparison.png",
+          "sha256": "ba079819f2267007d90147523e665f35499e749b7e0ac7aff4bd735eba5f2738"
+        }
+      ],
+      "evidence": "berechnet",
+      "image_mode": "orthographic_wireframe_same_projection_no_textures"
+    },
+    {
+      "area": "AREA09",
+      "group": 1,
+      "input_sha256": "55276f2971264a518098aaeccec1c6005583ba9d074e64c25217a85ffa431098",
+      "comparison": {
+        "status": "berechnet",
+        "original_polygons": 4124,
+        "converted_polygons": 4124,
+        "mismatched_polygons": 0,
+        "exact_coordinate_attribute_order_match": true,
+        "comparison_fields": [
+          "batch",
+          "colors",
+          "corner_tail_hex",
+          "material",
+          "object",
+          "prefix_hex",
+          "trailer_hex",
+          "vertices"
+        ],
+        "limitation": "Complete payload record equality includes raw corner/prefix/trailer attributes when supplied; it is not texture rasterization, lighting, draw-order, animation or gameplay equivalence."
+      },
+      "path_kind": "synthetic_aabb_sweep_not_gameplay",
+      "geometry_scope": "kind_0x50_static_candidate_only_unplaced_dynamic_banks_excluded",
+      "camera_samples": 8,
+      "cells": 8,
+      "artifacts": [
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-v2/AREA09_1/viewer.html",
+          "sha256": "d2184f9f096db4ada44caaf8bb87a807922f6e6c7022aa74d3fa0c1791d0ef75"
+        },
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-v2/AREA09_1/comparison.png",
+          "sha256": "e2342fb40a9f09770ad061c49b55cee4c4cc1164de0f9542c6756a51313d823f"
+        }
+      ],
+      "evidence": "berechnet",
+      "image_mode": "orthographic_wireframe_same_projection_no_textures"
+    },
+    {
+      "area": "AREA09",
+      "group": 2,
+      "input_sha256": "225c1f714e1e457b1f262f6dfa2913c6a468b889e010509f6c225db399640cf0",
+      "comparison": {
+        "status": "berechnet",
+        "original_polygons": 0,
+        "converted_polygons": 0,
+        "mismatched_polygons": 0,
+        "exact_coordinate_attribute_order_match": true,
+        "comparison_fields": [],
+        "limitation": "Complete payload record equality includes raw corner/prefix/trailer attributes when supplied; it is not texture rasterization, lighting, draw-order, animation or gameplay equivalence."
+      },
+      "path_kind": "synthetic_aabb_sweep_not_gameplay",
+      "geometry_scope": "kind_0x50_static_candidate_only_unplaced_dynamic_banks_excluded",
+      "camera_samples": 1,
+      "cells": 1,
+      "artifacts": [
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-v2/AREA09_2/viewer.html",
+          "sha256": "b5b3d198c934f997915268de70722b217e647a56190cb7f2e87f2ca4cc1d8476"
+        },
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-v2/AREA09_2/comparison.png",
+          "sha256": "bed8ae5fad16eb7c68134d14733173a3de1a32d038f2af52e84e7b7654867abe"
+        }
+      ],
+      "evidence": "berechnet",
+      "image_mode": "orthographic_wireframe_same_projection_no_textures"
+    },
+    {
+      "area": "AREA14",
+      "group": 8,
+      "input_sha256": "efb9df865cb5f093c8e27c750895e344983e1bed4e33956e030057d3c0f3d449",
+      "comparison": {
+        "status": "berechnet",
+        "original_polygons": 980,
+        "converted_polygons": 980,
+        "mismatched_polygons": 0,
+        "exact_coordinate_attribute_order_match": true,
+        "comparison_fields": [
+          "batch",
+          "colors",
+          "corner_tail_hex",
+          "material",
+          "object",
+          "prefix_hex",
+          "trailer_hex",
+          "vertices"
+        ],
+        "limitation": "Complete payload record equality includes raw corner/prefix/trailer attributes when supplied; it is not texture rasterization, lighting, draw-order, animation or gameplay equivalence."
+      },
+      "path_kind": "synthetic_aabb_sweep_not_gameplay",
+      "geometry_scope": "kind_0x50_static_candidate_only_unplaced_dynamic_banks_excluded",
+      "camera_samples": 4,
+      "cells": 4,
+      "artifacts": [
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-v2/AREA14_8/viewer.html",
+          "sha256": "947bb34a43937ac999d65260842977de30f68dbae4c30defb12754cb3591e998"
+        },
+        {
+          "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-v2/AREA14_8/comparison.png",
+          "sha256": "09e81f90a0466faf443a5ef89468049270d404c9a4087ea68fce1a5baca86f8c"
+        }
+      ],
+      "evidence": "berechnet",
+      "image_mode": "orthographic_wireframe_same_projection_no_textures"
+    }
+  ],
+  "index": {
+    "path": "/Volumes/Privat/Projects/tombi-phase0b-private/viewer-v2/index.html",
+    "sha256": "d02116b4b0eb797e2a66039cd91f5b7dbc37c3eec7c2b17c9e4c54e1d7cbdf09"
+  },
+  "limitations": [
+    "Wireframe only; no texture, palette, PS1 clipping or draw ordering equivalence.",
+    "Synthetic camera paths are not real gameplay traces.",
+    "Conservative cell candidates are not measured visible polygon counts."
+  ]
+}

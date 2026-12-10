@@ -1,0 +1,16 @@
+numpy==2.0.2
+Pillow==11.3.0
+PyYAML==6.0.3
+splat64==0.35.2
+spimdisasm==1.36.0
+rabbitizer==1.14.3
+tqdm==4.70.1
+intervaltree==3.2.1
+colorama==0.4.6
+n64img==0.3.3
+crunch64==0.6.2
+pygfxd==1.0.5
+capstone==5.0.9
+sortedcontainers==2.4.0
+pypng==0.20220715.0
+pylibyaml==0.1.0

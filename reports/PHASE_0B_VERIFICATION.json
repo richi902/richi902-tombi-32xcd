@@ -1,0 +1,18 @@
+{
+  "evidence": "berechnet_from_retained_local_artifacts",
+  "geometry_blocks": 227,
+  "limitations": [
+    "No new gameplay execution or hardware validation.",
+    "Unavailable native execution and unknown liveness remain unknown.",
+    "Unit tests and repository safety are separate checks."
+  ],
+  "observed_scroll_segments_hashed": 13,
+  "private_artifacts_hashed": 402,
+  "reference_programs_byte_equal": 26,
+  "runtime_tables_recomputed": 5757,
+  "sections": 134,
+  "status": "PASS",
+  "synthetic_cells": 329,
+  "unique_converted_layout_files": 327,
+  "viewer_groups": 11
+}

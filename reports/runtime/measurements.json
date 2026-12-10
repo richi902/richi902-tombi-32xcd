@@ -1,0 +1,6422 @@
+{
+  "allocation_return_results": {
+    "successful": 1314
+  },
+  "capture_window_tables": 300,
+  "coverage": [
+    {
+      "area": 6,
+      "end_state": [
+        6,
+        0
+      ],
+      "load_group": 1,
+      "section": 0,
+      "status": "observed_requested_state",
+      "tables": 306,
+      "wall_seconds": 26.672486042000003
+    },
+    {
+      "area": 9,
+      "end_state": [
+        9,
+        0
+      ],
+      "load_group": 1,
+      "section": 0,
+      "status": "observed_requested_state",
+      "tables": 289,
+      "wall_seconds": 32.366882041
+    },
+    {
+      "area": 3,
+      "end_state": [
+        3,
+        4
+      ],
+      "load_group": 5,
+      "section": 4,
+      "status": "observed_requested_state",
+      "tables": 306,
+      "wall_seconds": 25.753921750000018
+    },
+    {
+      "area": 9,
+      "end_state": [
+        9,
+        1
+      ],
+      "load_group": 2,
+      "section": 1,
+      "status": "observed_requested_state",
+      "tables": 306,
+      "wall_seconds": 9.086409290999995
+    },
+    {
+      "area": 5,
+      "end_state": [
+        5,
+        0
+      ],
+      "load_group": 1,
+      "section": 0,
+      "status": "observed_requested_state",
+      "tables": 306,
+      "wall_seconds": 14.833883166000021
+    },
+    {
+      "area": 5,
+      "end_state": [
+        5,
+        2
+      ],
+      "load_group": 3,
+      "section": 2,
+      "status": "observed_requested_state",
+      "tables": 306,
+      "wall_seconds": 14.168003417000023
+    },
+    {
+      "area": 0,
+      "end_state": [
+        0,
+        0
+      ],
+      "load_group": 1,
+      "section": 0,
+      "status": "observed_requested_state",
+      "tables": 300,
+      "wall_seconds": 23.948530458999983
+    },
+    {
+      "area": 0,
+      "end_state": [
+        0,
+        1
+      ],
+      "load_group": 2,
+      "section": 1,
+      "status": "observed_requested_state",
+      "tables": 255,
+      "wall_seconds": 35.95825224999999
+    },
+    {
+      "area": 0,
+      "end_state": [
+        0,
+        2
+      ],
+      "load_group": 3,
+      "section": 2,
+      "status": "observed_requested_state",
+      "tables": 287,
+      "wall_seconds": 29.069121541999948
+    },
+    {
+      "area": 13,
+      "end_state": [
+        13,
+        0
+      ],
+      "load_group": 1,
+      "section": 0,
+      "status": "observed_requested_state",
+      "tables": 306,
+      "wall_seconds": 10.503824541999961
+    },
+    {
+      "area": 2,
+      "end_state": [
+        2,
+        1
+      ],
+      "load_group": 2,
+      "section": 1,
+      "status": "observed_requested_state",
+      "tables": 306,
+      "wall_seconds": 7.2237377920000085
+    },
+    {
+      "area": 4,
+      "end_state": [
+        4,
+        14
+      ],
+      "load_group": 15,
+      "section": 14,
+      "status": "observed_requested_state",
+      "tables": 306,
+      "wall_seconds": 8.183425666000005
+    }
+  ],
+  "evidence": "measured_hle_execution",
+  "groups": [
+    {
+      "active_texture_residency_bytes": null,
+      "actual_audio_bytes": null,
+      "area": 0,
+      "evidence": "measured_hle_execution",
+      "gameplay_running": false,
+      "live_resource_bytes": null,
+      "load_group": 1,
+      "metrics": {
+        "allocation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 124,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "animation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 124,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "audio_command_calls": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 124,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "cd_read_bytes": {
+          "max": 344064,
+          "median": 0.0,
+          "min": 0,
+          "n": 124,
+          "p90": 9625.600000000006,
+          "p95": 75673.59999999992,
+          "p99": 256061.43999999968
+        },
+        "distinct_submitted_models": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 124,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "free_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 124,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "model_draw_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 124,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "ordering_table_packets": {
+          "max": 88,
+          "median": 44.0,
+          "min": 0,
+          "n": 124,
+          "p90": 44.0,
+          "p95": 44.0,
+          "p99": 44.0
+        },
+        "palette_switches": {
+          "max": 4,
+          "median": 2.0,
+          "min": 0,
+          "n": 124,
+          "p90": 2.0,
+          "p95": 2.0,
+          "p99": 2.0
+        },
+        "render_list_bytes": {
+          "max": 1784,
+          "median": 892.0,
+          "min": 0,
+          "n": 124,
+          "p90": 892.0,
+          "p95": 892.0,
+          "p99": 892.0
+        },
+        "submitted_polygons": {
+          "max": 2,
+          "median": 1.0,
+          "min": 0,
+          "n": 124,
+          "p90": 1.0,
+          "p95": 1.0,
+          "p99": 1.0
+        },
+        "submitted_sprites": {
+          "max": 84,
+          "median": 42.0,
+          "min": 0,
+          "n": 124,
+          "p90": 42.0,
+          "p95": 42.0,
+          "p99": 42.0
+        },
+        "submitted_tiles": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 124,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "texture_switches": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 124,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.769999999999996
+        },
+        "texture_upload_bytes": {
+          "max": 262144,
+          "median": 0.0,
+          "min": 0,
+          "n": 124,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 199229.43999999948
+        },
+        "transformed_vertices": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 124,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        }
+      },
+      "permanent_resource_bytes": null,
+      "scenario": "AREA00/group1",
+      "section": 0,
+      "trace_class": "artificial_debug_select",
+      "visible_polygons": null
+    },
+    {
+      "active_texture_residency_bytes": null,
+      "actual_audio_bytes": null,
+      "area": 0,
+      "evidence": "measured_hle_execution",
+      "gameplay_running": true,
+      "live_resource_bytes": null,
+      "load_group": 1,
+      "metrics": {
+        "allocation_calls": {
+          "max": 131,
+          "median": 0.0,
+          "min": 0,
+          "n": 176,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 5.0
+        },
+        "animation_calls": {
+          "max": 68,
+          "median": 33.0,
+          "min": 0,
+          "n": 176,
+          "p90": 35.0,
+          "p95": 36.0,
+          "p99": 36.25
+        },
+        "audio_command_calls": {
+          "max": 2,
+          "median": 0.0,
+          "min": 0,
+          "n": 176,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "cd_read_bytes": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 176,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "distinct_submitted_models": {
+          "max": 16,
+          "median": 16.0,
+          "min": 0,
+          "n": 176,
+          "p90": 16.0,
+          "p95": 16.0,
+          "p99": 16.0
+        },
+        "free_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 176,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "model_draw_calls": {
+          "max": 16,
+          "median": 16.0,
+          "min": 0,
+          "n": 176,
+          "p90": 16.0,
+          "p95": 16.0,
+          "p99": 16.0
+        },
+        "ordering_table_packets": {
+          "max": 477,
+          "median": 465.0,
+          "min": 0,
+          "n": 176,
+          "p90": 476.0,
+          "p95": 476.25,
+          "p99": 477.0
+        },
+        "palette_switches": {
+          "max": 144,
+          "median": 139.0,
+          "min": 0,
+          "n": 176,
+          "p90": 144.0,
+          "p95": 144.0,
+          "p99": 144.0
+        },
+        "render_list_bytes": {
+          "max": 20412,
+          "median": 20050.0,
+          "min": 0,
+          "n": 176,
+          "p90": 20328.0,
+          "p95": 20368.0,
+          "p99": 20374.0
+        },
+        "submitted_polygons": {
+          "max": 419,
+          "median": 418.0,
+          "min": 0,
+          "n": 176,
+          "p90": 418.0,
+          "p95": 418.0,
+          "p99": 419.0
+        },
+        "submitted_sprites": {
+          "max": 42,
+          "median": 33.0,
+          "min": 0,
+          "n": 176,
+          "p90": 42.0,
+          "p95": 42.0,
+          "p99": 42.0
+        },
+        "submitted_tiles": {
+          "max": 1,
+          "median": 1.0,
+          "min": 0,
+          "n": 176,
+          "p90": 1.0,
+          "p95": 1.0,
+          "p99": 1.0
+        },
+        "texture_switches": {
+          "max": 120,
+          "median": 117.0,
+          "min": 0,
+          "n": 176,
+          "p90": 120.0,
+          "p95": 120.0,
+          "p99": 120.0
+        },
+        "texture_upload_bytes": {
+          "max": 6240,
+          "median": 0.0,
+          "min": 0,
+          "n": 176,
+          "p90": 768.0,
+          "p95": 960.0,
+          "p99": 960.0
+        },
+        "transformed_vertices": {
+          "max": 2102,
+          "median": 2101.0,
+          "min": 0,
+          "n": 176,
+          "p90": 2101.0,
+          "p95": 2101.0,
+          "p99": 2102.0
+        }
+      },
+      "permanent_resource_bytes": null,
+      "scenario": "AREA00/group1",
+      "section": 0,
+      "trace_class": "artificial_debug_select",
+      "visible_polygons": null
+    },
+    {
+      "active_texture_residency_bytes": null,
+      "actual_audio_bytes": null,
+      "area": 0,
+      "evidence": "measured_hle_execution",
+      "gameplay_running": false,
+      "live_resource_bytes": null,
+      "load_group": 1,
+      "metrics": {
+        "allocation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "animation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "audio_command_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "cd_read_bytes": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "distinct_submitted_models": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "free_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "model_draw_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "ordering_table_packets": {
+          "max": 39,
+          "median": 39.0,
+          "min": 39,
+          "n": 3,
+          "p90": 39.0,
+          "p95": 39.0,
+          "p99": 39.0
+        },
+        "palette_switches": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 3,
+          "p90": 2.0,
+          "p95": 2.0,
+          "p99": 2.0
+        },
+        "render_list_bytes": {
+          "max": 612,
+          "median": 612.0,
+          "min": 612,
+          "n": 3,
+          "p90": 612.0,
+          "p95": 612.0,
+          "p99": 612.0
+        },
+        "submitted_polygons": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "submitted_sprites": {
+          "max": 36,
+          "median": 36.0,
+          "min": 36,
+          "n": 3,
+          "p90": 36.0,
+          "p95": 36.0,
+          "p99": 36.0
+        },
+        "submitted_tiles": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "texture_switches": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.8,
+          "p95": 0.8999999999999999,
+          "p99": 0.98
+        },
+        "texture_upload_bytes": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "transformed_vertices": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        }
+      },
+      "permanent_resource_bytes": null,
+      "scenario": "AREA00/group2",
+      "section": 0,
+      "trace_class": "artificial_debug_select",
+      "visible_polygons": null
+    },
+    {
+      "active_texture_residency_bytes": null,
+      "actual_audio_bytes": null,
+      "area": 0,
+      "evidence": "measured_hle_execution",
+      "gameplay_running": false,
+      "live_resource_bytes": null,
+      "load_group": 2,
+      "metrics": {
+        "allocation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 121,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "animation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 121,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "audio_command_calls": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 121,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "cd_read_bytes": {
+          "max": 344064,
+          "median": 0.0,
+          "min": 0,
+          "n": 121,
+          "p90": 10240.0,
+          "p95": 77824.0,
+          "p99": 258457.59999999977
+        },
+        "distinct_submitted_models": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 121,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "free_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 121,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "model_draw_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 121,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "ordering_table_packets": {
+          "max": 88,
+          "median": 44.0,
+          "min": 0,
+          "n": 121,
+          "p90": 44.0,
+          "p95": 44.0,
+          "p99": 44.0
+        },
+        "palette_switches": {
+          "max": 4,
+          "median": 2.0,
+          "min": 0,
+          "n": 121,
+          "p90": 2.0,
+          "p95": 2.0,
+          "p99": 2.0
+        },
+        "render_list_bytes": {
+          "max": 1784,
+          "median": 892.0,
+          "min": 0,
+          "n": 121,
+          "p90": 892.0,
+          "p95": 892.0,
+          "p99": 892.0
+        },
+        "submitted_polygons": {
+          "max": 2,
+          "median": 1.0,
+          "min": 0,
+          "n": 121,
+          "p90": 1.0,
+          "p95": 1.0,
+          "p99": 1.0
+        },
+        "submitted_sprites": {
+          "max": 84,
+          "median": 42.0,
+          "min": 0,
+          "n": 121,
+          "p90": 42.0,
+          "p95": 42.0,
+          "p99": 42.0
+        },
+        "submitted_tiles": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 121,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "texture_switches": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 121,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "texture_upload_bytes": {
+          "max": 262144,
+          "median": 0.0,
+          "min": 0,
+          "n": 121,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 203161.59999999963
+        },
+        "transformed_vertices": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 121,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        }
+      },
+      "permanent_resource_bytes": null,
+      "scenario": "AREA00/group2",
+      "section": 1,
+      "trace_class": "artificial_debug_select",
+      "visible_polygons": null
+    },
+    {
+      "active_texture_residency_bytes": null,
+      "actual_audio_bytes": null,
+      "area": 0,
+      "evidence": "measured_hle_execution",
+      "gameplay_running": true,
+      "live_resource_bytes": null,
+      "load_group": 2,
+      "metrics": {
+        "allocation_calls": {
+          "max": 198,
+          "median": 0.0,
+          "min": 0,
+          "n": 131,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 4.199999999999932
+        },
+        "animation_calls": {
+          "max": 71,
+          "median": 7.0,
+          "min": 0,
+          "n": 131,
+          "p90": 8.0,
+          "p95": 8.0,
+          "p99": 9.699999999999989
+        },
+        "audio_command_calls": {
+          "max": 2,
+          "median": 0.0,
+          "min": 0,
+          "n": 131,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "cd_read_bytes": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 131,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "distinct_submitted_models": {
+          "max": 29,
+          "median": 29.0,
+          "min": 0,
+          "n": 131,
+          "p90": 29.0,
+          "p95": 29.0,
+          "p99": 29.0
+        },
+        "free_calls": {
+          "max": 8,
+          "median": 0.0,
+          "min": 0,
+          "n": 131,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.6999999999999886
+        },
+        "model_draw_calls": {
+          "max": 30,
+          "median": 30.0,
+          "min": 0,
+          "n": 131,
+          "p90": 30.0,
+          "p95": 30.0,
+          "p99": 30.0
+        },
+        "ordering_table_packets": {
+          "max": 528,
+          "median": 523.0,
+          "min": 0,
+          "n": 131,
+          "p90": 525.0,
+          "p95": 526.0,
+          "p99": 528.0
+        },
+        "palette_switches": {
+          "max": 110,
+          "median": 107.0,
+          "min": 0,
+          "n": 131,
+          "p90": 107.0,
+          "p95": 108.5,
+          "p99": 109.0
+        },
+        "render_list_bytes": {
+          "max": 22512,
+          "median": 22484.0,
+          "min": 0,
+          "n": 131,
+          "p90": 22484.0,
+          "p95": 22484.0,
+          "p99": 22484.0
+        },
+        "submitted_polygons": {
+          "max": 481,
+          "median": 480.0,
+          "min": 0,
+          "n": 131,
+          "p90": 480.0,
+          "p95": 480.0,
+          "p99": 481.0
+        },
+        "submitted_sprites": {
+          "max": 35,
+          "median": 34.0,
+          "min": 0,
+          "n": 131,
+          "p90": 35.0,
+          "p95": 35.0,
+          "p99": 35.0
+        },
+        "submitted_tiles": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 131,
+          "p90": 1.0,
+          "p95": 1.0,
+          "p99": 1.0
+        },
+        "texture_switches": {
+          "max": 59,
+          "median": 57.0,
+          "min": 0,
+          "n": 131,
+          "p90": 59.0,
+          "p95": 59.0,
+          "p99": 59.0
+        },
+        "texture_upload_bytes": {
+          "max": 6240,
+          "median": 0.0,
+          "min": 0,
+          "n": 131,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 671.9999999999891
+        },
+        "transformed_vertices": {
+          "max": 4173,
+          "median": 3533.0,
+          "min": 0,
+          "n": 131,
+          "p90": 3533.0,
+          "p95": 4169.5,
+          "p99": 4172.7
+        }
+      },
+      "permanent_resource_bytes": null,
+      "scenario": "AREA00/group2",
+      "section": 1,
+      "trace_class": "artificial_debug_select",
+      "visible_polygons": null
+    },
+    {
+      "active_texture_residency_bytes": null,
+      "actual_audio_bytes": null,
+      "area": 0,
+      "evidence": "measured_hle_execution",
+      "gameplay_running": false,
+      "live_resource_bytes": null,
+      "load_group": 1,
+      "metrics": {
+        "allocation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "animation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "audio_command_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "cd_read_bytes": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "distinct_submitted_models": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "free_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "model_draw_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "ordering_table_packets": {
+          "max": 39,
+          "median": 39.0,
+          "min": 39,
+          "n": 3,
+          "p90": 39.0,
+          "p95": 39.0,
+          "p99": 39.0
+        },
+        "palette_switches": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 3,
+          "p90": 2.0,
+          "p95": 2.0,
+          "p99": 2.0
+        },
+        "render_list_bytes": {
+          "max": 612,
+          "median": 612.0,
+          "min": 612,
+          "n": 3,
+          "p90": 612.0,
+          "p95": 612.0,
+          "p99": 612.0
+        },
+        "submitted_polygons": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "submitted_sprites": {
+          "max": 36,
+          "median": 36.0,
+          "min": 36,
+          "n": 3,
+          "p90": 36.0,
+          "p95": 36.0,
+          "p99": 36.0
+        },
+        "submitted_tiles": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "texture_switches": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.8,
+          "p95": 0.8999999999999999,
+          "p99": 0.98
+        },
+        "texture_upload_bytes": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "transformed_vertices": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        }
+      },
+      "permanent_resource_bytes": null,
+      "scenario": "AREA00/group3",
+      "section": 0,
+      "trace_class": "artificial_debug_select",
+      "visible_polygons": null
+    },
+    {
+      "active_texture_residency_bytes": null,
+      "actual_audio_bytes": null,
+      "area": 0,
+      "evidence": "measured_hle_execution",
+      "gameplay_running": false,
+      "live_resource_bytes": null,
+      "load_group": 3,
+      "metrics": {
+        "allocation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 121,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "animation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 121,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "audio_command_calls": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 121,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "cd_read_bytes": {
+          "max": 344064,
+          "median": 0.0,
+          "min": 0,
+          "n": 121,
+          "p90": 10240.0,
+          "p95": 77824.0,
+          "p99": 258457.59999999977
+        },
+        "distinct_submitted_models": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 121,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "free_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 121,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "model_draw_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 121,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "ordering_table_packets": {
+          "max": 88,
+          "median": 44.0,
+          "min": 0,
+          "n": 121,
+          "p90": 44.0,
+          "p95": 44.0,
+          "p99": 44.0
+        },
+        "palette_switches": {
+          "max": 4,
+          "median": 2.0,
+          "min": 0,
+          "n": 121,
+          "p90": 2.0,
+          "p95": 2.0,
+          "p99": 2.0
+        },
+        "render_list_bytes": {
+          "max": 1784,
+          "median": 892.0,
+          "min": 0,
+          "n": 121,
+          "p90": 892.0,
+          "p95": 892.0,
+          "p99": 892.0
+        },
+        "submitted_polygons": {
+          "max": 2,
+          "median": 1.0,
+          "min": 0,
+          "n": 121,
+          "p90": 1.0,
+          "p95": 1.0,
+          "p99": 1.0
+        },
+        "submitted_sprites": {
+          "max": 84,
+          "median": 42.0,
+          "min": 0,
+          "n": 121,
+          "p90": 42.0,
+          "p95": 42.0,
+          "p99": 42.0
+        },
+        "submitted_tiles": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 121,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "texture_switches": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 121,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "texture_upload_bytes": {
+          "max": 262144,
+          "median": 0.0,
+          "min": 0,
+          "n": 121,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 203161.59999999963
+        },
+        "transformed_vertices": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 121,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        }
+      },
+      "permanent_resource_bytes": null,
+      "scenario": "AREA00/group3",
+      "section": 2,
+      "trace_class": "artificial_debug_select",
+      "visible_polygons": null
+    },
+    {
+      "active_texture_residency_bytes": null,
+      "actual_audio_bytes": null,
+      "area": 0,
+      "evidence": "measured_hle_execution",
+      "gameplay_running": true,
+      "live_resource_bytes": null,
+      "load_group": 3,
+      "metrics": {
+        "allocation_calls": {
+          "max": 138,
+          "median": 0.0,
+          "min": 0,
+          "n": 163,
+          "p90": 1.0,
+          "p95": 1.0,
+          "p99": 2.1399999999999864
+        },
+        "animation_calls": {
+          "max": 39,
+          "median": 9.0,
+          "min": 0,
+          "n": 163,
+          "p90": 10.0,
+          "p95": 10.0,
+          "p99": 11.0
+        },
+        "audio_command_calls": {
+          "max": 2,
+          "median": 0.0,
+          "min": 0,
+          "n": 163,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "cd_read_bytes": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 163,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "distinct_submitted_models": {
+          "max": 22,
+          "median": 22.0,
+          "min": 0,
+          "n": 163,
+          "p90": 22.0,
+          "p95": 22.0,
+          "p99": 22.0
+        },
+        "free_calls": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 163,
+          "p90": 1.0,
+          "p95": 1.0,
+          "p99": 1.0
+        },
+        "model_draw_calls": {
+          "max": 23,
+          "median": 22.0,
+          "min": 0,
+          "n": 163,
+          "p90": 23.0,
+          "p95": 23.0,
+          "p99": 23.0
+        },
+        "ordering_table_packets": {
+          "max": 203,
+          "median": 200.0,
+          "min": 0,
+          "n": 163,
+          "p90": 200.0,
+          "p95": 203.0,
+          "p99": 203.0
+        },
+        "palette_switches": {
+          "max": 51,
+          "median": 49.0,
+          "min": 0,
+          "n": 163,
+          "p90": 49.0,
+          "p95": 49.0,
+          "p99": 50.379999999999995
+        },
+        "render_list_bytes": {
+          "max": 6904,
+          "median": 6864.0,
+          "min": 0,
+          "n": 163,
+          "p90": 6864.0,
+          "p95": 6904.0,
+          "p99": 6904.0
+        },
+        "submitted_polygons": {
+          "max": 128,
+          "median": 128.0,
+          "min": 0,
+          "n": 163,
+          "p90": 128.0,
+          "p95": 128.0,
+          "p99": 128.0
+        },
+        "submitted_sprites": {
+          "max": 55,
+          "median": 55.0,
+          "min": 0,
+          "n": 163,
+          "p90": 55.0,
+          "p95": 55.0,
+          "p99": 55.0
+        },
+        "submitted_tiles": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 163,
+          "p90": 1.0,
+          "p95": 1.0,
+          "p99": 1.0
+        },
+        "texture_switches": {
+          "max": 51,
+          "median": 48.0,
+          "min": 0,
+          "n": 163,
+          "p90": 48.80000000000001,
+          "p95": 50.0,
+          "p99": 50.0
+        },
+        "texture_upload_bytes": {
+          "max": 6240,
+          "median": 0.0,
+          "min": 0,
+          "n": 163,
+          "p90": 0.0,
+          "p95": 896.0,
+          "p99": 1344.0
+        },
+        "transformed_vertices": {
+          "max": 3565,
+          "median": 3351.0,
+          "min": 0,
+          "n": 163,
+          "p90": 3533.4,
+          "p95": 3557.7,
+          "p99": 3561.38
+        }
+      },
+      "permanent_resource_bytes": null,
+      "scenario": "AREA00/group3",
+      "section": 2,
+      "trace_class": "artificial_debug_select",
+      "visible_polygons": null
+    },
+    {
+      "active_texture_residency_bytes": null,
+      "actual_audio_bytes": null,
+      "area": 0,
+      "evidence": "measured_hle_execution",
+      "gameplay_running": false,
+      "live_resource_bytes": null,
+      "load_group": 1,
+      "metrics": {
+        "allocation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "animation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "audio_command_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "cd_read_bytes": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "distinct_submitted_models": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "free_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "model_draw_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "ordering_table_packets": {
+          "max": 39,
+          "median": 39.0,
+          "min": 39,
+          "n": 3,
+          "p90": 39.0,
+          "p95": 39.0,
+          "p99": 39.0
+        },
+        "palette_switches": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 3,
+          "p90": 2.0,
+          "p95": 2.0,
+          "p99": 2.0
+        },
+        "render_list_bytes": {
+          "max": 612,
+          "median": 612.0,
+          "min": 612,
+          "n": 3,
+          "p90": 612.0,
+          "p95": 612.0,
+          "p99": 612.0
+        },
+        "submitted_polygons": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "submitted_sprites": {
+          "max": 36,
+          "median": 36.0,
+          "min": 36,
+          "n": 3,
+          "p90": 36.0,
+          "p95": 36.0,
+          "p99": 36.0
+        },
+        "submitted_tiles": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "texture_switches": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.8,
+          "p95": 0.8999999999999999,
+          "p99": 0.98
+        },
+        "texture_upload_bytes": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "transformed_vertices": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        }
+      },
+      "permanent_resource_bytes": null,
+      "scenario": "AREA02/group2",
+      "section": 0,
+      "trace_class": "artificial_debug_select",
+      "visible_polygons": null
+    },
+    {
+      "active_texture_residency_bytes": null,
+      "actual_audio_bytes": null,
+      "area": 2,
+      "evidence": "measured_hle_execution",
+      "gameplay_running": false,
+      "live_resource_bytes": null,
+      "load_group": 2,
+      "metrics": {
+        "allocation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 144,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "animation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 144,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "audio_command_calls": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 144,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "cd_read_bytes": {
+          "max": 229376,
+          "median": 0.0,
+          "min": 0,
+          "n": 144,
+          "p90": 8192.0,
+          "p95": 28364.79999999999,
+          "p99": 154357.75999999943
+        },
+        "distinct_submitted_models": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 144,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "free_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 144,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "model_draw_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 144,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "ordering_table_packets": {
+          "max": 88,
+          "median": 44.0,
+          "min": 0,
+          "n": 144,
+          "p90": 44.0,
+          "p95": 44.0,
+          "p99": 44.0
+        },
+        "palette_switches": {
+          "max": 4,
+          "median": 2.0,
+          "min": 0,
+          "n": 144,
+          "p90": 2.0,
+          "p95": 2.0,
+          "p99": 2.0
+        },
+        "render_list_bytes": {
+          "max": 1784,
+          "median": 892.0,
+          "min": 0,
+          "n": 144,
+          "p90": 892.0,
+          "p95": 892.0,
+          "p99": 892.0
+        },
+        "submitted_polygons": {
+          "max": 2,
+          "median": 1.0,
+          "min": 0,
+          "n": 144,
+          "p90": 1.0,
+          "p95": 1.0,
+          "p99": 1.0
+        },
+        "submitted_sprites": {
+          "max": 84,
+          "median": 42.0,
+          "min": 0,
+          "n": 144,
+          "p90": 42.0,
+          "p95": 42.0,
+          "p99": 42.0
+        },
+        "submitted_tiles": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 144,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "texture_switches": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 144,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "texture_upload_bytes": {
+          "max": 131072,
+          "median": 0.0,
+          "min": 0,
+          "n": 144,
+          "p90": 0.0,
+          "p95": 13926.399999999907,
+          "p99": 102891.51999999955
+        },
+        "transformed_vertices": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 144,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        }
+      },
+      "permanent_resource_bytes": null,
+      "scenario": "AREA02/group2",
+      "section": 1,
+      "trace_class": "artificial_debug_select",
+      "visible_polygons": null
+    },
+    {
+      "active_texture_residency_bytes": null,
+      "actual_audio_bytes": null,
+      "area": 2,
+      "evidence": "measured_hle_execution",
+      "gameplay_running": true,
+      "live_resource_bytes": null,
+      "load_group": 2,
+      "metrics": {
+        "allocation_calls": {
+          "max": 9,
+          "median": 0.0,
+          "min": 0,
+          "n": 159,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 2.0999999999999375
+        },
+        "animation_calls": {
+          "max": 12,
+          "median": 10.0,
+          "min": 0,
+          "n": 159,
+          "p90": 11.0,
+          "p95": 11.0,
+          "p99": 11.0
+        },
+        "audio_command_calls": {
+          "max": 2,
+          "median": 0.0,
+          "min": 0,
+          "n": 159,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "cd_read_bytes": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 159,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "distinct_submitted_models": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 159,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "free_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 159,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "model_draw_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 159,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "ordering_table_packets": {
+          "max": 29,
+          "median": 26.0,
+          "min": 0,
+          "n": 159,
+          "p90": 29.0,
+          "p95": 29.0,
+          "p99": 29.0
+        },
+        "palette_switches": {
+          "max": 8,
+          "median": 7.0,
+          "min": 0,
+          "n": 159,
+          "p90": 7.0,
+          "p95": 7.0,
+          "p99": 7.0
+        },
+        "render_list_bytes": {
+          "max": 744,
+          "median": 704.0,
+          "min": 0,
+          "n": 159,
+          "p90": 744.0,
+          "p95": 744.0,
+          "p99": 744.0
+        },
+        "submitted_polygons": {
+          "max": 12,
+          "median": 12.0,
+          "min": 0,
+          "n": 159,
+          "p90": 12.0,
+          "p95": 12.0,
+          "p99": 12.0
+        },
+        "submitted_sprites": {
+          "max": 6,
+          "median": 6.0,
+          "min": 0,
+          "n": 159,
+          "p90": 6.0,
+          "p95": 6.0,
+          "p99": 6.0
+        },
+        "submitted_tiles": {
+          "max": 3,
+          "median": 2.0,
+          "min": 0,
+          "n": 159,
+          "p90": 3.0,
+          "p95": 3.0,
+          "p99": 3.0
+        },
+        "texture_switches": {
+          "max": 10,
+          "median": 7.0,
+          "min": 0,
+          "n": 159,
+          "p90": 10.0,
+          "p95": 10.0,
+          "p99": 10.0
+        },
+        "texture_upload_bytes": {
+          "max": 6240,
+          "median": 0.0,
+          "min": 0,
+          "n": 159,
+          "p90": 1120.0,
+          "p95": 1152.0,
+          "p99": 1344.0
+        },
+        "transformed_vertices": {
+          "max": 10,
+          "median": 10.0,
+          "min": 0,
+          "n": 159,
+          "p90": 10.0,
+          "p95": 10.0,
+          "p99": 10.0
+        }
+      },
+      "permanent_resource_bytes": null,
+      "scenario": "AREA02/group2",
+      "section": 1,
+      "trace_class": "artificial_debug_select",
+      "visible_polygons": null
+    },
+    {
+      "active_texture_residency_bytes": null,
+      "actual_audio_bytes": null,
+      "area": 0,
+      "evidence": "measured_hle_execution",
+      "gameplay_running": false,
+      "live_resource_bytes": null,
+      "load_group": 1,
+      "metrics": {
+        "allocation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "animation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "audio_command_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "cd_read_bytes": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "distinct_submitted_models": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "free_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "model_draw_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "ordering_table_packets": {
+          "max": 39,
+          "median": 39.0,
+          "min": 39,
+          "n": 3,
+          "p90": 39.0,
+          "p95": 39.0,
+          "p99": 39.0
+        },
+        "palette_switches": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 3,
+          "p90": 2.0,
+          "p95": 2.0,
+          "p99": 2.0
+        },
+        "render_list_bytes": {
+          "max": 612,
+          "median": 612.0,
+          "min": 612,
+          "n": 3,
+          "p90": 612.0,
+          "p95": 612.0,
+          "p99": 612.0
+        },
+        "submitted_polygons": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "submitted_sprites": {
+          "max": 36,
+          "median": 36.0,
+          "min": 36,
+          "n": 3,
+          "p90": 36.0,
+          "p95": 36.0,
+          "p99": 36.0
+        },
+        "submitted_tiles": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "texture_switches": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.8,
+          "p95": 0.8999999999999999,
+          "p99": 0.98
+        },
+        "texture_upload_bytes": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "transformed_vertices": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        }
+      },
+      "permanent_resource_bytes": null,
+      "scenario": "AREA03/group5",
+      "section": 0,
+      "trace_class": "artificial_debug_select",
+      "visible_polygons": null
+    },
+    {
+      "active_texture_residency_bytes": null,
+      "actual_audio_bytes": null,
+      "area": 3,
+      "evidence": "measured_hle_execution",
+      "gameplay_running": false,
+      "live_resource_bytes": null,
+      "load_group": 5,
+      "metrics": {
+        "allocation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 139,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "animation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 139,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "audio_command_calls": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 139,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "cd_read_bytes": {
+          "max": 339968,
+          "median": 0.0,
+          "min": 0,
+          "n": 139,
+          "p90": 8601.600000000006,
+          "p95": 43827.19999999995,
+          "p99": 201891.84000000008
+        },
+        "distinct_submitted_models": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 139,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "free_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 139,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "model_draw_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 139,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "ordering_table_packets": {
+          "max": 88,
+          "median": 44.0,
+          "min": 0,
+          "n": 139,
+          "p90": 44.0,
+          "p95": 44.0,
+          "p99": 44.0
+        },
+        "palette_switches": {
+          "max": 4,
+          "median": 2.0,
+          "min": 0,
+          "n": 139,
+          "p90": 2.0,
+          "p95": 2.0,
+          "p99": 2.0
+        },
+        "render_list_bytes": {
+          "max": 1784,
+          "median": 892.0,
+          "min": 0,
+          "n": 139,
+          "p90": 892.0,
+          "p95": 892.0,
+          "p99": 892.0
+        },
+        "submitted_polygons": {
+          "max": 2,
+          "median": 1.0,
+          "min": 0,
+          "n": 139,
+          "p90": 1.0,
+          "p95": 1.0,
+          "p99": 1.0
+        },
+        "submitted_sprites": {
+          "max": 84,
+          "median": 42.0,
+          "min": 0,
+          "n": 139,
+          "p90": 42.0,
+          "p95": 42.0,
+          "p99": 42.0
+        },
+        "submitted_tiles": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 139,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "texture_switches": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 139,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "texture_upload_bytes": {
+          "max": 163840,
+          "median": 0.0,
+          "min": 0,
+          "n": 139,
+          "p90": 0.0,
+          "p95": 18022.399999999907,
+          "p99": 118620.16000000015
+        },
+        "transformed_vertices": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 139,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        }
+      },
+      "permanent_resource_bytes": null,
+      "scenario": "AREA03/group5",
+      "section": 4,
+      "trace_class": "artificial_debug_select",
+      "visible_polygons": null
+    },
+    {
+      "active_texture_residency_bytes": null,
+      "actual_audio_bytes": null,
+      "area": 3,
+      "evidence": "measured_hle_execution",
+      "gameplay_running": true,
+      "live_resource_bytes": null,
+      "load_group": 5,
+      "metrics": {
+        "allocation_calls": {
+          "max": 128,
+          "median": 0.0,
+          "min": 0,
+          "n": 164,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 1.1100000000000136
+        },
+        "animation_calls": {
+          "max": 30,
+          "median": 8.0,
+          "min": 0,
+          "n": 164,
+          "p90": 8.0,
+          "p95": 9.0,
+          "p99": 10.0
+        },
+        "audio_command_calls": {
+          "max": 2,
+          "median": 0.0,
+          "min": 0,
+          "n": 164,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "cd_read_bytes": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 164,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "distinct_submitted_models": {
+          "max": 10,
+          "median": 10.0,
+          "min": 0,
+          "n": 164,
+          "p90": 10.0,
+          "p95": 10.0,
+          "p99": 10.0
+        },
+        "free_calls": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 164,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.37000000000000455
+        },
+        "model_draw_calls": {
+          "max": 10,
+          "median": 10.0,
+          "min": 0,
+          "n": 164,
+          "p90": 10.0,
+          "p95": 10.0,
+          "p99": 10.0
+        },
+        "ordering_table_packets": {
+          "max": 269,
+          "median": 257.0,
+          "min": 0,
+          "n": 164,
+          "p90": 262.0,
+          "p95": 268.0,
+          "p99": 269.0
+        },
+        "palette_switches": {
+          "max": 123,
+          "median": 121.0,
+          "min": 0,
+          "n": 164,
+          "p90": 121.0,
+          "p95": 123.0,
+          "p99": 123.0
+        },
+        "render_list_bytes": {
+          "max": 11868,
+          "median": 11396.0,
+          "min": 0,
+          "n": 164,
+          "p90": 11516.0,
+          "p95": 11816.0,
+          "p99": 11868.0
+        },
+        "submitted_polygons": {
+          "max": 238,
+          "median": 229.0,
+          "min": 0,
+          "n": 164,
+          "p90": 231.0,
+          "p95": 237.0,
+          "p99": 238.0
+        },
+        "submitted_sprites": {
+          "max": 23,
+          "median": 23.0,
+          "min": 0,
+          "n": 164,
+          "p90": 23.0,
+          "p95": 23.0,
+          "p99": 23.0
+        },
+        "submitted_tiles": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 164,
+          "p90": 1.0,
+          "p95": 1.0,
+          "p99": 1.0
+        },
+        "texture_switches": {
+          "max": 43,
+          "median": 40.0,
+          "min": 0,
+          "n": 164,
+          "p90": 42.0,
+          "p95": 43.0,
+          "p99": 43.0
+        },
+        "texture_upload_bytes": {
+          "max": 6240,
+          "median": 0.0,
+          "min": 0,
+          "n": 164,
+          "p90": 0.0,
+          "p95": 896.0,
+          "p99": 1344.0
+        },
+        "transformed_vertices": {
+          "max": 2557,
+          "median": 2556.0,
+          "min": 0,
+          "n": 164,
+          "p90": 2556.0,
+          "p95": 2556.85,
+          "p99": 2557.0
+        }
+      },
+      "permanent_resource_bytes": null,
+      "scenario": "AREA03/group5",
+      "section": 4,
+      "trace_class": "artificial_debug_select",
+      "visible_polygons": null
+    },
+    {
+      "active_texture_residency_bytes": null,
+      "actual_audio_bytes": null,
+      "area": 0,
+      "evidence": "measured_hle_execution",
+      "gameplay_running": false,
+      "live_resource_bytes": null,
+      "load_group": 1,
+      "metrics": {
+        "allocation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "animation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "audio_command_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "cd_read_bytes": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "distinct_submitted_models": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "free_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "model_draw_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "ordering_table_packets": {
+          "max": 39,
+          "median": 39.0,
+          "min": 39,
+          "n": 3,
+          "p90": 39.0,
+          "p95": 39.0,
+          "p99": 39.0
+        },
+        "palette_switches": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 3,
+          "p90": 2.0,
+          "p95": 2.0,
+          "p99": 2.0
+        },
+        "render_list_bytes": {
+          "max": 612,
+          "median": 612.0,
+          "min": 612,
+          "n": 3,
+          "p90": 612.0,
+          "p95": 612.0,
+          "p99": 612.0
+        },
+        "submitted_polygons": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "submitted_sprites": {
+          "max": 36,
+          "median": 36.0,
+          "min": 36,
+          "n": 3,
+          "p90": 36.0,
+          "p95": 36.0,
+          "p99": 36.0
+        },
+        "submitted_tiles": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "texture_switches": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.8,
+          "p95": 0.8999999999999999,
+          "p99": 0.98
+        },
+        "texture_upload_bytes": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "transformed_vertices": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        }
+      },
+      "permanent_resource_bytes": null,
+      "scenario": "AREA04/group15",
+      "section": 0,
+      "trace_class": "artificial_debug_select",
+      "visible_polygons": null
+    },
+    {
+      "active_texture_residency_bytes": null,
+      "actual_audio_bytes": null,
+      "area": 4,
+      "evidence": "measured_hle_execution",
+      "gameplay_running": false,
+      "live_resource_bytes": null,
+      "load_group": 15,
+      "metrics": {
+        "allocation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 115,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "animation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 115,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "audio_command_calls": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 115,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "cd_read_bytes": {
+          "max": 319488,
+          "median": 0.0,
+          "min": 0,
+          "n": 115,
+          "p90": 8192.0,
+          "p95": 33177.59999999998,
+          "p99": 193986.56
+        },
+        "distinct_submitted_models": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 115,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "free_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 115,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "model_draw_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 115,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "ordering_table_packets": {
+          "max": 88,
+          "median": 44.0,
+          "min": 0,
+          "n": 115,
+          "p90": 44.0,
+          "p95": 44.0,
+          "p99": 44.0
+        },
+        "palette_switches": {
+          "max": 4,
+          "median": 2.0,
+          "min": 0,
+          "n": 115,
+          "p90": 2.0,
+          "p95": 2.0,
+          "p99": 2.0
+        },
+        "render_list_bytes": {
+          "max": 1784,
+          "median": 892.0,
+          "min": 0,
+          "n": 115,
+          "p90": 892.0,
+          "p95": 892.0,
+          "p99": 892.0
+        },
+        "submitted_polygons": {
+          "max": 2,
+          "median": 1.0,
+          "min": 0,
+          "n": 115,
+          "p90": 1.0,
+          "p95": 1.0,
+          "p99": 1.0
+        },
+        "submitted_sprites": {
+          "max": 84,
+          "median": 42.0,
+          "min": 0,
+          "n": 115,
+          "p90": 42.0,
+          "p95": 42.0,
+          "p99": 42.0
+        },
+        "submitted_tiles": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 115,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "texture_switches": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 115,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "texture_upload_bytes": {
+          "max": 163840,
+          "median": 0.0,
+          "min": 0,
+          "n": 115,
+          "p90": 0.0,
+          "p95": 4915.199999999953,
+          "p99": 89128.95999999996
+        },
+        "transformed_vertices": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 115,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        }
+      },
+      "permanent_resource_bytes": null,
+      "scenario": "AREA04/group15",
+      "section": 14,
+      "trace_class": "artificial_debug_select",
+      "visible_polygons": null
+    },
+    {
+      "active_texture_residency_bytes": null,
+      "actual_audio_bytes": null,
+      "area": 4,
+      "evidence": "measured_hle_execution",
+      "gameplay_running": true,
+      "live_resource_bytes": null,
+      "load_group": 15,
+      "metrics": {
+        "allocation_calls": {
+          "max": 4,
+          "median": 0.0,
+          "min": 0,
+          "n": 188,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "animation_calls": {
+          "max": 4,
+          "median": 2.0,
+          "min": 0,
+          "n": 188,
+          "p90": 2.0,
+          "p95": 2.0,
+          "p99": 3.1299999999999955
+        },
+        "audio_command_calls": {
+          "max": 2,
+          "median": 0.0,
+          "min": 0,
+          "n": 188,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "cd_read_bytes": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 188,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "distinct_submitted_models": {
+          "max": 1,
+          "median": 1.0,
+          "min": 0,
+          "n": 188,
+          "p90": 1.0,
+          "p95": 1.0,
+          "p99": 1.0
+        },
+        "free_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 188,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "model_draw_calls": {
+          "max": 1,
+          "median": 1.0,
+          "min": 0,
+          "n": 188,
+          "p90": 1.0,
+          "p95": 1.0,
+          "p99": 1.0
+        },
+        "ordering_table_packets": {
+          "max": 219,
+          "median": 204.0,
+          "min": 0,
+          "n": 188,
+          "p90": 207.0,
+          "p95": 212.0,
+          "p99": 218.0
+        },
+        "palette_switches": {
+          "max": 46,
+          "median": 45.0,
+          "min": 0,
+          "n": 188,
+          "p90": 45.0,
+          "p95": 46.0,
+          "p99": 46.0
+        },
+        "render_list_bytes": {
+          "max": 8832,
+          "median": 8352.0,
+          "min": 0,
+          "n": 188,
+          "p90": 8392.0,
+          "p95": 8576.0,
+          "p99": 8800.0
+        },
+        "submitted_polygons": {
+          "max": 188,
+          "median": 176.0,
+          "min": 0,
+          "n": 188,
+          "p90": 176.0,
+          "p95": 181.0,
+          "p99": 187.0
+        },
+        "submitted_sprites": {
+          "max": 23,
+          "median": 23.0,
+          "min": 0,
+          "n": 188,
+          "p90": 23.0,
+          "p95": 23.0,
+          "p99": 23.0
+        },
+        "submitted_tiles": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 188,
+          "p90": 1.0,
+          "p95": 1.0,
+          "p99": 1.0
+        },
+        "texture_switches": {
+          "max": 41,
+          "median": 38.0,
+          "min": 0,
+          "n": 188,
+          "p90": 40.0,
+          "p95": 41.0,
+          "p99": 41.0
+        },
+        "texture_upload_bytes": {
+          "max": 6240,
+          "median": 0.0,
+          "min": 0,
+          "n": 188,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 960.0
+        },
+        "transformed_vertices": {
+          "max": 787,
+          "median": 787.0,
+          "min": 0,
+          "n": 188,
+          "p90": 787.0,
+          "p95": 787.0,
+          "p99": 787.0
+        }
+      },
+      "permanent_resource_bytes": null,
+      "scenario": "AREA04/group15",
+      "section": 14,
+      "trace_class": "artificial_debug_select",
+      "visible_polygons": null
+    },
+    {
+      "active_texture_residency_bytes": null,
+      "actual_audio_bytes": null,
+      "area": 0,
+      "evidence": "measured_hle_execution",
+      "gameplay_running": false,
+      "live_resource_bytes": null,
+      "load_group": 1,
+      "metrics": {
+        "allocation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "animation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "audio_command_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "cd_read_bytes": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "distinct_submitted_models": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "free_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "model_draw_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "ordering_table_packets": {
+          "max": 39,
+          "median": 39.0,
+          "min": 39,
+          "n": 3,
+          "p90": 39.0,
+          "p95": 39.0,
+          "p99": 39.0
+        },
+        "palette_switches": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 3,
+          "p90": 2.0,
+          "p95": 2.0,
+          "p99": 2.0
+        },
+        "render_list_bytes": {
+          "max": 612,
+          "median": 612.0,
+          "min": 612,
+          "n": 3,
+          "p90": 612.0,
+          "p95": 612.0,
+          "p99": 612.0
+        },
+        "submitted_polygons": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "submitted_sprites": {
+          "max": 36,
+          "median": 36.0,
+          "min": 36,
+          "n": 3,
+          "p90": 36.0,
+          "p95": 36.0,
+          "p99": 36.0
+        },
+        "submitted_tiles": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "texture_switches": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.8,
+          "p95": 0.8999999999999999,
+          "p99": 0.98
+        },
+        "texture_upload_bytes": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "transformed_vertices": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        }
+      },
+      "permanent_resource_bytes": null,
+      "scenario": "AREA05/group1",
+      "section": 0,
+      "trace_class": "artificial_debug_select",
+      "visible_polygons": null
+    },
+    {
+      "active_texture_residency_bytes": null,
+      "actual_audio_bytes": null,
+      "area": 5,
+      "evidence": "measured_hle_execution",
+      "gameplay_running": false,
+      "live_resource_bytes": null,
+      "load_group": 1,
+      "metrics": {
+        "allocation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 127,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "animation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 127,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "audio_command_calls": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 127,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "cd_read_bytes": {
+          "max": 526336,
+          "median": 0.0,
+          "min": 0,
+          "n": 127,
+          "p90": 8192.0,
+          "p95": 30310.399999999907,
+          "p99": 201400.31999999957
+        },
+        "distinct_submitted_models": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 127,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "free_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 127,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "model_draw_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 127,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "ordering_table_packets": {
+          "max": 88,
+          "median": 44.0,
+          "min": 0,
+          "n": 127,
+          "p90": 44.0,
+          "p95": 44.0,
+          "p99": 44.0
+        },
+        "palette_switches": {
+          "max": 4,
+          "median": 2.0,
+          "min": 0,
+          "n": 127,
+          "p90": 2.0,
+          "p95": 2.0,
+          "p99": 2.0
+        },
+        "render_list_bytes": {
+          "max": 1784,
+          "median": 892.0,
+          "min": 0,
+          "n": 127,
+          "p90": 892.0,
+          "p95": 892.0,
+          "p99": 892.0
+        },
+        "submitted_polygons": {
+          "max": 2,
+          "median": 1.0,
+          "min": 0,
+          "n": 127,
+          "p90": 1.0,
+          "p95": 1.0,
+          "p99": 1.0
+        },
+        "submitted_sprites": {
+          "max": 84,
+          "median": 42.0,
+          "min": 0,
+          "n": 127,
+          "p90": 42.0,
+          "p95": 42.0,
+          "p99": 42.0
+        },
+        "submitted_tiles": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 127,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "texture_switches": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 127,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "texture_upload_bytes": {
+          "max": 360448,
+          "median": 0.0,
+          "min": 0,
+          "n": 127,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 57016.31999999983
+        },
+        "transformed_vertices": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 127,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        }
+      },
+      "permanent_resource_bytes": null,
+      "scenario": "AREA05/group1",
+      "section": 0,
+      "trace_class": "artificial_debug_select",
+      "visible_polygons": null
+    },
+    {
+      "active_texture_residency_bytes": null,
+      "actual_audio_bytes": null,
+      "area": 5,
+      "evidence": "measured_hle_execution",
+      "gameplay_running": true,
+      "live_resource_bytes": null,
+      "load_group": 1,
+      "metrics": {
+        "allocation_calls": {
+          "max": 28,
+          "median": 0.0,
+          "min": 0,
+          "n": 176,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 6.75
+        },
+        "animation_calls": {
+          "max": 28,
+          "median": 14.0,
+          "min": 0,
+          "n": 176,
+          "p90": 14.0,
+          "p95": 14.0,
+          "p99": 14.25
+        },
+        "audio_command_calls": {
+          "max": 2,
+          "median": 0.0,
+          "min": 0,
+          "n": 176,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "cd_read_bytes": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 176,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "distinct_submitted_models": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 176,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "free_calls": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 176,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "model_draw_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 176,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "ordering_table_packets": {
+          "max": 104,
+          "median": 35.0,
+          "min": 0,
+          "n": 176,
+          "p90": 74.0,
+          "p95": 75.0,
+          "p99": 75.0
+        },
+        "palette_switches": {
+          "max": 16,
+          "median": 15.0,
+          "min": 0,
+          "n": 176,
+          "p90": 16.0,
+          "p95": 16.0,
+          "p99": 16.0
+        },
+        "render_list_bytes": {
+          "max": 5908,
+          "median": 1052.0,
+          "min": 0,
+          "n": 176,
+          "p90": 2584.0,
+          "p95": 2620.0,
+          "p99": 2620.0
+        },
+        "submitted_polygons": {
+          "max": 64,
+          "median": 22.0,
+          "min": 0,
+          "n": 176,
+          "p90": 63.0,
+          "p95": 64.0,
+          "p99": 64.0
+        },
+        "submitted_sprites": {
+          "max": 5,
+          "median": 5.0,
+          "min": 0,
+          "n": 176,
+          "p90": 5.0,
+          "p95": 5.0,
+          "p99": 5.0
+        },
+        "submitted_tiles": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 176,
+          "p90": 1.0,
+          "p95": 1.0,
+          "p99": 1.0
+        },
+        "texture_switches": {
+          "max": 14,
+          "median": 13.0,
+          "min": 0,
+          "n": 176,
+          "p90": 14.0,
+          "p95": 14.0,
+          "p99": 14.0
+        },
+        "texture_upload_bytes": {
+          "max": 111744,
+          "median": 110592.0,
+          "min": 0,
+          "n": 176,
+          "p90": 110592.0,
+          "p95": 110592.0,
+          "p99": 110880.0
+        },
+        "transformed_vertices": {
+          "max": 311,
+          "median": 297.0,
+          "min": 0,
+          "n": 176,
+          "p90": 310.0,
+          "p95": 311.0,
+          "p99": 311.0
+        }
+      },
+      "permanent_resource_bytes": null,
+      "scenario": "AREA05/group1",
+      "section": 0,
+      "trace_class": "artificial_debug_select",
+      "visible_polygons": null
+    },
+    {
+      "active_texture_residency_bytes": null,
+      "actual_audio_bytes": null,
+      "area": 0,
+      "evidence": "measured_hle_execution",
+      "gameplay_running": false,
+      "live_resource_bytes": null,
+      "load_group": 1,
+      "metrics": {
+        "allocation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "animation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "audio_command_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "cd_read_bytes": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "distinct_submitted_models": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "free_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "model_draw_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "ordering_table_packets": {
+          "max": 39,
+          "median": 39.0,
+          "min": 39,
+          "n": 3,
+          "p90": 39.0,
+          "p95": 39.0,
+          "p99": 39.0
+        },
+        "palette_switches": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 3,
+          "p90": 2.0,
+          "p95": 2.0,
+          "p99": 2.0
+        },
+        "render_list_bytes": {
+          "max": 612,
+          "median": 612.0,
+          "min": 612,
+          "n": 3,
+          "p90": 612.0,
+          "p95": 612.0,
+          "p99": 612.0
+        },
+        "submitted_polygons": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "submitted_sprites": {
+          "max": 36,
+          "median": 36.0,
+          "min": 36,
+          "n": 3,
+          "p90": 36.0,
+          "p95": 36.0,
+          "p99": 36.0
+        },
+        "submitted_tiles": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "texture_switches": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.8,
+          "p95": 0.8999999999999999,
+          "p99": 0.98
+        },
+        "texture_upload_bytes": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "transformed_vertices": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        }
+      },
+      "permanent_resource_bytes": null,
+      "scenario": "AREA05/group3",
+      "section": 0,
+      "trace_class": "artificial_debug_select",
+      "visible_polygons": null
+    },
+    {
+      "active_texture_residency_bytes": null,
+      "actual_audio_bytes": null,
+      "area": 5,
+      "evidence": "measured_hle_execution",
+      "gameplay_running": false,
+      "live_resource_bytes": null,
+      "load_group": 3,
+      "metrics": {
+        "allocation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 127,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "animation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 127,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "audio_command_calls": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 127,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "cd_read_bytes": {
+          "max": 526336,
+          "median": 0.0,
+          "min": 0,
+          "n": 127,
+          "p90": 8192.0,
+          "p95": 30310.399999999907,
+          "p99": 201400.31999999957
+        },
+        "distinct_submitted_models": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 127,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "free_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 127,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "model_draw_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 127,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "ordering_table_packets": {
+          "max": 88,
+          "median": 44.0,
+          "min": 0,
+          "n": 127,
+          "p90": 44.0,
+          "p95": 44.0,
+          "p99": 44.0
+        },
+        "palette_switches": {
+          "max": 4,
+          "median": 2.0,
+          "min": 0,
+          "n": 127,
+          "p90": 2.0,
+          "p95": 2.0,
+          "p99": 2.0
+        },
+        "render_list_bytes": {
+          "max": 1784,
+          "median": 892.0,
+          "min": 0,
+          "n": 127,
+          "p90": 892.0,
+          "p95": 892.0,
+          "p99": 892.0
+        },
+        "submitted_polygons": {
+          "max": 2,
+          "median": 1.0,
+          "min": 0,
+          "n": 127,
+          "p90": 1.0,
+          "p95": 1.0,
+          "p99": 1.0
+        },
+        "submitted_sprites": {
+          "max": 84,
+          "median": 42.0,
+          "min": 0,
+          "n": 127,
+          "p90": 42.0,
+          "p95": 42.0,
+          "p99": 42.0
+        },
+        "submitted_tiles": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 127,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "texture_switches": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 127,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "texture_upload_bytes": {
+          "max": 360448,
+          "median": 0.0,
+          "min": 0,
+          "n": 127,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 57016.31999999983
+        },
+        "transformed_vertices": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 127,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        }
+      },
+      "permanent_resource_bytes": null,
+      "scenario": "AREA05/group3",
+      "section": 2,
+      "trace_class": "artificial_debug_select",
+      "visible_polygons": null
+    },
+    {
+      "active_texture_residency_bytes": null,
+      "actual_audio_bytes": null,
+      "area": 5,
+      "evidence": "measured_hle_execution",
+      "gameplay_running": true,
+      "live_resource_bytes": null,
+      "load_group": 3,
+      "metrics": {
+        "allocation_calls": {
+          "max": 28,
+          "median": 0.0,
+          "min": 0,
+          "n": 176,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 6.75
+        },
+        "animation_calls": {
+          "max": 28,
+          "median": 14.0,
+          "min": 0,
+          "n": 176,
+          "p90": 14.0,
+          "p95": 14.0,
+          "p99": 14.25
+        },
+        "audio_command_calls": {
+          "max": 2,
+          "median": 0.0,
+          "min": 0,
+          "n": 176,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "cd_read_bytes": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 176,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "distinct_submitted_models": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 176,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "free_calls": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 176,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "model_draw_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 176,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "ordering_table_packets": {
+          "max": 104,
+          "median": 35.0,
+          "min": 0,
+          "n": 176,
+          "p90": 74.0,
+          "p95": 75.0,
+          "p99": 75.0
+        },
+        "palette_switches": {
+          "max": 16,
+          "median": 15.0,
+          "min": 0,
+          "n": 176,
+          "p90": 16.0,
+          "p95": 16.0,
+          "p99": 16.0
+        },
+        "render_list_bytes": {
+          "max": 5908,
+          "median": 1052.0,
+          "min": 0,
+          "n": 176,
+          "p90": 2584.0,
+          "p95": 2620.0,
+          "p99": 2620.0
+        },
+        "submitted_polygons": {
+          "max": 64,
+          "median": 22.0,
+          "min": 0,
+          "n": 176,
+          "p90": 63.0,
+          "p95": 64.0,
+          "p99": 64.0
+        },
+        "submitted_sprites": {
+          "max": 5,
+          "median": 5.0,
+          "min": 0,
+          "n": 176,
+          "p90": 5.0,
+          "p95": 5.0,
+          "p99": 5.0
+        },
+        "submitted_tiles": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 176,
+          "p90": 1.0,
+          "p95": 1.0,
+          "p99": 1.0
+        },
+        "texture_switches": {
+          "max": 14,
+          "median": 13.0,
+          "min": 0,
+          "n": 176,
+          "p90": 14.0,
+          "p95": 14.0,
+          "p99": 14.0
+        },
+        "texture_upload_bytes": {
+          "max": 111744,
+          "median": 110592.0,
+          "min": 0,
+          "n": 176,
+          "p90": 110592.0,
+          "p95": 110592.0,
+          "p99": 110880.0
+        },
+        "transformed_vertices": {
+          "max": 311,
+          "median": 297.0,
+          "min": 0,
+          "n": 176,
+          "p90": 310.0,
+          "p95": 311.0,
+          "p99": 311.0
+        }
+      },
+      "permanent_resource_bytes": null,
+      "scenario": "AREA05/group3",
+      "section": 2,
+      "trace_class": "artificial_debug_select",
+      "visible_polygons": null
+    },
+    {
+      "active_texture_residency_bytes": null,
+      "actual_audio_bytes": null,
+      "area": 0,
+      "evidence": "measured_hle_execution",
+      "gameplay_running": false,
+      "live_resource_bytes": null,
+      "load_group": 1,
+      "metrics": {
+        "allocation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "animation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "audio_command_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "cd_read_bytes": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "distinct_submitted_models": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "free_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "model_draw_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "ordering_table_packets": {
+          "max": 39,
+          "median": 39.0,
+          "min": 39,
+          "n": 3,
+          "p90": 39.0,
+          "p95": 39.0,
+          "p99": 39.0
+        },
+        "palette_switches": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 3,
+          "p90": 2.0,
+          "p95": 2.0,
+          "p99": 2.0
+        },
+        "render_list_bytes": {
+          "max": 612,
+          "median": 612.0,
+          "min": 612,
+          "n": 3,
+          "p90": 612.0,
+          "p95": 612.0,
+          "p99": 612.0
+        },
+        "submitted_polygons": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "submitted_sprites": {
+          "max": 36,
+          "median": 36.0,
+          "min": 36,
+          "n": 3,
+          "p90": 36.0,
+          "p95": 36.0,
+          "p99": 36.0
+        },
+        "submitted_tiles": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "texture_switches": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "texture_upload_bytes": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "transformed_vertices": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        }
+      },
+      "permanent_resource_bytes": null,
+      "scenario": "AREA06/group1",
+      "section": 0,
+      "trace_class": "artificial_debug_select",
+      "visible_polygons": null
+    },
+    {
+      "active_texture_residency_bytes": null,
+      "actual_audio_bytes": null,
+      "area": 6,
+      "evidence": "measured_hle_execution",
+      "gameplay_running": false,
+      "live_resource_bytes": null,
+      "load_group": 1,
+      "metrics": {
+        "allocation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 123,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "animation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 123,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "audio_command_calls": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 123,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "cd_read_bytes": {
+          "max": 327680,
+          "median": 0.0,
+          "min": 0,
+          "n": 123,
+          "p90": 8192.0,
+          "p95": 37273.59999999986,
+          "p99": 228843.52000000008
+        },
+        "distinct_submitted_models": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 123,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "free_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 123,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "model_draw_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 123,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "ordering_table_packets": {
+          "max": 88,
+          "median": 44.0,
+          "min": 0,
+          "n": 123,
+          "p90": 44.0,
+          "p95": 44.0,
+          "p99": 44.0
+        },
+        "palette_switches": {
+          "max": 4,
+          "median": 2.0,
+          "min": 0,
+          "n": 123,
+          "p90": 2.0,
+          "p95": 2.0,
+          "p99": 2.0
+        },
+        "render_list_bytes": {
+          "max": 1784,
+          "median": 892.0,
+          "min": 0,
+          "n": 123,
+          "p90": 892.0,
+          "p95": 892.0,
+          "p99": 892.0
+        },
+        "submitted_polygons": {
+          "max": 2,
+          "median": 1.0,
+          "min": 0,
+          "n": 123,
+          "p90": 1.0,
+          "p95": 1.0,
+          "p99": 1.0
+        },
+        "submitted_sprites": {
+          "max": 84,
+          "median": 42.0,
+          "min": 0,
+          "n": 123,
+          "p90": 42.0,
+          "p95": 42.0,
+          "p99": 42.0
+        },
+        "submitted_tiles": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 123,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "texture_switches": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 123,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "texture_upload_bytes": {
+          "max": 98304,
+          "median": 0.0,
+          "min": 0,
+          "n": 123,
+          "p90": 0.0,
+          "p95": 14745.59999999986,
+          "p99": 65536.0
+        },
+        "transformed_vertices": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 123,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        }
+      },
+      "permanent_resource_bytes": null,
+      "scenario": "AREA06/group1",
+      "section": 0,
+      "trace_class": "artificial_debug_select",
+      "visible_polygons": null
+    },
+    {
+      "active_texture_residency_bytes": null,
+      "actual_audio_bytes": null,
+      "area": 6,
+      "evidence": "measured_hle_execution",
+      "gameplay_running": true,
+      "live_resource_bytes": null,
+      "load_group": 1,
+      "metrics": {
+        "allocation_calls": {
+          "max": 46,
+          "median": 0.0,
+          "min": 0,
+          "n": 180,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.21000000000000796
+        },
+        "animation_calls": {
+          "max": 26,
+          "median": 8.0,
+          "min": 0,
+          "n": 180,
+          "p90": 8.0,
+          "p95": 8.0,
+          "p99": 8.210000000000008
+        },
+        "audio_command_calls": {
+          "max": 2,
+          "median": 0.0,
+          "min": 0,
+          "n": 180,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "cd_read_bytes": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 180,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "distinct_submitted_models": {
+          "max": 12,
+          "median": 12.0,
+          "min": 0,
+          "n": 180,
+          "p90": 12.0,
+          "p95": 12.0,
+          "p99": 12.0
+        },
+        "free_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 180,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "model_draw_calls": {
+          "max": 15,
+          "median": 15.0,
+          "min": 0,
+          "n": 180,
+          "p90": 15.0,
+          "p95": 15.0,
+          "p99": 15.0
+        },
+        "ordering_table_packets": {
+          "max": 427,
+          "median": 384.0,
+          "min": 0,
+          "n": 180,
+          "p90": 408.1,
+          "p95": 413.04999999999995,
+          "p99": 420.21000000000004
+        },
+        "palette_switches": {
+          "max": 95,
+          "median": 74.5,
+          "min": 0,
+          "n": 180,
+          "p90": 87.0,
+          "p95": 89.0,
+          "p99": 93.0
+        },
+        "render_list_bytes": {
+          "max": 16680,
+          "median": 15256.0,
+          "min": 0,
+          "n": 180,
+          "p90": 16092.8,
+          "p95": 16252.8,
+          "p99": 16480.84
+        },
+        "submitted_polygons": {
+          "max": 379,
+          "median": 338.0,
+          "min": 0,
+          "n": 180,
+          "p90": 361.1,
+          "p95": 366.0,
+          "p99": 372.21000000000004
+        },
+        "submitted_sprites": {
+          "max": 31,
+          "median": 31.0,
+          "min": 0,
+          "n": 180,
+          "p90": 31.0,
+          "p95": 31.0,
+          "p99": 31.0
+        },
+        "submitted_tiles": {
+          "max": 3,
+          "median": 2.0,
+          "min": 0,
+          "n": 180,
+          "p90": 3.0,
+          "p95": 3.0,
+          "p99": 3.0
+        },
+        "texture_switches": {
+          "max": 67,
+          "median": 53.0,
+          "min": 0,
+          "n": 180,
+          "p90": 61.0,
+          "p95": 62.0,
+          "p99": 64.0
+        },
+        "texture_upload_bytes": {
+          "max": 64,
+          "median": 0.0,
+          "min": 0,
+          "n": 180,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "transformed_vertices": {
+          "max": 4059,
+          "median": 3760.0,
+          "min": 0,
+          "n": 180,
+          "p90": 4053.0,
+          "p95": 4055.0,
+          "p99": 4056.21
+        }
+      },
+      "permanent_resource_bytes": null,
+      "scenario": "AREA06/group1",
+      "section": 0,
+      "trace_class": "artificial_debug_select",
+      "visible_polygons": null
+    },
+    {
+      "active_texture_residency_bytes": null,
+      "actual_audio_bytes": null,
+      "area": 0,
+      "evidence": "measured_hle_execution",
+      "gameplay_running": false,
+      "live_resource_bytes": null,
+      "load_group": 1,
+      "metrics": {
+        "allocation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "animation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "audio_command_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "cd_read_bytes": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "distinct_submitted_models": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "free_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "model_draw_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "ordering_table_packets": {
+          "max": 39,
+          "median": 39.0,
+          "min": 39,
+          "n": 3,
+          "p90": 39.0,
+          "p95": 39.0,
+          "p99": 39.0
+        },
+        "palette_switches": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 3,
+          "p90": 2.0,
+          "p95": 2.0,
+          "p99": 2.0
+        },
+        "render_list_bytes": {
+          "max": 612,
+          "median": 612.0,
+          "min": 612,
+          "n": 3,
+          "p90": 612.0,
+          "p95": 612.0,
+          "p99": 612.0
+        },
+        "submitted_polygons": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "submitted_sprites": {
+          "max": 36,
+          "median": 36.0,
+          "min": 36,
+          "n": 3,
+          "p90": 36.0,
+          "p95": 36.0,
+          "p99": 36.0
+        },
+        "submitted_tiles": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "texture_switches": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.8,
+          "p95": 0.8999999999999999,
+          "p99": 0.98
+        },
+        "texture_upload_bytes": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "transformed_vertices": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        }
+      },
+      "permanent_resource_bytes": null,
+      "scenario": "AREA09/group1",
+      "section": 0,
+      "trace_class": "artificial_debug_select",
+      "visible_polygons": null
+    },
+    {
+      "active_texture_residency_bytes": null,
+      "actual_audio_bytes": null,
+      "area": 9,
+      "evidence": "measured_hle_execution",
+      "gameplay_running": false,
+      "live_resource_bytes": null,
+      "load_group": 1,
+      "metrics": {
+        "allocation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 123,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "animation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 123,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "audio_command_calls": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 123,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "cd_read_bytes": {
+          "max": 301056,
+          "median": 0.0,
+          "min": 0,
+          "n": 123,
+          "p90": 11468.799999999988,
+          "p95": 87449.59999999995,
+          "p99": 210083.84000000003
+        },
+        "distinct_submitted_models": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 123,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "free_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 123,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "model_draw_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 123,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "ordering_table_packets": {
+          "max": 88,
+          "median": 44.0,
+          "min": 0,
+          "n": 123,
+          "p90": 44.0,
+          "p95": 44.0,
+          "p99": 44.0
+        },
+        "palette_switches": {
+          "max": 4,
+          "median": 2.0,
+          "min": 0,
+          "n": 123,
+          "p90": 2.0,
+          "p95": 2.0,
+          "p99": 2.0
+        },
+        "render_list_bytes": {
+          "max": 1784,
+          "median": 892.0,
+          "min": 0,
+          "n": 123,
+          "p90": 892.0,
+          "p95": 892.0,
+          "p99": 892.0
+        },
+        "submitted_polygons": {
+          "max": 2,
+          "median": 1.0,
+          "min": 0,
+          "n": 123,
+          "p90": 1.0,
+          "p95": 1.0,
+          "p99": 1.0
+        },
+        "submitted_sprites": {
+          "max": 84,
+          "median": 42.0,
+          "min": 0,
+          "n": 123,
+          "p90": 42.0,
+          "p95": 42.0,
+          "p99": 42.0
+        },
+        "submitted_tiles": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 123,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "texture_switches": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 123,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "texture_upload_bytes": {
+          "max": 196608,
+          "median": 0.0,
+          "min": 0,
+          "n": 123,
+          "p90": 0.0,
+          "p95": 14745.59999999986,
+          "p99": 156631.04000000004
+        },
+        "transformed_vertices": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 123,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        }
+      },
+      "permanent_resource_bytes": null,
+      "scenario": "AREA09/group1",
+      "section": 0,
+      "trace_class": "artificial_debug_select",
+      "visible_polygons": null
+    },
+    {
+      "active_texture_residency_bytes": null,
+      "actual_audio_bytes": null,
+      "area": 9,
+      "evidence": "measured_hle_execution",
+      "gameplay_running": true,
+      "live_resource_bytes": null,
+      "load_group": 1,
+      "metrics": {
+        "allocation_calls": {
+          "max": 134,
+          "median": 0.0,
+          "min": 0,
+          "n": 163,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 26.899999999999977
+        },
+        "animation_calls": {
+          "max": 32,
+          "median": 8.0,
+          "min": 0,
+          "n": 163,
+          "p90": 23.0,
+          "p95": 23.0,
+          "p99": 30.75999999999999
+        },
+        "audio_command_calls": {
+          "max": 2,
+          "median": 0.0,
+          "min": 0,
+          "n": 163,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "cd_read_bytes": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 163,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "distinct_submitted_models": {
+          "max": 13,
+          "median": 13.0,
+          "min": 0,
+          "n": 163,
+          "p90": 13.0,
+          "p95": 13.0,
+          "p99": 13.0
+        },
+        "free_calls": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 163,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "model_draw_calls": {
+          "max": 13,
+          "median": 13.0,
+          "min": 0,
+          "n": 163,
+          "p90": 13.0,
+          "p95": 13.0,
+          "p99": 13.0
+        },
+        "ordering_table_packets": {
+          "max": 384,
+          "median": 377.0,
+          "min": 0,
+          "n": 163,
+          "p90": 378.0,
+          "p95": 379.0,
+          "p99": 381.38
+        },
+        "palette_switches": {
+          "max": 118,
+          "median": 118.0,
+          "min": 0,
+          "n": 163,
+          "p90": 118.0,
+          "p95": 118.0,
+          "p99": 118.0
+        },
+        "render_list_bytes": {
+          "max": 15552,
+          "median": 15316.0,
+          "min": 0,
+          "n": 163,
+          "p90": 15316.0,
+          "p95": 15316.0,
+          "p99": 15439.76
+        },
+        "submitted_polygons": {
+          "max": 321,
+          "median": 316.0,
+          "min": 0,
+          "n": 163,
+          "p90": 317.0,
+          "p95": 317.0,
+          "p99": 318.38
+        },
+        "submitted_sprites": {
+          "max": 43,
+          "median": 43.0,
+          "min": 0,
+          "n": 163,
+          "p90": 43.0,
+          "p95": 43.0,
+          "p99": 43.0
+        },
+        "submitted_tiles": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 163,
+          "p90": 1.0,
+          "p95": 1.0,
+          "p99": 1.0
+        },
+        "texture_switches": {
+          "max": 104,
+          "median": 102.0,
+          "min": 0,
+          "n": 163,
+          "p90": 103.0,
+          "p95": 104.0,
+          "p99": 104.0
+        },
+        "texture_upload_bytes": {
+          "max": 6240,
+          "median": 0.0,
+          "min": 0,
+          "n": 163,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 364.79999999999563
+        },
+        "transformed_vertices": {
+          "max": 3228,
+          "median": 3227.0,
+          "min": 0,
+          "n": 163,
+          "p90": 3228.0,
+          "p95": 3228.0,
+          "p99": 3228.0
+        }
+      },
+      "permanent_resource_bytes": null,
+      "scenario": "AREA09/group1",
+      "section": 0,
+      "trace_class": "artificial_debug_select",
+      "visible_polygons": null
+    },
+    {
+      "active_texture_residency_bytes": null,
+      "actual_audio_bytes": null,
+      "area": 0,
+      "evidence": "measured_hle_execution",
+      "gameplay_running": false,
+      "live_resource_bytes": null,
+      "load_group": 1,
+      "metrics": {
+        "allocation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "animation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "audio_command_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "cd_read_bytes": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "distinct_submitted_models": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "free_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "model_draw_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "ordering_table_packets": {
+          "max": 39,
+          "median": 39.0,
+          "min": 39,
+          "n": 3,
+          "p90": 39.0,
+          "p95": 39.0,
+          "p99": 39.0
+        },
+        "palette_switches": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 3,
+          "p90": 2.0,
+          "p95": 2.0,
+          "p99": 2.0
+        },
+        "render_list_bytes": {
+          "max": 612,
+          "median": 612.0,
+          "min": 612,
+          "n": 3,
+          "p90": 612.0,
+          "p95": 612.0,
+          "p99": 612.0
+        },
+        "submitted_polygons": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "submitted_sprites": {
+          "max": 36,
+          "median": 36.0,
+          "min": 36,
+          "n": 3,
+          "p90": 36.0,
+          "p95": 36.0,
+          "p99": 36.0
+        },
+        "submitted_tiles": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "texture_switches": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.8,
+          "p95": 0.8999999999999999,
+          "p99": 0.98
+        },
+        "texture_upload_bytes": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "transformed_vertices": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        }
+      },
+      "permanent_resource_bytes": null,
+      "scenario": "AREA09/group2",
+      "section": 0,
+      "trace_class": "artificial_debug_select",
+      "visible_polygons": null
+    },
+    {
+      "active_texture_residency_bytes": null,
+      "actual_audio_bytes": null,
+      "area": 9,
+      "evidence": "measured_hle_execution",
+      "gameplay_running": false,
+      "live_resource_bytes": null,
+      "load_group": 2,
+      "metrics": {
+        "allocation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 139,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "animation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 139,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "audio_command_calls": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 139,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "cd_read_bytes": {
+          "max": 301056,
+          "median": 0.0,
+          "min": 0,
+          "n": 139,
+          "p90": 6553.600000000006,
+          "p95": 36044.79999999993,
+          "p99": 188907.52000000002
+        },
+        "distinct_submitted_models": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 139,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "free_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 139,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "model_draw_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 139,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "ordering_table_packets": {
+          "max": 88,
+          "median": 44.0,
+          "min": 0,
+          "n": 139,
+          "p90": 44.0,
+          "p95": 44.0,
+          "p99": 44.0
+        },
+        "palette_switches": {
+          "max": 4,
+          "median": 2.0,
+          "min": 0,
+          "n": 139,
+          "p90": 2.0,
+          "p95": 2.0,
+          "p99": 2.0
+        },
+        "render_list_bytes": {
+          "max": 1784,
+          "median": 892.0,
+          "min": 0,
+          "n": 139,
+          "p90": 892.0,
+          "p95": 892.0,
+          "p99": 892.0
+        },
+        "submitted_polygons": {
+          "max": 2,
+          "median": 1.0,
+          "min": 0,
+          "n": 139,
+          "p90": 1.0,
+          "p95": 1.0,
+          "p99": 1.0
+        },
+        "submitted_sprites": {
+          "max": 84,
+          "median": 42.0,
+          "min": 0,
+          "n": 139,
+          "p90": 42.0,
+          "p95": 42.0,
+          "p99": 42.0
+        },
+        "submitted_tiles": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 139,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "texture_switches": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 139,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "texture_upload_bytes": {
+          "max": 229376,
+          "median": 0.0,
+          "min": 0,
+          "n": 139,
+          "p90": 0.0,
+          "p95": 18022.399999999907,
+          "p99": 131072.0
+        },
+        "transformed_vertices": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 139,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        }
+      },
+      "permanent_resource_bytes": null,
+      "scenario": "AREA09/group2",
+      "section": 1,
+      "trace_class": "artificial_debug_select",
+      "visible_polygons": null
+    },
+    {
+      "active_texture_residency_bytes": null,
+      "actual_audio_bytes": null,
+      "area": 9,
+      "evidence": "measured_hle_execution",
+      "gameplay_running": true,
+      "live_resource_bytes": null,
+      "load_group": 2,
+      "metrics": {
+        "allocation_calls": {
+          "max": 16,
+          "median": 0.0,
+          "min": 0,
+          "n": 164,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "animation_calls": {
+          "max": 11,
+          "median": 9.0,
+          "min": 0,
+          "n": 164,
+          "p90": 10.0,
+          "p95": 10.0,
+          "p99": 10.0
+        },
+        "audio_command_calls": {
+          "max": 2,
+          "median": 0.0,
+          "min": 0,
+          "n": 164,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "cd_read_bytes": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 164,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "distinct_submitted_models": {
+          "max": 1,
+          "median": 1.0,
+          "min": 0,
+          "n": 164,
+          "p90": 1.0,
+          "p95": 1.0,
+          "p99": 1.0
+        },
+        "free_calls": {
+          "max": 2,
+          "median": 0.0,
+          "min": 0,
+          "n": 164,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "model_draw_calls": {
+          "max": 1,
+          "median": 1.0,
+          "min": 0,
+          "n": 164,
+          "p90": 1.0,
+          "p95": 1.0,
+          "p99": 1.0
+        },
+        "ordering_table_packets": {
+          "max": 43,
+          "median": 41.0,
+          "min": 0,
+          "n": 164,
+          "p90": 43.0,
+          "p95": 43.0,
+          "p99": 43.0
+        },
+        "palette_switches": {
+          "max": 7,
+          "median": 6.0,
+          "min": 0,
+          "n": 164,
+          "p90": 6.0,
+          "p95": 6.0,
+          "p99": 6.0
+        },
+        "render_list_bytes": {
+          "max": 1068,
+          "median": 1068.0,
+          "min": 0,
+          "n": 164,
+          "p90": 1068.0,
+          "p95": 1068.0,
+          "p99": 1068.0
+        },
+        "submitted_polygons": {
+          "max": 15,
+          "median": 14.5,
+          "min": 0,
+          "n": 164,
+          "p90": 15.0,
+          "p95": 15.0,
+          "p99": 15.0
+        },
+        "submitted_sprites": {
+          "max": 12,
+          "median": 12.0,
+          "min": 0,
+          "n": 164,
+          "p90": 12.0,
+          "p95": 12.0,
+          "p99": 12.0
+        },
+        "submitted_tiles": {
+          "max": 3,
+          "median": 2.0,
+          "min": 0,
+          "n": 164,
+          "p90": 3.0,
+          "p95": 3.0,
+          "p99": 3.0
+        },
+        "texture_switches": {
+          "max": 16,
+          "median": 14.0,
+          "min": 0,
+          "n": 164,
+          "p90": 16.0,
+          "p95": 16.0,
+          "p99": 16.0
+        },
+        "texture_upload_bytes": {
+          "max": 6240,
+          "median": 0.0,
+          "min": 0,
+          "n": 164,
+          "p90": 1142.4000000000005,
+          "p95": 1344.0,
+          "p99": 1344.0
+        },
+        "transformed_vertices": {
+          "max": 46,
+          "median": 46.0,
+          "min": 0,
+          "n": 164,
+          "p90": 46.0,
+          "p95": 46.0,
+          "p99": 46.0
+        }
+      },
+      "permanent_resource_bytes": null,
+      "scenario": "AREA09/group2",
+      "section": 1,
+      "trace_class": "artificial_debug_select",
+      "visible_polygons": null
+    },
+    {
+      "active_texture_residency_bytes": null,
+      "actual_audio_bytes": null,
+      "area": 0,
+      "evidence": "measured_hle_execution",
+      "gameplay_running": false,
+      "live_resource_bytes": null,
+      "load_group": 1,
+      "metrics": {
+        "allocation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "animation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "audio_command_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "cd_read_bytes": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "distinct_submitted_models": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "free_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "model_draw_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "ordering_table_packets": {
+          "max": 39,
+          "median": 39.0,
+          "min": 39,
+          "n": 3,
+          "p90": 39.0,
+          "p95": 39.0,
+          "p99": 39.0
+        },
+        "palette_switches": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 3,
+          "p90": 2.0,
+          "p95": 2.0,
+          "p99": 2.0
+        },
+        "render_list_bytes": {
+          "max": 612,
+          "median": 612.0,
+          "min": 612,
+          "n": 3,
+          "p90": 612.0,
+          "p95": 612.0,
+          "p99": 612.0
+        },
+        "submitted_polygons": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "submitted_sprites": {
+          "max": 36,
+          "median": 36.0,
+          "min": 36,
+          "n": 3,
+          "p90": 36.0,
+          "p95": 36.0,
+          "p99": 36.0
+        },
+        "submitted_tiles": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "texture_switches": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.8,
+          "p95": 0.8999999999999999,
+          "p99": 0.98
+        },
+        "texture_upload_bytes": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "transformed_vertices": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 3,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        }
+      },
+      "permanent_resource_bytes": null,
+      "scenario": "AREA13/group1",
+      "section": 0,
+      "trace_class": "artificial_debug_select",
+      "visible_polygons": null
+    },
+    {
+      "active_texture_residency_bytes": null,
+      "actual_audio_bytes": null,
+      "area": 13,
+      "evidence": "measured_hle_execution",
+      "gameplay_running": false,
+      "live_resource_bytes": null,
+      "load_group": 1,
+      "metrics": {
+        "allocation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 115,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "animation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 115,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "audio_command_calls": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 115,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "cd_read_bytes": {
+          "max": 208896,
+          "median": 0.0,
+          "min": 0,
+          "n": 115,
+          "p90": 7372.8000000000175,
+          "p95": 18432.0,
+          "p99": 182149.11999999997
+        },
+        "distinct_submitted_models": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 115,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "free_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 115,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "model_draw_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 115,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "ordering_table_packets": {
+          "max": 88,
+          "median": 44.0,
+          "min": 0,
+          "n": 115,
+          "p90": 44.0,
+          "p95": 44.0,
+          "p99": 44.0
+        },
+        "palette_switches": {
+          "max": 4,
+          "median": 2.0,
+          "min": 0,
+          "n": 115,
+          "p90": 2.0,
+          "p95": 2.0,
+          "p99": 2.0
+        },
+        "render_list_bytes": {
+          "max": 1784,
+          "median": 892.0,
+          "min": 0,
+          "n": 115,
+          "p90": 892.0,
+          "p95": 892.0,
+          "p99": 892.0
+        },
+        "submitted_polygons": {
+          "max": 2,
+          "median": 1.0,
+          "min": 0,
+          "n": 115,
+          "p90": 1.0,
+          "p95": 1.0,
+          "p99": 1.0
+        },
+        "submitted_sprites": {
+          "max": 84,
+          "median": 42.0,
+          "min": 0,
+          "n": 115,
+          "p90": 42.0,
+          "p95": 42.0,
+          "p99": 42.0
+        },
+        "submitted_tiles": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 115,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "texture_switches": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 115,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "texture_upload_bytes": {
+          "max": 65536,
+          "median": 0.0,
+          "min": 0,
+          "n": 115,
+          "p90": 0.0,
+          "p95": 4915.199999999953,
+          "p99": 32768.0
+        },
+        "transformed_vertices": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 115,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        }
+      },
+      "permanent_resource_bytes": null,
+      "scenario": "AREA13/group1",
+      "section": 0,
+      "trace_class": "artificial_debug_select",
+      "visible_polygons": null
+    },
+    {
+      "active_texture_residency_bytes": null,
+      "actual_audio_bytes": null,
+      "area": 13,
+      "evidence": "measured_hle_execution",
+      "gameplay_running": true,
+      "live_resource_bytes": null,
+      "load_group": 1,
+      "metrics": {
+        "allocation_calls": {
+          "max": 19,
+          "median": 0.0,
+          "min": 0,
+          "n": 188,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 1.259999999999991
+        },
+        "animation_calls": {
+          "max": 7,
+          "median": 1.0,
+          "min": 0,
+          "n": 188,
+          "p90": 2.0,
+          "p95": 2.0,
+          "p99": 3.0
+        },
+        "audio_command_calls": {
+          "max": 2,
+          "median": 0.0,
+          "min": 0,
+          "n": 188,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "cd_read_bytes": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 188,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "distinct_submitted_models": {
+          "max": 1,
+          "median": 1.0,
+          "min": 0,
+          "n": 188,
+          "p90": 1.0,
+          "p95": 1.0,
+          "p99": 1.0
+        },
+        "free_calls": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 188,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "model_draw_calls": {
+          "max": 1,
+          "median": 1.0,
+          "min": 0,
+          "n": 188,
+          "p90": 1.0,
+          "p95": 1.0,
+          "p99": 1.0
+        },
+        "ordering_table_packets": {
+          "max": 269,
+          "median": 218.0,
+          "min": 0,
+          "n": 188,
+          "p90": 256.0,
+          "p95": 256.0,
+          "p99": 256.0
+        },
+        "palette_switches": {
+          "max": 67,
+          "median": 54.0,
+          "min": 0,
+          "n": 188,
+          "p90": 64.0,
+          "p95": 64.65,
+          "p99": 66.13
+        },
+        "render_list_bytes": {
+          "max": 11260,
+          "median": 7482.0,
+          "min": 0,
+          "n": 188,
+          "p90": 8476.000000000004,
+          "p95": 8802.2,
+          "p99": 8933.56
+        },
+        "submitted_polygons": {
+          "max": 223,
+          "median": 185.0,
+          "min": 0,
+          "n": 188,
+          "p90": 210.0,
+          "p95": 219.0,
+          "p99": 221.13
+        },
+        "submitted_sprites": {
+          "max": 53,
+          "median": 28.0,
+          "min": 0,
+          "n": 188,
+          "p90": 53.0,
+          "p95": 53.0,
+          "p99": 53.0
+        },
+        "submitted_tiles": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 188,
+          "p90": 1.0,
+          "p95": 1.0,
+          "p99": 1.0
+        },
+        "texture_switches": {
+          "max": 34,
+          "median": 29.0,
+          "min": 0,
+          "n": 188,
+          "p90": 32.0,
+          "p95": 33.0,
+          "p99": 34.0
+        },
+        "texture_upload_bytes": {
+          "max": 6240,
+          "median": 0.0,
+          "min": 0,
+          "n": 188,
+          "p90": 0.0,
+          "p95": 1008.0,
+          "p99": 1568.0
+        },
+        "transformed_vertices": {
+          "max": 1517,
+          "median": 1500.0,
+          "min": 0,
+          "n": 188,
+          "p90": 1515.0,
+          "p95": 1516.65,
+          "p99": 1517.0
+        }
+      },
+      "permanent_resource_bytes": null,
+      "scenario": "AREA13/group1",
+      "section": 0,
+      "trace_class": "artificial_debug_select",
+      "visible_polygons": null
+    },
+    {
+      "active_texture_residency_bytes": null,
+      "actual_audio_bytes": null,
+      "area": 0,
+      "evidence": "measured_hle_execution",
+      "gameplay_running": false,
+      "live_resource_bytes": null,
+      "load_group": 1,
+      "metrics": {
+        "allocation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 204,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "animation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 204,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "audio_command_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 204,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "cd_read_bytes": {
+          "max": 10240,
+          "median": 0.0,
+          "min": 0,
+          "n": 204,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 7946.239999999991
+        },
+        "distinct_submitted_models": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 204,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "free_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 204,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "model_draw_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 204,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "ordering_table_packets": {
+          "max": 71,
+          "median": 39.0,
+          "min": 0,
+          "n": 204,
+          "p90": 39.0,
+          "p95": 39.0,
+          "p99": 39.0
+        },
+        "palette_switches": {
+          "max": 17,
+          "median": 2.0,
+          "min": 0,
+          "n": 204,
+          "p90": 2.0,
+          "p95": 2.0,
+          "p99": 2.0
+        },
+        "render_list_bytes": {
+          "max": 1620,
+          "median": 612.0,
+          "min": 0,
+          "n": 204,
+          "p90": 612.0,
+          "p95": 612.0,
+          "p99": 612.0
+        },
+        "submitted_polygons": {
+          "max": 13,
+          "median": 0.0,
+          "min": 0,
+          "n": 204,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "submitted_sprites": {
+          "max": 50,
+          "median": 36.0,
+          "min": 0,
+          "n": 204,
+          "p90": 36.0,
+          "p95": 36.0,
+          "p99": 36.0
+        },
+        "submitted_tiles": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 204,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "texture_switches": {
+          "max": 6,
+          "median": 0.0,
+          "min": 0,
+          "n": 204,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.9699999999999989
+        },
+        "texture_upload_bytes": {
+          "max": 9216,
+          "median": 0.0,
+          "min": 0,
+          "n": 204,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "transformed_vertices": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 204,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        }
+      },
+      "permanent_resource_bytes": null,
+      "scenario": "debug_menu_boot",
+      "section": 0,
+      "trace_class": "artificial_debug_select",
+      "visible_polygons": null
+    },
+    {
+      "active_texture_residency_bytes": null,
+      "actual_audio_bytes": null,
+      "area": 0,
+      "evidence": "measured_hle_execution",
+      "gameplay_running": false,
+      "live_resource_bytes": null,
+      "load_group": 1,
+      "metrics": {
+        "allocation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 906,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "animation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 906,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "audio_command_calls": {
+          "max": 2,
+          "median": 0.0,
+          "min": 0,
+          "n": 906,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "cd_read_bytes": {
+          "max": 305152,
+          "median": 0.0,
+          "min": 0,
+          "n": 906,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 14336.0
+        },
+        "distinct_submitted_models": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 906,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "free_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 906,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "model_draw_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 906,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "ordering_table_packets": {
+          "max": 71,
+          "median": 12.0,
+          "min": 0,
+          "n": 906,
+          "p90": 49.0,
+          "p95": 71.0,
+          "p99": 71.0
+        },
+        "palette_switches": {
+          "max": 17,
+          "median": 0.0,
+          "min": 0,
+          "n": 906,
+          "p90": 13.0,
+          "p95": 17.0,
+          "p99": 17.0
+        },
+        "render_list_bytes": {
+          "max": 1620,
+          "median": 192.0,
+          "min": 0,
+          "n": 906,
+          "p90": 1188.0,
+          "p95": 1620.0,
+          "p99": 1620.0
+        },
+        "submitted_polygons": {
+          "max": 13,
+          "median": 0.0,
+          "min": 0,
+          "n": 906,
+          "p90": 13.0,
+          "p95": 13.0,
+          "p99": 13.0
+        },
+        "submitted_sprites": {
+          "max": 50,
+          "median": 6.0,
+          "min": 0,
+          "n": 906,
+          "p90": 29.0,
+          "p95": 50.0,
+          "p99": 50.0
+        },
+        "submitted_tiles": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 906,
+          "p90": 1.0,
+          "p95": 1.0,
+          "p99": 1.0
+        },
+        "texture_switches": {
+          "max": 6,
+          "median": 6.0,
+          "min": 0,
+          "n": 906,
+          "p90": 6.0,
+          "p95": 6.0,
+          "p99": 6.0
+        },
+        "texture_upload_bytes": {
+          "max": 327680,
+          "median": 0.0,
+          "min": 0,
+          "n": 906,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 512.0
+        },
+        "transformed_vertices": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 906,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        }
+      },
+      "permanent_resource_bytes": null,
+      "scenario": "boot",
+      "section": 0,
+      "trace_class": "bootstrap",
+      "visible_polygons": null
+    },
+    {
+      "active_texture_residency_bytes": null,
+      "actual_audio_bytes": null,
+      "area": 0,
+      "evidence": "measured_hle_execution",
+      "gameplay_running": false,
+      "live_resource_bytes": null,
+      "load_group": 1,
+      "metrics": {
+        "allocation_calls": {
+          "max": 131,
+          "median": 0.0,
+          "min": 0,
+          "n": 147,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "animation_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 147,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "audio_command_calls": {
+          "max": 2,
+          "median": 0.0,
+          "min": 0,
+          "n": 147,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.539999999999992
+        },
+        "cd_read_bytes": {
+          "max": 344064,
+          "median": 0.0,
+          "min": 0,
+          "n": 147,
+          "p90": 8192.0,
+          "p95": 55500.7999999997,
+          "p99": 237690.87999999936
+        },
+        "distinct_submitted_models": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 147,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "free_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 147,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "model_draw_calls": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 147,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "ordering_table_packets": {
+          "max": 88,
+          "median": 44.0,
+          "min": 0,
+          "n": 147,
+          "p90": 44.0,
+          "p95": 44.0,
+          "p99": 58.579999999999785
+        },
+        "palette_switches": {
+          "max": 17,
+          "median": 2.0,
+          "min": 0,
+          "n": 147,
+          "p90": 2.0,
+          "p95": 2.0,
+          "p99": 3.079999999999984
+        },
+        "render_list_bytes": {
+          "max": 1784,
+          "median": 892.0,
+          "min": 0,
+          "n": 147,
+          "p90": 892.0,
+          "p95": 892.0,
+          "p99": 1285.1199999999942
+        },
+        "submitted_polygons": {
+          "max": 13,
+          "median": 1.0,
+          "min": 0,
+          "n": 147,
+          "p90": 1.0,
+          "p95": 1.0,
+          "p99": 1.539999999999992
+        },
+        "submitted_sprites": {
+          "max": 84,
+          "median": 42.0,
+          "min": 0,
+          "n": 147,
+          "p90": 42.0,
+          "p95": 42.0,
+          "p99": 46.319999999999936
+        },
+        "submitted_tiles": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 147,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.539999999999992
+        },
+        "texture_switches": {
+          "max": 6,
+          "median": 0.0,
+          "min": 0,
+          "n": 147,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 2.079999999999984
+        },
+        "texture_upload_bytes": {
+          "max": 262144,
+          "median": 0.0,
+          "min": 0,
+          "n": 147,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 169082.87999999896
+        },
+        "transformed_vertices": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 147,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        }
+      },
+      "permanent_resource_bytes": null,
+      "scenario": "new_game",
+      "section": 0,
+      "trace_class": "normal_new_game_input",
+      "visible_polygons": null
+    },
+    {
+      "active_texture_residency_bytes": null,
+      "actual_audio_bytes": null,
+      "area": 0,
+      "evidence": "measured_hle_execution",
+      "gameplay_running": true,
+      "live_resource_bytes": null,
+      "load_group": 1,
+      "metrics": {
+        "allocation_calls": {
+          "max": 131,
+          "median": 0.0,
+          "min": 0,
+          "n": 921,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "animation_calls": {
+          "max": 68,
+          "median": 33.0,
+          "min": 0,
+          "n": 921,
+          "p90": 34.0,
+          "p95": 35.0,
+          "p99": 36.0
+        },
+        "audio_command_calls": {
+          "max": 2,
+          "median": 0.0,
+          "min": 0,
+          "n": 921,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "cd_read_bytes": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 921,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "distinct_submitted_models": {
+          "max": 16,
+          "median": 16.0,
+          "min": 0,
+          "n": 921,
+          "p90": 16.0,
+          "p95": 16.0,
+          "p99": 16.0
+        },
+        "free_calls": {
+          "max": 1,
+          "median": 0.0,
+          "min": 0,
+          "n": 921,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "model_draw_calls": {
+          "max": 16,
+          "median": 16.0,
+          "min": 0,
+          "n": 921,
+          "p90": 16.0,
+          "p95": 16.0,
+          "p99": 16.0
+        },
+        "ordering_table_packets": {
+          "max": 507,
+          "median": 476.0,
+          "min": 0,
+          "n": 921,
+          "p90": 505.0,
+          "p95": 506.0,
+          "p99": 506.0
+        },
+        "palette_switches": {
+          "max": 144,
+          "median": 139.0,
+          "min": 0,
+          "n": 921,
+          "p90": 139.0,
+          "p95": 144.0,
+          "p99": 144.0
+        },
+        "render_list_bytes": {
+          "max": 21640,
+          "median": 20328.0,
+          "min": 0,
+          "n": 921,
+          "p90": 21128.0,
+          "p95": 21168.0,
+          "p99": 21188.0
+        },
+        "submitted_polygons": {
+          "max": 431,
+          "median": 419.0,
+          "min": 0,
+          "n": 921,
+          "p90": 430.0,
+          "p95": 430.0,
+          "p99": 431.0
+        },
+        "submitted_sprites": {
+          "max": 60,
+          "median": 42.0,
+          "min": 0,
+          "n": 921,
+          "p90": 60.0,
+          "p95": 60.0,
+          "p99": 60.0
+        },
+        "submitted_tiles": {
+          "max": 1,
+          "median": 1.0,
+          "min": 0,
+          "n": 921,
+          "p90": 1.0,
+          "p95": 1.0,
+          "p99": 1.0
+        },
+        "texture_switches": {
+          "max": 120,
+          "median": 117.0,
+          "min": 0,
+          "n": 921,
+          "p90": 117.0,
+          "p95": 118.0,
+          "p99": 120.0
+        },
+        "texture_upload_bytes": {
+          "max": 6240,
+          "median": 0.0,
+          "min": 0,
+          "n": 921,
+          "p90": 0.0,
+          "p95": 768.0,
+          "p99": 1344.0
+        },
+        "transformed_vertices": {
+          "max": 2102,
+          "median": 2101.0,
+          "min": 0,
+          "n": 921,
+          "p90": 2102.0,
+          "p95": 2102.0,
+          "p99": 2102.0
+        }
+      },
+      "permanent_resource_bytes": null,
+      "scenario": "new_game",
+      "section": 0,
+      "trace_class": "normal_new_game_input",
+      "visible_polygons": null
+    }
+  ],
+  "limitations": [
+    "Original MIPS code in a Python interpreter with HLE libraries; not a compiled native reference.",
+    "HLE sound is stubbed, FMV skipped, CD reads synchronous, VBlank cadence instruction-driven: no audio, CD timing, FPS or original simulation-rate measurement.",
+    "Polygon counts are submitted DrawOTag GP0 primitives; final pixel-visible polygons after occlusion/transparency remain unknown.",
+    "Models are distinct WMD pointers submitted per ordering table, not a complete live-resource census.",
+    "Allocation/free hooks cover named object pool operations, not all heap/resource lifetimes; sizes and permanence remain unknown.",
+    "Debug-selected rooms are artificial test states, not proof of normal gameplay reachability or event completeness.",
+    "Texture uploads include overlapping rectangles; upload volume is not resident texture memory."
+  ],
+  "main_sha1": "118459cef9b3747f57b13a498c475ffb8ab512ec",
+  "normal_input_end": {
+    "area": 0,
+    "frames": 1974,
+    "section": 0
+  },
+  "percentile_convention": "linear interpolation at q*(n-1), per DrawOTag table",
+  "raw_trace": "generated/phase0b/runtime/trace.jsonl",
+  "raw_trace_sha256": "791a93949a2e1c11aa69c2b79f9e0aa455a407b6002100151e8530d9149ec5de",
+  "reference_commit": "354570dd193441a81a77d1f9b83fe32743942b02",
+  "schema_version": 1,
+  "unexamined": [
+    "AREA15 event-only scripts",
+    "door/inherited-state sections",
+    "full event/animation dependency closure",
+    "AREA18/0 -> AREA01/5 transition",
+    "all states beyond the scripted input and debug windows"
+  ]
+}

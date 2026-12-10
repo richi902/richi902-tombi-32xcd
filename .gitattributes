@@ -1,2 +1,4 @@
 # Preserve exact CSV bytes for the reproducibility and provenance reports.
 *.csv -text whitespace=cr-at-eol
+# Preserve compiler diagnostics verbatim, including build-tool trailing spaces.
+reports/runtime/*.log -text whitespace=-blank-at-eol

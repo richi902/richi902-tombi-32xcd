@@ -1,0 +1,47 @@
+{
+  "case_sensitive_checkout": "/Volumes/TombiPhase0B/Tombi-Decomp",
+  "case_sensitive_verified": true,
+  "checkout_commit": "354570dd193441a81a77d1f9b83fe32743942b02",
+  "date": "2026-12-10",
+  "evidence": "measured",
+  "file_system_personality": "Case-sensitive APFS (diskutil info)",
+  "isolated_python_packages": [
+    "capstone==5.0.9",
+    "colorama==0.4.6",
+    "crunch64==0.6.2",
+    "intervaltree==3.2.1",
+    "n64img==0.3.3",
+    "numpy==2.0.2",
+    "pillow==11.3.0",
+    "pygfxd==1.0.5",
+    "pylibyaml==0.1.0",
+    "pypng==0.20220715.0",
+    "PyYAML==6.0.3",
+    "rabbitizer==1.14.3",
+    "sortedcontainers==2.4.0",
+    "spimdisasm==1.36.0",
+    "splat64==0.35.2",
+    "tqdm==4.70.1"
+  ],
+  "local_maspsx_modification": "prepend from __future__ import annotations for Python3.9, no algorithmic changes",
+  "machine": "arm64",
+  "maspsx_commit": "2ef6e9cdd32a08d63955bd1982cb07d2c9e912fc",
+  "mips_binutils": "GNU assembler (GNU Binutils) 2.47.20260726",
+  "native_cmake_configure": "succeeded",
+  "native_compile": "failed: -arch arm64 -m32 -march=i686 unsupported by AppleClang21",
+  "native_reference_executed": false,
+  "old_gcc_release": "https://github.com/decompals/old-gcc/releases/tag/0.17",
+  "sha256": {
+    "reference/phase0b-toolchain/gcc-2.7.2-psx/cc1": "09eac9c5972d512b1e24e2f44578d35293126bc82e9c5efc27e286edac05ddce",
+    "reference/phase0b-toolchain/gcc-2.8.1-psx/cc1": "6895b71b99b7648f44d3aa9adf2119febe9fdfb1cd6da399cfb9a684b2db6d77",
+    "reference/phase0b-toolchain/maspsx/maspsx.py": "8336ad73c1327db9c9d5e628b311c841d965f046bba283ac6b10e2f1c214b5fa",
+    "reference/phase0b-toolchain/oldgcc-macos.tar.gz": "4280894661c9792bc19f5c970c283d35381937fb44e479a91d0c044c95fcd208",
+    "reference/phase0b-toolchain/oldgcc281-macos.tar.gz": "bab0c6ea1f394573d5aabbdd7b37e36aceeb83c522141d946a87a9f58c199ea0"
+  },
+  "wasm_compile": "failed:56 compile errors, missing wasi/api.h and stdio.h; LLVM/WASI paths unavailable",
+  "wasm_native_host_static_constraints": [
+    "port2/wasm/build.py hardcodes Linux /usr/lib/wasm32-wasi and LLVM18 builtins path",
+    "host.c AArch64 assembly uses ELF .type and unprefixed external symbols; Darwin uses Mach-O",
+    "host.c uses Linux stat.st_atim/st_mtim; Darwin requires platform adaptation"
+  ]
+}

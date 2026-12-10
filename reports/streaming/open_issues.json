@@ -1,0 +1,111 @@
+{
+  "evidence": "statisch; Laufzeit unbekannt",
+  "issues": [
+    {
+      "evidence": "quellenbasiert/berechnet",
+      "first_two_section_table_words": [
+        "0x80117b98",
+        "0x300080"
+      ],
+      "interpretation": "Section1 needs its ending/event path, not extension of the ordinary exit table.",
+      "issue": "AREA13/runtime-section1",
+      "loader_group": 2,
+      "loader_source_files": [
+        "AREA13/B300.GAM",
+        "AREA13/B301.000",
+        "AREA13/B302.000",
+        "AREA13/B303.GAM",
+        "AREA13/CLUT02.GAM",
+        "AREA13/D303.GAM",
+        "AREA13/MFNT001B.WFM"
+      ],
+      "rev0_main0_sha1": "118459cef9b3747f57b13a498c475ffb8ab512ec",
+      "section_table_address": "0x80117ba0",
+      "source_observation": "x013/dispatchAreaScroll.c calls updateAreaScroll only for selectedSection==0; other sections use direct camera follow.",
+      "status": "teilweise geklaert",
+      "table_observation": "Rev0 section table has one bounded entry; section1 field is not a valid mapped pointer.",
+      "unknown": "Ending event reachability, active models and resource binding lifetime have no gameplay trace."
+    },
+    {
+      "evidence": "gemessen/quellenbasiert",
+      "files": [
+        "0000.WSS",
+        "0120.WSS",
+        "0130.WSS",
+        "0140.WSS",
+        "0200.WSS",
+        "0201.WSS",
+        "0210.WSS",
+        "0220.WSS",
+        "CLUT01.GAM",
+        "CLUT02.GAM",
+        "CLUT03.GAM",
+        "CLUT04.GAM",
+        "CLUT05.GAM",
+        "CLUT06.GAM",
+        "CLUT07.GAM",
+        "CLUT08.GAM",
+        "CLUT09.GAM",
+        "SCR0100.WSS"
+      ],
+      "issue": "AREA15",
+      "palette_container_files": 9,
+      "script_files": 9,
+      "source_observation": "cdLoadTask file table lists AREA15 WSS; no standalone loader or X015.",
+      "standalone_loader_groups": 0,
+      "status": "teilweise geklaert",
+      "unknown": "Which event phases retain scripts/palettes and their concurrent set."
+    },
+    {
+      "evidence": "gemessen/quellenbasiert; Erreichbarkeit unbekannt",
+      "interpretation": "A stored table row does not establish an executable transition; unused/legacy candidate remains possible.",
+      "issue": "AREA18/runtime-section0 -> AREA01/runtime-section5",
+      "records": [
+        {
+          "address": "0x800794bc",
+          "area": "AREA18",
+          "bounds_status": "berechnet",
+          "destination_area": "AREA01",
+          "destination_in_static_loader_range": false,
+          "destination_section": 5,
+          "destination_spawn": 2,
+          "entry": 0,
+          "fields_status": "gemessen",
+          "reachability": "unbekannt",
+          "section": 0,
+          "source_image": "EXE/MAIN0.EXE",
+          "type": 2,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "address": "0x800794c4",
+          "area": "AREA18",
+          "bounds_status": "berechnet",
+          "destination_area": "AREA03",
+          "destination_in_static_loader_range": true,
+          "destination_section": 1,
+          "destination_spawn": 0,
+          "entry": 1,
+          "fields_status": "gemessen",
+          "reachability": "unbekannt",
+          "section": 0,
+          "source_image": "EXE/MAIN0.EXE",
+          "type": 2,
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "source_observation": "x018/updateAreaScroll.c switch handles selectedSection 1 and 2, not 0; AREA18 loader group1 is empty.",
+      "status": "unbekannt",
+      "unknown": "No proof that scripts or special handlers cannot reach this row."
+    },
+    {
+      "evidence": "quellenbasiert",
+      "issue": "dynamic bindings / animation / events",
+      "source_observation": "queueLoadList changes indexed SPR/FOUR/WMD/WPP/WHM/APD/SEQ/WSS/WFM pointers; group lists alone are not all live objects.",
+      "status": "unbekannt",
+      "unknown": "Permanence, stale references and event-owned resources need runtime reference tracing."
+    }
+  ]
+}

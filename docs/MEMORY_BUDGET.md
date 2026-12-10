@@ -1,5 +1,32 @@
 # Speicherbudgets
 
+## Aktualisierung durch Phase 0B
+
+Stand: 10.12.2026. Die untenstehenden Phase-0-Allokationen bleiben als Vergleichsrahmen erhalten. Neu sind **tatsächlich serialisierte und verlustfrei rückgewandelte Geometriegrößen** und **simulierte gleichzeitige Sichtzellen-Arbeitssets**. Das ist weiterhin kein gemessener Ziel-RAM-Peak. [Phase-0B-Bericht](../reports/PHASE_0B_REPORT.md), [Geometrie-Metadaten](../reports/geometry/summary.json), [vollständige Poolvarianten](../reports/streaming/pool_scenarios.json).
+
+227 WMD-Laderecords wurden in drei Layouts umgewandelt; jede Rückwandlung stimmt mit jedem Quellbyte überein. Über diese Records ergeben sich **berechnet** 8.424.760 B Original-WMD gegenüber 6.539.896 B `indexed`, 7.742.248 B `corner_indexed` beziehungsweise 6.173.439 B `packed`. Das sind Ladelistensummen einschließlich mehrfach referenzierter Modelle, keine gleichzeitige Belegung. Das auf vollständige Eckattribute deduplizierende Layout kann bei einzelnen Banken größer als die Quelle sein.
+
+**Berechnet/simuliert:** AREA06/1 benötigt im gepackten Gesamtmodell 285.194 B statt 327.132 B; es bleibt größer als die gesamten 256 KiB SDRAM. Bei der Standardhülle 512/1024 Quellkoordinateneinheiten benötigen aktive und benachbarte Geometrie einschließlich aller gespeicherten dynamischen Basisbanken, Header/PVS und Cacheverwaltung maximal **342.446 B**. Selbst die engere 256/512-Hülle benötigt dort 220.501 B vor zusätzlicher Cacheverwaltung. Damit ist der zuvor nötige Faktor 7,99 für einen 40-KiB-Slot **nicht erreicht**. Keine Verdeckungsannahme oder Verluständerung an Kollision/Events wurde verwendet.
+
+| Geometrieslot | Gruppen mit sämtlichen synthetischen Zellen im Slot | zusätzlich 16-KiB-Transform-/Sortierworkspace passend | Hybrid-SDRAM-Überlauf bei unveränderten übrigen Stressreservationen | CD-only-SDRAM-Überlauf |
+|---:|---:|---:|---:|---:|
+| 32 KiB | 87 / 134 | 84 / 134 | 0 | 16 KiB |
+| 40 KiB | 90 / 134 | 84 / 134 | 0 | 24 KiB |
+| 48 KiB | 90 / 134 | 84 / 134 | 8 KiB | 32 KiB |
+| 64 KiB | 96 / 134 | 84 / 134 | 24 KiB | 48 KiB |
+
+Alle Reserven zählen weiter mit. CD-only überschreitet unter denselben geschätzten Codeannahmen zusätzlich Program RAM um 48 KiB. 48/64 KiB Geometrie sind deshalb keine stillschweigend freigegebenen Hybridbudgets: Andere Kategorien einschließlich Reserve müssten ausdrücklich neu bemessen werden. Diese Szenarien widerlegen keinen denkbaren alternativen Code-/Streamingentwurf.
+
+Der zusätzliche Workspace ist ein **geschätzter konkreter Entwurf** aus 12 B je transformiertem Kandidatenvertex und 8 B je Sortierpolygon. Für AREA06/1 erreicht er simuliert 115.428 B gegenüber reservierten 16.384 B. Er muss durch echte Auswahl, kleinere Verarbeitungspakete oder ein anderes Listenformat begrenzt werden. Gespeicherte dynamische Banken werden einmal gehalten; tatsächliche Modellinstanzen und Transformationszustände können mehr benötigen. Weder diese Bankensumme noch der geometrische Slot-Fit beweisen einen vollständigen Laufzeit-Maximalwert.
+
+Im Program RAM werden die bestehenden 96 KiB kalten Daten in ein **64-KiB-Geometriefenster und 32 KiB sonstige kalte Daten** unterteilt. Daten bleiben in getrennten physischen Adressräumen. Word RAM hält zwei 128-KiB-Banken mit getrenntem Eigentum. Transportfragmente bis 32 KiB auf der CD-Seite werden in höchstens 8-KiB-Teilkopien durch den reservierten 12-KiB-SDRAM-Transferbereich geführt. Auch die Dekompressionspuffer bleiben gesondert allokiert. Originalcontainer, die größer expandieren, müssen für den Zielport vorab unabhängig neu gepackt werden.
+
+**Berechnet:** Die GRPX-Rechteckunion von Basis + AREA09/2 berührt 647.168 B PS1-VRAM statt 688.128 B kumulierter Uploads. Sie ersetzt nicht die noch unbekannte tatsächlich abgetastete und gleichzeitig benötigte Zieltextur-/Palettenmenge. SYSTEM- sowie dynamische Sprite/WPP-Writes sind nicht vollständig enthalten; 56 KiB Zieltexturen sind dadurch nicht nachgewiesen.
+
+320×224×8 bpp einschließlich Zeilentabelle benötigt 72.192 B je Framebufferbank; 256×224 benötigt 57.856 B. **14.336 B weniger je Bank und 20 % weniger Pixel** sind berechnet. Die Einsparung erzeugt keine SDRAM-Reserve; ein Geschwindigkeitsgewinn ist unbekannt. Ausgangsprofil bleibt 320×224, PAL-Ausgabe 50 Hz, Renderziel 25 FPS, vorläufige Untergrenze 20 FPS. Die Simulation soll die originale Schritt-/VBlank-Semantik erhalten: nominell ein Schritt pro 50-Hz-Hauptschleife, bei langsamen Originalframes kein nachgewiesener fester Catch-up. Kein CPU-Eigentümer ist damit entschieden.
+
+**Entscheidung:** Die großen priorisierten Geometriezellen passen weiterhin nicht in 32–64 KiB. Hybrid bleibt ein Kandidat für begrenzte Hardwaretests, ohne Freigabe zur Vollportierung. Zuerst reale Kamera-/Eventhüllen, dynamische Instanzen, Texturkonvertierung, tatsächlich gelinkten Code, Stacks und fragmentierte Transferkosten nachweisen. [Streamingmodell und Audio-/Disc-Konflikte](RESOURCE_STREAMING.md).
+
 ## Aussagegrenze
 
 **Alle Ressourcenallokationen sind geschätzt.** Kapazitäts- und Pixelsummen sind **berechnet**. „Referenzziel“ ist ein handhabbarer Entwurf für ein typisches Gebiet; „Stressziel“ ist ein bewusst größerer Entwurf. Es handelt sich weder um einen gemessenen Mittelwert noch um den nachgewiesenen Bedarf des größten Originalgebiets. Das reale Worst-Case-Arbeitsset bleibt offen, bis gleichzeitige Lade-/Freigabezeiten und die Zielkonvertierung aller Gebiete vorliegen.

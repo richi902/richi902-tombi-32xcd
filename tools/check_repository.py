@@ -8,7 +8,7 @@ import sys
 
 ROOT=Path(__file__).resolve().parents[1]
 FORBIDDEN_DIRS={'original','reference','generated','private','build','dist'}
-FORBIDDEN_SUFFIXES={'.bin','.iso','.cue','.img','.exe','.tim','.xa','.str','.vab','.vb','.vh','.gam','.wmd','.whm','.spr','.wpp','.wss','.apd','.clm','.wfm','.000','.wav','.mp3','.ogg','.png','.jpg','.bmp','.sav','.mcd','.srm','.sectors2352'}
+FORBIDDEN_SUFFIXES={'.bin','.iso','.cue','.img','.exe','.tim','.xa','.str','.vab','.vb','.vh','.gam','.wmd','.whm','.spr','.wpp','.wss','.apd','.clm','.wfm','.000','.wav','.mp3','.ogg','.png','.jpg','.bmp','.sav','.mcd','.srm','.sectors2352','.g0b'}
 
 def git(*args):
     return subprocess.check_output(['git',*args],cwd=ROOT)

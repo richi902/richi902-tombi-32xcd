@@ -1,0 +1,43 @@
+-- Found Python3: /Volumes/Privat/Projects/tombi-32xcd/reference/phase0b-emu-venv/bin/python (found version "3.9.6") found components: Interpreter
+WARN: /Volumes/TombiPhase0B/Tombi-Decomp/src/stubInventory1.c overlaps the previous unit
+WARN: /Volumes/TombiPhase0B/Tombi-Decomp/src/stubInventory2.c overlaps the previous unit
+WARN: /Volumes/TombiPhase0B/Tombi-Decomp/src/stubInventory3.c overlaps the previous unit
+WARN: /Volumes/TombiPhase0B/Tombi-Decomp/src/x002/stubNop80116920.c overlaps the previous unit
+WARN: /Volumes/TombiPhase0B/Tombi-Decomp/src/x014/stubNop80118040.c overlaps the previous unit
+gen_port: WARNING port/fixes.txt: 'extern unsigned short D_80076E80[];' of src/loopTitleScreen.c is only in an inactive #if VERSION_ branch (VERSION_SCES_01331_R0 build): no effect
+gen_port: WARNING port/fixes.txt: 'func_800E8E78(TASK_C->b6a, TASK_C->b69);' of src/loopTitleScreen.c is only in an inactive #if VERSION_ branch (VERSION_SCES_01331_R0 build): no effect
+gen_port: WARNING port/fixes.txt: 'o->w8 < 0x141' of src/isQuadOnScreen.c is only in an inactive #if VERSION_ branch (VERSION_SCES_01331_R0 build): no effect
+gen_port: WARNING port/fixes.txt: 'o->w10 < 0x141' of src/isQuadOnScreen.c is only in an inactive #if VERSION_ branch (VERSION_SCES_01331_R0 build): no effect
+gen_port: WARNING port/fixes.txt: 'o->w18 < 0x141' of src/isQuadOnScreen.c is only in an inactive #if VERSION_ branch (VERSION_SCES_01331_R0 build): no effect
+gen_port: WARNING port/fixes.txt: 'o->w20 < 0x141' of src/isQuadOnScreen.c is only in an inactive #if VERSION_ branch (VERSION_SCES_01331_R0 build): no effect
+gen_port: WARNING port/fixes.txt: 'p->x0 < 0x141' of src/drawObjectSpriteQuad.c is only in an inactive #if VERSION_ branch (VERSION_SCES_01331_R0 build): no effect
+gen_port: WARNING port/fixes.txt: 'p->x1 < 0x141' of src/drawObjectSpriteQuad.c is only in an inactive #if VERSION_ branch (VERSION_SCES_01331_R0 build): no effect
+gen_port: WARNING port/fixes.txt: 'p->x2 < 0x141' of src/drawObjectSpriteQuad.c is only in an inactive #if VERSION_ branch (VERSION_SCES_01331_R0 build): no effect
+gen_port: WARNING port/fixes.txt: 'p->x3 < 0x141' of src/drawObjectSpriteQuad.c is only in an inactive #if VERSION_ branch (VERSION_SCES_01331_R0 build): no effect
+gen_port: _96_remove is MIPS asm only: needs a port shim
+gen_port: WARNING port/fixes.txt: 'D_1F800000.w = 0x38;' of src/o0ptsub0/buttonConfigDrawCursor.c is only in an inactive #if VERSION_ branch (VERSION_SCES_01331_R0 build): no effect
+gen_port: 231 short calls get the caller's incoming arguments (PORT_ARG)
+gen_port: 3155 sources (MAIN0 X000 O0PTSUB0 D0SPSUB D0SPSUB2 D0SPSUB3 G0OVER I0NFO I0NFO2 I0NFO3 X001 X002 X003 X004 X005 X006 X008 X009 X010 X011 X013 X014 X016 X017 X018 X019; version sces01331r0), 1116 mapped functions, 469 overlay-set functions, 1523 per-file renames
+gen_port: areas: 230 varying X000 functions, 1350 area functions compiled, 1660 area dispatch entries
+gen2: 595 address literals resolved (0 of them labels inside native functions), 0 unresolved, 45 constants skipped (/Volumes/TombiPhase0B/Tombi-Decomp/build/phase0b-native/gen/literals.txt), 117 symbols declared
+-- Configuring done (67.8s)
+-- Generating done (0.7s)
+-- Build files have been written to: /Volumes/TombiPhase0B/Tombi-Decomp/build/phase0b-native
+[1/3221] build id
+[2/3221] Building C object CMakeFiles/game2.dir/gen/src/main0/setDrawSyncParams.c.o
+FAILED: [code=1] CMakeFiles/game2.dir/gen/src/main0/setDrawSyncParams.c.o 
+/usr/bin/cc  -I/Volumes/TombiPhase0B/Tombi-Decomp/port2/include -I/Volumes/TombiPhase0B/Tombi-Decomp/build/phase0b-native/gen -I/Volumes/TombiPhase0B/Tombi-Decomp/build/phase0b-native/gen/inc -I/Volumes/TombiPhase0B/Tombi-Decomp/build/phase0b-native/gen/inc/tomba -arch arm64 -m32 -march=i686 -fno-pic -fno-pie -fno-omit-frame-pointer -O1 -w -funsigned-char -fwrapv -fno-strict-aliasing -fno-delete-null-pointer-checks -fno-builtin -DSKIP_ASM -D_LANGUAGE_C -DMIPSEL -DVERSION_SCES_01331_R0 -MD -MT CMakeFiles/game2.dir/gen/src/main0/setDrawSyncParams.c.o -MF CMakeFiles/game2.dir/gen/src/main0/setDrawSyncParams.c.o.d -o CMakeFiles/game2.dir/gen/src/main0/setDrawSyncParams.c.o -c /Volumes/TombiPhase0B/Tombi-Decomp/build/phase0b-native/gen/src/main0/setDrawSyncParams.c
+clang: error: unsupported argument 'i686' to option '-march='
+[3/3221] Building C object CMakeFiles/game2.dir/gen/src/main0/initGraphics.c.o
+FAILED: [code=1] CMakeFiles/game2.dir/gen/src/main0/initGraphics.c.o 
+/usr/bin/cc  -I/Volumes/TombiPhase0B/Tombi-Decomp/port2/include -I/Volumes/TombiPhase0B/Tombi-Decomp/build/phase0b-native/gen -I/Volumes/TombiPhase0B/Tombi-Decomp/build/phase0b-native/gen/inc -I/Volumes/TombiPhase0B/Tombi-Decomp/build/phase0b-native/gen/inc/tomba -arch arm64 -m32 -march=i686 -fno-pic -fno-pie -fno-omit-frame-pointer -O1 -w -funsigned-char -fwrapv -fno-strict-aliasing -fno-delete-null-pointer-checks -fno-builtin -DSKIP_ASM -D_LANGUAGE_C -DMIPSEL -DVERSION_SCES_01331_R0 -MD -MT CMakeFiles/game2.dir/gen/src/main0/initGraphics.c.o -MF CMakeFiles/game2.dir/gen/src/main0/initGraphics.c.o.d -o CMakeFiles/game2.dir/gen/src/main0/initGraphics.c.o -c /Volumes/TombiPhase0B/Tombi-Decomp/build/phase0b-native/gen/src/main0/initGraphics.c
+clang: error: unsupported argument 'i686' to option '-march='
+[4/3221] Building C object CMakeFiles/game2.dir/gen/src/main0/initGlobalState.c.o
+FAILED: [code=1] CMakeFiles/game2.dir/gen/src/main0/initGlobalState.c.o 
+/usr/bin/cc  -I/Volumes/TombiPhase0B/Tombi-Decomp/port2/include -I/Volumes/TombiPhase0B/Tombi-Decomp/build/phase0b-native/gen -I/Volumes/TombiPhase0B/Tombi-Decomp/build/phase0b-native/gen/inc -I/Volumes/TombiPhase0B/Tombi-Decomp/build/phase0b-native/gen/inc/tomba -arch arm64 -m32 -march=i686 -fno-pic -fno-pie -fno-omit-frame-pointer -O1 -w -funsigned-char -fwrapv -fno-strict-aliasing -fno-delete-null-pointer-checks -fno-builtin -DSKIP_ASM -D_LANGUAGE_C -DMIPSEL -DVERSION_SCES_01331_R0 -MD -MT CMakeFiles/game2.dir/gen/src/main0/initGlobalState.c.o -MF CMakeFiles/game2.dir/gen/src/main0/initGlobalState.c.o.d -o CMakeFiles/game2.dir/gen/src/main0/initGlobalState.c.o -c /Volumes/TombiPhase0B/Tombi-Decomp/build/phase0b-native/gen/src/main0/initGlobalState.c
+clang: error: unsupported argument 'i686' to option '-march='
+[5/3221] Building C object CMakeFiles/game2.dir/gen/src/main0/FlipFrame.c.o
+FAILED: [code=1] CMakeFiles/game2.dir/gen/src/main0/FlipFrame.c.o 
+/usr/bin/cc  -I/Volumes/TombiPhase0B/Tombi-Decomp/port2/include -I/Volumes/TombiPhase0B/Tombi-Decomp/build/phase0b-native/gen -I/Volumes/TombiPhase0B/Tombi-Decomp/build/phase0b-native/gen/inc -I/Volumes/TombiPhase0B/Tombi-Decomp/build/phase0b-native/gen/inc/tomba -arch arm64 -m32 -march=i686 -fno-pic -fno-pie -fno-omit-frame-pointer -O1 -w -funsigned-char -fwrapv -fno-strict-aliasing -fno-delete-null-pointer-checks -fno-builtin -DSKIP_ASM -D_LANGUAGE_C -DMIPSEL -DVERSION_SCES_01331_R0 -MD -MT CMakeFiles/game2.dir/gen/src/main0/FlipFrame.c.o -MF CMakeFiles/game2.dir/gen/src/main0/FlipFrame.c.o.d -o CMakeFiles/game2.dir/gen/src/main0/FlipFrame.c.o -c /Volumes/TombiPhase0B/Tombi-Decomp/build/phase0b-native/gen/src/main0/FlipFrame.c
+clang: error: unsupported argument 'i686' to option '-march='
+ninja: build stopped: subcommand failed.

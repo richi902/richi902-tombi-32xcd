@@ -1,0 +1,6358 @@
+[
+  {
+    "area": "AREA00",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 0,
+    "kind": 83,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 536,
+        "sha256": "acbb37a3485e4214b1e41b7e5379f8342d58dac9503d7f73b56266a52180a81b"
+      },
+      "indexed": {
+        "bytes": 536,
+        "sha256": "4cc09596ce9a9dd2f19f1cc52b46a2b7bafbea20d8e097b95bf00d8bf59c6572"
+      },
+      "packed": {
+        "bytes": 502,
+        "sha256": "cf961682549ebc6d933d24854c8703852bfcd28c221bff2803d31fb0e2398b80"
+      }
+    },
+    "objects": 1,
+    "polygons": 6,
+    "record": 16,
+    "roundtrip_byte_identical": true,
+    "source": "AREA00/A005.GAM",
+    "source_bytes": 500,
+    "source_offset": 62392,
+    "source_sha256": "104649f8157b42d801bf3fabacfcc07aab47d5591f99849561f2a4f990545154"
+  },
+  {
+    "area": "AREA00",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 0,
+    "kind": 82,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 2386,
+        "sha256": "ae84b11f3431185095a2a449bed2afe7f4fffbe4ae8841cf99b5908f2509b2bc"
+      },
+      "indexed": {
+        "bytes": 2340,
+        "sha256": "bd643401fc08e5f531cc3ba296bb261ecf2dd804b20e86a3d39aca400bcf1a09"
+      },
+      "packed": {
+        "bytes": 2115,
+        "sha256": "bb44b93a6387106846662e2a233ffedbe9cfe57c135e9731b379eb9e0a66aecd"
+      }
+    },
+    "objects": 4,
+    "polygons": 48,
+    "record": 18,
+    "roundtrip_byte_identical": true,
+    "source": "AREA00/A005.GAM",
+    "source_bytes": 2424,
+    "source_offset": 85804,
+    "source_sha256": "66ea96c749b8fc13d20c2405b940c5dd8fb4c83db252768857b57764f6e8f274"
+  },
+  {
+    "area": "AREA00",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 0,
+    "kind": 84,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 3162,
+        "sha256": "d978c0241ad6ff01a89d712b8bbeefe05e03fa92132d560872c866420c21dd67"
+      },
+      "indexed": {
+        "bytes": 3174,
+        "sha256": "e59de7eaa86da943a72817980374324ab3d0fc7db14e864f70a155ea1a8880ac"
+      },
+      "packed": {
+        "bytes": 2859,
+        "sha256": "fb036e2bb4898b46b1110686dd90897778dc26da06e6177198082b1899008729"
+      }
+    },
+    "objects": 3,
+    "polygons": 101,
+    "record": 19,
+    "roundtrip_byte_identical": true,
+    "source": "AREA00/A005.GAM",
+    "source_bytes": 4028,
+    "source_offset": 88228,
+    "source_sha256": "e7824e2883be0706171f3c599678d479b391ec1c0929d8d0063e6ce92de1ffc6"
+  },
+  {
+    "area": "AREA00",
+    "classification": "static_candidate",
+    "group": 1,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 184998,
+        "sha256": "cb8d5cbe18b1233eece3ac1900ef86abd3fb08d3913704c0eb275ea980b00882"
+      },
+      "indexed": {
+        "bytes": 167252,
+        "sha256": "e83ee55a6d8c748e7326d00d9a2edf741881053257ba4ba8ea6487791efda4ca"
+      },
+      "packed": {
+        "bytes": 159687,
+        "sha256": "806710daf51781385abd3e25a4612ad6f6c7c1bc142750ab07587b2b7199c3c5"
+      }
+    },
+    "objects": 60,
+    "polygons": 3721,
+    "record": 2,
+    "roundtrip_byte_identical": true,
+    "source": "AREA00/D001.GAM",
+    "source_bytes": 186644,
+    "source_offset": 0,
+    "source_sha256": "d4a64669a4b52ce24cc9c52e4c250ca7203c4da862aabb234e5f22dd5430cc01"
+  },
+  {
+    "area": "AREA00",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 1,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 60742,
+        "sha256": "6cee4853f3fdc0da47c1472b17e602dbb03d002a11f0e25913b3f49b45c07753"
+      },
+      "indexed": {
+        "bytes": 61560,
+        "sha256": "ce964b7f789f16687a4a456d01ed31d371a15b286082af2cfeb07182984534fb"
+      },
+      "packed": {
+        "bytes": 57012,
+        "sha256": "d61353df8f8d50f9dcd61b070061a68db2cb02d2ad2a19b742561462b8bc591e"
+      }
+    },
+    "objects": 79,
+    "polygons": 1226,
+    "record": 3,
+    "roundtrip_byte_identical": true,
+    "source": "AREA00/D001.GAM",
+    "source_bytes": 74124,
+    "source_offset": 186644,
+    "source_sha256": "a1bf453d6525407af246e22ec5dc465f2264b1404caf4664f565ce4f6061578e"
+  },
+  {
+    "area": "AREA00",
+    "classification": "static_candidate",
+    "group": 2,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 184998,
+        "sha256": "cb8d5cbe18b1233eece3ac1900ef86abd3fb08d3913704c0eb275ea980b00882"
+      },
+      "indexed": {
+        "bytes": 167252,
+        "sha256": "e83ee55a6d8c748e7326d00d9a2edf741881053257ba4ba8ea6487791efda4ca"
+      },
+      "packed": {
+        "bytes": 159687,
+        "sha256": "806710daf51781385abd3e25a4612ad6f6c7c1bc142750ab07587b2b7199c3c5"
+      }
+    },
+    "objects": 60,
+    "polygons": 3721,
+    "record": 2,
+    "roundtrip_byte_identical": true,
+    "source": "AREA00/D101.GAM",
+    "source_bytes": 186644,
+    "source_offset": 0,
+    "source_sha256": "d4a64669a4b52ce24cc9c52e4c250ca7203c4da862aabb234e5f22dd5430cc01"
+  },
+  {
+    "area": "AREA00",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 2,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 60742,
+        "sha256": "6cee4853f3fdc0da47c1472b17e602dbb03d002a11f0e25913b3f49b45c07753"
+      },
+      "indexed": {
+        "bytes": 61560,
+        "sha256": "ce964b7f789f16687a4a456d01ed31d371a15b286082af2cfeb07182984534fb"
+      },
+      "packed": {
+        "bytes": 57012,
+        "sha256": "d61353df8f8d50f9dcd61b070061a68db2cb02d2ad2a19b742561462b8bc591e"
+      }
+    },
+    "objects": 79,
+    "polygons": 1226,
+    "record": 3,
+    "roundtrip_byte_identical": true,
+    "source": "AREA00/D101.GAM",
+    "source_bytes": 74124,
+    "source_offset": 186644,
+    "source_sha256": "a1bf453d6525407af246e22ec5dc465f2264b1404caf4664f565ce4f6061578e"
+  },
+  {
+    "area": "AREA00",
+    "classification": "static_candidate",
+    "group": 3,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 184998,
+        "sha256": "cb8d5cbe18b1233eece3ac1900ef86abd3fb08d3913704c0eb275ea980b00882"
+      },
+      "indexed": {
+        "bytes": 167252,
+        "sha256": "e83ee55a6d8c748e7326d00d9a2edf741881053257ba4ba8ea6487791efda4ca"
+      },
+      "packed": {
+        "bytes": 159687,
+        "sha256": "806710daf51781385abd3e25a4612ad6f6c7c1bc142750ab07587b2b7199c3c5"
+      }
+    },
+    "objects": 60,
+    "polygons": 3721,
+    "record": 2,
+    "roundtrip_byte_identical": true,
+    "source": "AREA00/D201.GAM",
+    "source_bytes": 186644,
+    "source_offset": 0,
+    "source_sha256": "d4a64669a4b52ce24cc9c52e4c250ca7203c4da862aabb234e5f22dd5430cc01"
+  },
+  {
+    "area": "AREA00",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 3,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 60742,
+        "sha256": "6cee4853f3fdc0da47c1472b17e602dbb03d002a11f0e25913b3f49b45c07753"
+      },
+      "indexed": {
+        "bytes": 61560,
+        "sha256": "ce964b7f789f16687a4a456d01ed31d371a15b286082af2cfeb07182984534fb"
+      },
+      "packed": {
+        "bytes": 57012,
+        "sha256": "d61353df8f8d50f9dcd61b070061a68db2cb02d2ad2a19b742561462b8bc591e"
+      }
+    },
+    "objects": 79,
+    "polygons": 1226,
+    "record": 3,
+    "roundtrip_byte_identical": true,
+    "source": "AREA00/D201.GAM",
+    "source_bytes": 74124,
+    "source_offset": 186644,
+    "source_sha256": "a1bf453d6525407af246e22ec5dc465f2264b1404caf4664f565ce4f6061578e"
+  },
+  {
+    "area": "AREA00",
+    "classification": "static_candidate",
+    "group": 5,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 58502,
+        "sha256": "8edbf8199018cb2ed428b157ddd67b60f798674a5173c1cf86b6f1f73eabeede"
+      },
+      "indexed": {
+        "bytes": 53552,
+        "sha256": "4c735d68dea901a3373dfd2ef2c1f2a66d62f1f211c50c4decef416fcec05a85"
+      },
+      "packed": {
+        "bytes": 50744,
+        "sha256": "0a54d30a6fddb499460d976f89abeeabe2b6db4a8f7aada78a1817966119624b"
+      }
+    },
+    "objects": 8,
+    "polygons": 1214,
+    "record": 4,
+    "roundtrip_byte_identical": true,
+    "source": "AREA00/D402.GAM",
+    "source_bytes": 59776,
+    "source_offset": 2220,
+    "source_sha256": "f8887a480d5b0d70155b3ebe932a4256ecb7a41fb15d312c01a95842e1631068"
+  },
+  {
+    "area": "AREA00",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 5,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 29720,
+        "sha256": "259f9642d68a0c2848bb2877b87e6454316ee0458e04d2e669b7c7807d4c1d5a"
+      },
+      "indexed": {
+        "bytes": 35022,
+        "sha256": "6efe09a63fe59cee535c6a359371a3c92ceddedcc91f64107bc5ed7c41ba581f"
+      },
+      "packed": {
+        "bytes": 32800,
+        "sha256": "6d648c0cda1d8675b1279cdf611beb38257b0bc0d650dbf152d215222e0278d2"
+      }
+    },
+    "objects": 7,
+    "polygons": 1414,
+    "record": 5,
+    "roundtrip_byte_identical": true,
+    "source": "AREA00/D402.GAM",
+    "source_bytes": 84104,
+    "source_offset": 61996,
+    "source_sha256": "e81e6a2df0967a549906863760e06a1869ba7b203b9de191da3f63080b44e6d5"
+  },
+  {
+    "area": "AREA00",
+    "classification": "static_candidate",
+    "group": 6,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 55206,
+        "sha256": "559c5be5575f1f74735abfd90a4d1b0b9f583256b7a8a41f64741135dc85ca9a"
+      },
+      "indexed": {
+        "bytes": 48580,
+        "sha256": "6017fb7631242c34bd6f6dc098ff9eaeb1ece10fe5bbe3f8ce7a59ee7797101d"
+      },
+      "packed": {
+        "bytes": 46232,
+        "sha256": "435c962b78b01ddf73bfd76e211aba126ecfb5cd5cc735b1e825be67fc833790"
+      }
+    },
+    "objects": 14,
+    "polygons": 1225,
+    "record": 7,
+    "roundtrip_byte_identical": true,
+    "source": "AREA00/D504.GAM",
+    "source_bytes": 59464,
+    "source_offset": 4532,
+    "source_sha256": "4f0ab488a5a82719fb5d0cadd958cfb4ea5902269d685b9ea432a2f02a7b0b66"
+  },
+  {
+    "area": "AREA00",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 6,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 10432,
+        "sha256": "02e6146c9ce56f6eff6b3ecf906544b5bfc0ca73e1247973de4a0d69b3b523a8"
+      },
+      "indexed": {
+        "bytes": 10648,
+        "sha256": "791da5c92bb8eb3c9d2bf378e5cc7ed6c9d90e836da1f4f2a1b8df4fbd2df40f"
+      },
+      "packed": {
+        "bytes": 10192,
+        "sha256": "047dcce413a72467e62b065819314a0ee343f9ffbd8ebcb7b4c02cd8edfc09e7"
+      }
+    },
+    "objects": 13,
+    "polygons": 297,
+    "record": 8,
+    "roundtrip_byte_identical": true,
+    "source": "AREA00/D504.GAM",
+    "source_bytes": 15960,
+    "source_offset": 63996,
+    "source_sha256": "fec039c2b6bcc2a43cec51e0298c9ccb393fdd2607f490cc2aa492c62221ba0c"
+  },
+  {
+    "area": "AREA01",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 0,
+    "kind": 83,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 536,
+        "sha256": "acbb37a3485e4214b1e41b7e5379f8342d58dac9503d7f73b56266a52180a81b"
+      },
+      "indexed": {
+        "bytes": 536,
+        "sha256": "4cc09596ce9a9dd2f19f1cc52b46a2b7bafbea20d8e097b95bf00d8bf59c6572"
+      },
+      "packed": {
+        "bytes": 502,
+        "sha256": "cf961682549ebc6d933d24854c8703852bfcd28c221bff2803d31fb0e2398b80"
+      }
+    },
+    "objects": 1,
+    "polygons": 6,
+    "record": 12,
+    "roundtrip_byte_identical": true,
+    "source": "AREA01/A006.GAM",
+    "source_bytes": 500,
+    "source_offset": 51264,
+    "source_sha256": "104649f8157b42d801bf3fabacfcc07aab47d5591f99849561f2a4f990545154"
+  },
+  {
+    "area": "AREA01",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 0,
+    "kind": 84,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 3162,
+        "sha256": "d978c0241ad6ff01a89d712b8bbeefe05e03fa92132d560872c866420c21dd67"
+      },
+      "indexed": {
+        "bytes": 3174,
+        "sha256": "e59de7eaa86da943a72817980374324ab3d0fc7db14e864f70a155ea1a8880ac"
+      },
+      "packed": {
+        "bytes": 2859,
+        "sha256": "fb036e2bb4898b46b1110686dd90897778dc26da06e6177198082b1899008729"
+      }
+    },
+    "objects": 3,
+    "polygons": 101,
+    "record": 13,
+    "roundtrip_byte_identical": true,
+    "source": "AREA01/A006.GAM",
+    "source_bytes": 4028,
+    "source_offset": 51764,
+    "source_sha256": "e7824e2883be0706171f3c599678d479b391ec1c0929d8d0063e6ce92de1ffc6"
+  },
+  {
+    "area": "AREA01",
+    "classification": "static_candidate",
+    "group": 1,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 133252,
+        "sha256": "0ddba16ed8c2ac268c0c07bb682f0e53606cd98dd50bafd99e0ff1bd3a1af2a5"
+      },
+      "indexed": {
+        "bytes": 107644,
+        "sha256": "171e948bcadfb6e5c3da0717ea7e2921a57f2cce8a1c23ae48d7ea90f922b7e1"
+      },
+      "packed": {
+        "bytes": 102468,
+        "sha256": "41d72c8d8c752ce7a4b44950758eb37de47bbd67eb554cccd8474aea8a55fc84"
+      }
+    },
+    "objects": 58,
+    "polygons": 2736,
+    "record": 6,
+    "roundtrip_byte_identical": true,
+    "source": "AREA01/D004.GAM",
+    "source_bytes": 134052,
+    "source_offset": 12948,
+    "source_sha256": "95d18e017e11bee2b7a230b374dc346824f642f3d59d53eaf8aeee2013644c56"
+  },
+  {
+    "area": "AREA01",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 1,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 16780,
+        "sha256": "f7c3b7747ffa733c320e254743d7fadbc0334e226ada081359f312b9a9da87fa"
+      },
+      "indexed": {
+        "bytes": 15326,
+        "sha256": "26f97ac67581ffdc29902ea41f7bc51898977dce3c4cbf5dea88a8494fc0e5a2"
+      },
+      "packed": {
+        "bytes": 13806,
+        "sha256": "7236615a2e0b61bf28948d91e47ab64615b7c7533d375d7e6375cc7901982f20"
+      }
+    },
+    "objects": 23,
+    "polygons": 382,
+    "record": 7,
+    "roundtrip_byte_identical": true,
+    "source": "AREA01/D004.GAM",
+    "source_bytes": 20856,
+    "source_offset": 147000,
+    "source_sha256": "c39c6efde434e2c37be2ada87dae1bb3e5126f8b8a658688cd0a8d20da3310dd"
+  },
+  {
+    "area": "AREA01",
+    "classification": "static_candidate",
+    "group": 2,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 133252,
+        "sha256": "0ddba16ed8c2ac268c0c07bb682f0e53606cd98dd50bafd99e0ff1bd3a1af2a5"
+      },
+      "indexed": {
+        "bytes": 107644,
+        "sha256": "171e948bcadfb6e5c3da0717ea7e2921a57f2cce8a1c23ae48d7ea90f922b7e1"
+      },
+      "packed": {
+        "bytes": 102468,
+        "sha256": "41d72c8d8c752ce7a4b44950758eb37de47bbd67eb554cccd8474aea8a55fc84"
+      }
+    },
+    "objects": 58,
+    "polygons": 2736,
+    "record": 6,
+    "roundtrip_byte_identical": true,
+    "source": "AREA01/D104.GAM",
+    "source_bytes": 134052,
+    "source_offset": 12948,
+    "source_sha256": "95d18e017e11bee2b7a230b374dc346824f642f3d59d53eaf8aeee2013644c56"
+  },
+  {
+    "area": "AREA01",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 2,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 16780,
+        "sha256": "f7c3b7747ffa733c320e254743d7fadbc0334e226ada081359f312b9a9da87fa"
+      },
+      "indexed": {
+        "bytes": 15326,
+        "sha256": "26f97ac67581ffdc29902ea41f7bc51898977dce3c4cbf5dea88a8494fc0e5a2"
+      },
+      "packed": {
+        "bytes": 13806,
+        "sha256": "7236615a2e0b61bf28948d91e47ab64615b7c7533d375d7e6375cc7901982f20"
+      }
+    },
+    "objects": 23,
+    "polygons": 382,
+    "record": 7,
+    "roundtrip_byte_identical": true,
+    "source": "AREA01/D104.GAM",
+    "source_bytes": 20856,
+    "source_offset": 147000,
+    "source_sha256": "c39c6efde434e2c37be2ada87dae1bb3e5126f8b8a658688cd0a8d20da3310dd"
+  },
+  {
+    "area": "AREA01",
+    "classification": "static_candidate",
+    "group": 3,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 96234,
+        "sha256": "70fc1cc459091ef18bb5714ff3dd60ae525ec8b4c21b384d6df51a89c4dddf6b"
+      },
+      "indexed": {
+        "bytes": 82500,
+        "sha256": "8a0bac464f473b67259bb793782ba43dd27cba876d0a162c90f839250e1e8939"
+      },
+      "packed": {
+        "bytes": 78287,
+        "sha256": "a2732a50d7a4a728a4872cb62bd3fad313c2870fc4415f02428928bd7fa1a7c6"
+      }
+    },
+    "objects": 88,
+    "polygons": 2507,
+    "record": 5,
+    "roundtrip_byte_identical": true,
+    "source": "AREA01/D203.GAM",
+    "source_bytes": 112376,
+    "source_offset": 8380,
+    "source_sha256": "addb3a335b89865a3ea3028c4ce67c9f76cde4ada9c667dd14fdaf1e17606f5a"
+  },
+  {
+    "area": "AREA01",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 3,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 9624,
+        "sha256": "74c6c6309ff4882c0b18943ec7fda6a787dcea8cd34603b5e5ced8fdf3465fd1"
+      },
+      "indexed": {
+        "bytes": 9552,
+        "sha256": "6fc1abc94f1a274b47ae964ff5096726a8c7bf21ef6b460f2789df17fbfcae98"
+      },
+      "packed": {
+        "bytes": 8826,
+        "sha256": "ad3e9e0d233749358fe708fd1dfb2931b6eac63b0b8a6e4ae7ed8938f773dd19"
+      }
+    },
+    "objects": 11,
+    "polygons": 232,
+    "record": 6,
+    "roundtrip_byte_identical": true,
+    "source": "AREA01/D203.GAM",
+    "source_bytes": 10708,
+    "source_offset": 120756,
+    "source_sha256": "ba10d4ef9e07a0d9d117351ac9cd2039f13eee6448325c0b02a4a168e878fe3c"
+  },
+  {
+    "area": "AREA01",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 3,
+    "kind": 82,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 22778,
+        "sha256": "8097e13b56dc627d2affad731c763ec59daa95ed43e74ed169004a6a7e69693e"
+      },
+      "indexed": {
+        "bytes": 20050,
+        "sha256": "308de3f3c5d2b3e92d7d01eda44966454fd825cdc248ee5164dc49e6c55fa9c8"
+      },
+      "packed": {
+        "bytes": 18657,
+        "sha256": "928e5432cde4340d0ebf3a340a6a2367037217aa761e9b4f73a15cfd213543a9"
+      }
+    },
+    "objects": 11,
+    "polygons": 538,
+    "record": 7,
+    "roundtrip_byte_identical": true,
+    "source": "AREA01/D203.GAM",
+    "source_bytes": 26860,
+    "source_offset": 131464,
+    "source_sha256": "50e91bf74ae46acc72e3fcac019fc6c82701b1a9179e6c644e531cde874e2c40"
+  },
+  {
+    "area": "AREA01",
+    "classification": "static_candidate",
+    "group": 4,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 165676,
+        "sha256": "16f3942e1132feaf3649555d890d6346e2f1d3c7d26160487d5ef6d45ea77b0b"
+      },
+      "indexed": {
+        "bytes": 133340,
+        "sha256": "d385717a0fb84baa382fe2d28d0293e61d7705ece484c72b3ea679c5ab089999"
+      },
+      "packed": {
+        "bytes": 126408,
+        "sha256": "a552ca228a9dd9bad80033f57d4356ea1113bdc4eca45696746e133756fad623"
+      }
+    },
+    "objects": 41,
+    "polygons": 3398,
+    "record": 8,
+    "roundtrip_byte_identical": true,
+    "source": "AREA01/D305.GAM",
+    "source_bytes": 167820,
+    "source_offset": 22568,
+    "source_sha256": "3436d0bb708936334ece94b043bc83eedcf7213201141194a9994991354c860e"
+  },
+  {
+    "area": "AREA01",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 4,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 17660,
+        "sha256": "8cdedfe44293d0dc5aff812de87c9a0181003cdc85b89f6948092b8cefc87268"
+      },
+      "indexed": {
+        "bytes": 17210,
+        "sha256": "e3cb84b54ed16547e3789e7e8513787088c530d0667ad5f0fa34c633f3e234dd"
+      },
+      "packed": {
+        "bytes": 16004,
+        "sha256": "0f3ed4aeed910295d287040badde56bc4120f4436f439f0c822b2809f758c262"
+      }
+    },
+    "objects": 19,
+    "polygons": 435,
+    "record": 9,
+    "roundtrip_byte_identical": true,
+    "source": "AREA01/D305.GAM",
+    "source_bytes": 23296,
+    "source_offset": 190388,
+    "source_sha256": "7d3c9c8627cb60b956043bed3f2fa652357eb313bd5a9506e99780996829b645"
+  },
+  {
+    "area": "AREA01",
+    "classification": "static_candidate",
+    "group": 5,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 105006,
+        "sha256": "50d468f3cf8b9f2658834b3194f2ca876e0cace3dd84af22852114021f8450bc"
+      },
+      "indexed": {
+        "bytes": 78932,
+        "sha256": "8bdd07add6df0deb37dd46383da13f30dfb7e22e6eb511b58e086390ceb8c51f"
+      },
+      "packed": {
+        "bytes": 74286,
+        "sha256": "453f4957f1082ed4b905d67206789e658edae0340d73bca8bc14a62e0dbc2127"
+      }
+    },
+    "objects": 37,
+    "polygons": 2364,
+    "record": 8,
+    "roundtrip_byte_identical": true,
+    "source": "AREA01/D403.GAM",
+    "source_bytes": 113092,
+    "source_offset": 14480,
+    "source_sha256": "453f5d6de8bb0fc41fd44b5baa20296f7d6bc2cdac3284ad495a211db1c52440"
+  },
+  {
+    "area": "AREA01",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 5,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 17214,
+        "sha256": "733ab50a1faeadfcea2d9f93f46cbe0bdd0073d62b7551e76551d2705b76dfe4"
+      },
+      "indexed": {
+        "bytes": 15960,
+        "sha256": "59824e9eb57b9afc90552c2767475c6d95f501970384aaa5a9b5a09c1e0790fd"
+      },
+      "packed": {
+        "bytes": 15040,
+        "sha256": "ce1341b98b89384ecd535019ec8bc3f7b2275d4c5559e05883e170d0ed08ff60"
+      }
+    },
+    "objects": 9,
+    "polygons": 362,
+    "record": 9,
+    "roundtrip_byte_identical": true,
+    "source": "AREA01/D403.GAM",
+    "source_bytes": 17368,
+    "source_offset": 127572,
+    "source_sha256": "d873b09f78c6adfb68b7fa71f637cb05c1101f3012393bce431b38c482152dc1"
+  },
+  {
+    "area": "AREA01",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 5,
+    "kind": 82,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 6638,
+        "sha256": "10437407285ba2b677d3c289a70359d0ddf453a3a8bc765702e7e9da39f9b824"
+      },
+      "indexed": {
+        "bytes": 5018,
+        "sha256": "70c43419c3a5494cfeb8d7ca904cbdd266a6c678ff6806b91ce423e1901ec089"
+      },
+      "packed": {
+        "bytes": 4539,
+        "sha256": "6f81189ea058086336d0e03628761f4615952a89bbbf7a611604610577066d18"
+      }
+    },
+    "objects": 2,
+    "polygons": 163,
+    "record": 10,
+    "roundtrip_byte_identical": true,
+    "source": "AREA01/D403.GAM",
+    "source_bytes": 7220,
+    "source_offset": 144940,
+    "source_sha256": "333368ffd596e230f22847d3d75329e2cc6496ff02eea5bb20aa37c7ba3e3abd"
+  },
+  {
+    "area": "AREA02",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 0,
+    "kind": 83,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 536,
+        "sha256": "acbb37a3485e4214b1e41b7e5379f8342d58dac9503d7f73b56266a52180a81b"
+      },
+      "indexed": {
+        "bytes": 536,
+        "sha256": "4cc09596ce9a9dd2f19f1cc52b46a2b7bafbea20d8e097b95bf00d8bf59c6572"
+      },
+      "packed": {
+        "bytes": 502,
+        "sha256": "cf961682549ebc6d933d24854c8703852bfcd28c221bff2803d31fb0e2398b80"
+      }
+    },
+    "objects": 1,
+    "polygons": 6,
+    "record": 3,
+    "roundtrip_byte_identical": true,
+    "source": "AREA02/A001.GAM",
+    "source_bytes": 500,
+    "source_offset": 24004,
+    "source_sha256": "104649f8157b42d801bf3fabacfcc07aab47d5591f99849561f2a4f990545154"
+  },
+  {
+    "area": "AREA02",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 2,
+    "kind": 84,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 3162,
+        "sha256": "d978c0241ad6ff01a89d712b8bbeefe05e03fa92132d560872c866420c21dd67"
+      },
+      "indexed": {
+        "bytes": 3174,
+        "sha256": "e59de7eaa86da943a72817980374324ab3d0fc7db14e864f70a155ea1a8880ac"
+      },
+      "packed": {
+        "bytes": 2859,
+        "sha256": "fb036e2bb4898b46b1110686dd90897778dc26da06e6177198082b1899008729"
+      }
+    },
+    "objects": 3,
+    "polygons": 101,
+    "record": 10,
+    "roundtrip_byte_identical": true,
+    "source": "AREA02/D107.GAM",
+    "source_bytes": 4028,
+    "source_offset": 13012,
+    "source_sha256": "e7824e2883be0706171f3c599678d479b391ec1c0929d8d0063e6ce92de1ffc6"
+  },
+  {
+    "area": "AREA02",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 3,
+    "kind": 84,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 3162,
+        "sha256": "d978c0241ad6ff01a89d712b8bbeefe05e03fa92132d560872c866420c21dd67"
+      },
+      "indexed": {
+        "bytes": 3174,
+        "sha256": "e59de7eaa86da943a72817980374324ab3d0fc7db14e864f70a155ea1a8880ac"
+      },
+      "packed": {
+        "bytes": 2859,
+        "sha256": "fb036e2bb4898b46b1110686dd90897778dc26da06e6177198082b1899008729"
+      }
+    },
+    "objects": 3,
+    "polygons": 101,
+    "record": 7,
+    "roundtrip_byte_identical": true,
+    "source": "AREA02/D204.GAM",
+    "source_bytes": 4028,
+    "source_offset": 13012,
+    "source_sha256": "e7824e2883be0706171f3c599678d479b391ec1c0929d8d0063e6ce92de1ffc6"
+  },
+  {
+    "area": "AREA02",
+    "classification": "static_candidate",
+    "group": 4,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 119746,
+        "sha256": "380a6519da17b181a288572d12c3f98886e2a2386da523f710c806224d78a86e"
+      },
+      "indexed": {
+        "bytes": 96920,
+        "sha256": "e0c31877b3090c009d88c7888f0ed6d26b721026052faddd6a97b37156e460e2"
+      },
+      "packed": {
+        "bytes": 90866,
+        "sha256": "02c16ffce9d518a428bd9c2392387a31a5573472a99d7825e2e9ad931417bfac"
+      }
+    },
+    "objects": 24,
+    "polygons": 2675,
+    "record": 10,
+    "roundtrip_byte_identical": true,
+    "source": "AREA02/D306.GAM",
+    "source_bytes": 123384,
+    "source_offset": 968,
+    "source_sha256": "91289e44e70c0a72a09463e2efb8a51613f3a2a66ce7924c5caaf233f9800861"
+  },
+  {
+    "area": "AREA02",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 4,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 2552,
+        "sha256": "fa62030c0f5e06198dd90d99f5d56c32cd8aa1ff0d54e5fed72906826ac24db0"
+      },
+      "indexed": {
+        "bytes": 2208,
+        "sha256": "26a5d06045259ec9d26bbd53d308a910cecc42820575ade04bdd425676ed5847"
+      },
+      "packed": {
+        "bytes": 1949,
+        "sha256": "db028d3ce14062a612a7507a1a65c8af6931c0e5fd687c862a731508b4863858"
+      }
+    },
+    "objects": 7,
+    "polygons": 53,
+    "record": 11,
+    "roundtrip_byte_identical": true,
+    "source": "AREA02/D306.GAM",
+    "source_bytes": 2832,
+    "source_offset": 124352,
+    "source_sha256": "2352fd3a2074bc1adcbaaaa11808481c61a0bdfe54e40577964cae43c81077f4"
+  },
+  {
+    "area": "AREA02",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 5,
+    "kind": 84,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 3162,
+        "sha256": "d978c0241ad6ff01a89d712b8bbeefe05e03fa92132d560872c866420c21dd67"
+      },
+      "indexed": {
+        "bytes": 3174,
+        "sha256": "e59de7eaa86da943a72817980374324ab3d0fc7db14e864f70a155ea1a8880ac"
+      },
+      "packed": {
+        "bytes": 2859,
+        "sha256": "fb036e2bb4898b46b1110686dd90897778dc26da06e6177198082b1899008729"
+      }
+    },
+    "objects": 3,
+    "polygons": 101,
+    "record": 8,
+    "roundtrip_byte_identical": true,
+    "source": "AREA02/D406.GAM",
+    "source_bytes": 4028,
+    "source_offset": 0,
+    "source_sha256": "e7824e2883be0706171f3c599678d479b391ec1c0929d8d0063e6ce92de1ffc6"
+  },
+  {
+    "area": "AREA02",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 5,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 2912,
+        "sha256": "e169b2d0fa66cfc6adc06d76a473199245af62ad319c88f8a27e4e2e8474f100"
+      },
+      "indexed": {
+        "bytes": 2960,
+        "sha256": "1415fe1f178a7cc2ce71867241237e2c56718b3c2549a2caddca1c01d2d015f5"
+      },
+      "packed": {
+        "bytes": 2780,
+        "sha256": "b3456ab55f2bb5787442095370c3e96c5f66a4b6fd49aad1b64bfb95fb074a58"
+      }
+    },
+    "objects": 3,
+    "polygons": 48,
+    "record": 9,
+    "roundtrip_byte_identical": true,
+    "source": "AREA02/D406.GAM",
+    "source_bytes": 3248,
+    "source_offset": 4028,
+    "source_sha256": "933e0176787590fcbfe07ff2694fbee6a16a9856e6e26e6d8089c202637a5e7b"
+  },
+  {
+    "area": "AREA02",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 6,
+    "kind": 84,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 3162,
+        "sha256": "d978c0241ad6ff01a89d712b8bbeefe05e03fa92132d560872c866420c21dd67"
+      },
+      "indexed": {
+        "bytes": 3174,
+        "sha256": "e59de7eaa86da943a72817980374324ab3d0fc7db14e864f70a155ea1a8880ac"
+      },
+      "packed": {
+        "bytes": 2859,
+        "sha256": "fb036e2bb4898b46b1110686dd90897778dc26da06e6177198082b1899008729"
+      }
+    },
+    "objects": 3,
+    "polygons": 101,
+    "record": 9,
+    "roundtrip_byte_identical": true,
+    "source": "AREA02/D506.GAM",
+    "source_bytes": 4028,
+    "source_offset": 13012,
+    "source_sha256": "e7824e2883be0706171f3c599678d479b391ec1c0929d8d0063e6ce92de1ffc6"
+  },
+  {
+    "area": "AREA02",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 6,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 6706,
+        "sha256": "1310a2c33985b4f93099cee9565c805ff2f7e9cbe1091e0f81872be900043678"
+      },
+      "indexed": {
+        "bytes": 7048,
+        "sha256": "cca8e949854fb28215d15fcc6115aead581ae0d78d7d775e4c7f32e2b44f06c8"
+      },
+      "packed": {
+        "bytes": 6353,
+        "sha256": "62a0e897a066c81ddb3692b7c8ba89cc4a50199f02d3ffd7e59552e934efe084"
+      }
+    },
+    "objects": 8,
+    "polygons": 164,
+    "record": 10,
+    "roundtrip_byte_identical": true,
+    "source": "AREA02/D506.GAM",
+    "source_bytes": 10116,
+    "source_offset": 17040,
+    "source_sha256": "0eba7bb7955ace01d6ce626e62bb56524c94fba9569ea6f099d789d82cadec40"
+  },
+  {
+    "area": "AREA03",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 0,
+    "kind": 84,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 3162,
+        "sha256": "d978c0241ad6ff01a89d712b8bbeefe05e03fa92132d560872c866420c21dd67"
+      },
+      "indexed": {
+        "bytes": 3174,
+        "sha256": "e59de7eaa86da943a72817980374324ab3d0fc7db14e864f70a155ea1a8880ac"
+      },
+      "packed": {
+        "bytes": 2859,
+        "sha256": "fb036e2bb4898b46b1110686dd90897778dc26da06e6177198082b1899008729"
+      }
+    },
+    "objects": 3,
+    "polygons": 101,
+    "record": 9,
+    "roundtrip_byte_identical": true,
+    "source": "AREA03/A005.GAM",
+    "source_bytes": 4028,
+    "source_offset": 20316,
+    "source_sha256": "e7824e2883be0706171f3c599678d479b391ec1c0929d8d0063e6ce92de1ffc6"
+  },
+  {
+    "area": "AREA03",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 0,
+    "kind": 83,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 536,
+        "sha256": "acbb37a3485e4214b1e41b7e5379f8342d58dac9503d7f73b56266a52180a81b"
+      },
+      "indexed": {
+        "bytes": 536,
+        "sha256": "4cc09596ce9a9dd2f19f1cc52b46a2b7bafbea20d8e097b95bf00d8bf59c6572"
+      },
+      "packed": {
+        "bytes": 502,
+        "sha256": "cf961682549ebc6d933d24854c8703852bfcd28c221bff2803d31fb0e2398b80"
+      }
+    },
+    "objects": 1,
+    "polygons": 6,
+    "record": 20,
+    "roundtrip_byte_identical": true,
+    "source": "AREA03/A005.GAM",
+    "source_bytes": 500,
+    "source_offset": 72316,
+    "source_sha256": "104649f8157b42d801bf3fabacfcc07aab47d5591f99849561f2a4f990545154"
+  },
+  {
+    "area": "AREA03",
+    "classification": "static_candidate",
+    "group": 1,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 209390,
+        "sha256": "a5d470aa4b8ae4a32805353de665a61343d14a953940841334e4f7d5ac159bc3"
+      },
+      "indexed": {
+        "bytes": 176896,
+        "sha256": "c88696055355d2983ca7626471ab2f5b1d42a798b59ab45fe7f52ea3e1fc9a62"
+      },
+      "packed": {
+        "bytes": 169321,
+        "sha256": "331d920ae9aa3b9a010ae395a132c2d9deb700a0fac9dec74eafb878af6e48c7"
+      }
+    },
+    "objects": 54,
+    "polygons": 5062,
+    "record": 5,
+    "roundtrip_byte_identical": true,
+    "source": "AREA03/D004.GAM",
+    "source_bytes": 235896,
+    "source_offset": 0,
+    "source_sha256": "b788182638978e720696ea263a81b815b27f952295ff08bf119bb50a43db945b"
+  },
+  {
+    "area": "AREA03",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 1,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 10596,
+        "sha256": "021d44e2913c41ec41740774f023cf376abf1194ed64e65c4ac556ecdd1129c6"
+      },
+      "indexed": {
+        "bytes": 10960,
+        "sha256": "47b16b75e2040a873f90894fac1f3de793f9e079f19490321c69380b27153fc2"
+      },
+      "packed": {
+        "bytes": 9963,
+        "sha256": "32c2023c2bb40de70e6f8afed5a002cc75731077c53b4266ba5d1207d4b630c9"
+      }
+    },
+    "objects": 18,
+    "polygons": 211,
+    "record": 6,
+    "roundtrip_byte_identical": true,
+    "source": "AREA03/D004.GAM",
+    "source_bytes": 13904,
+    "source_offset": 235896,
+    "source_sha256": "e0c4e89a8d6499bbbd0698a80a829d49df31c7be4d825b97eefcd3e5f1f2737f"
+  },
+  {
+    "area": "AREA03",
+    "classification": "static_candidate",
+    "group": 2,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 164800,
+        "sha256": "86fddfa6b4f06040c171f1b3ee489ea7420aaa9340155019b69076c2e4848725"
+      },
+      "indexed": {
+        "bytes": 136518,
+        "sha256": "2f81723c80208a8d49f618fc498672ddc85cc63e7eb5a922fc3fa12b91362208"
+      },
+      "packed": {
+        "bytes": 130122,
+        "sha256": "72bb56b633939368c2d2a99824f0b6f61ff3745b8a7783bd2ab0fc716f33f5f1"
+      }
+    },
+    "objects": 41,
+    "polygons": 3768,
+    "record": 6,
+    "roundtrip_byte_identical": true,
+    "source": "AREA03/D105.GAM",
+    "source_bytes": 176916,
+    "source_offset": 0,
+    "source_sha256": "c4c9532bfbc1e5acf9c07a18f3c36a574f35f9b8890918ce4f4fae74992ccfba"
+  },
+  {
+    "area": "AREA03",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 2,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 4056,
+        "sha256": "fb969eade0d574cbee002e2467e8a62e754dcf1aca010a4c65596f68348f44ba"
+      },
+      "indexed": {
+        "bytes": 4056,
+        "sha256": "36dd56f3d64c1d3ff8967294b17e383c10b4646be2c5495407f6f6a03560eaf3"
+      },
+      "packed": {
+        "bytes": 3636,
+        "sha256": "ee325cfa81596196eeed53cf3f3409c6b30e655e4cf5bd764b250e5643b32775"
+      }
+    },
+    "objects": 13,
+    "polygons": 68,
+    "record": 7,
+    "roundtrip_byte_identical": true,
+    "source": "AREA03/D105.GAM",
+    "source_bytes": 4488,
+    "source_offset": 176916,
+    "source_sha256": "8ad00da326f5234456432b0635116982667a1f238f6f2e8bd846196d53e515e7"
+  },
+  {
+    "area": "AREA03",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 2,
+    "kind": 82,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 356,
+        "sha256": "4c1bb5daac7005c41f0f16cb01249c583fd75f3fb42f8fd376156a9848bcb272"
+      },
+      "indexed": {
+        "bytes": 344,
+        "sha256": "45a7cdc70323a494caa2951862f5c98172ff5253a26775cefb693fd9d3488936"
+      },
+      "packed": {
+        "bytes": 301,
+        "sha256": "ee7a6fdeca7988fdc88b0f9e90b905eb00be8a659c6ceba9005d5f2463ba5b07"
+      }
+    },
+    "objects": 1,
+    "polygons": 8,
+    "record": 8,
+    "roundtrip_byte_identical": true,
+    "source": "AREA03/D105.GAM",
+    "source_bytes": 340,
+    "source_offset": 181404,
+    "source_sha256": "96452e651718f96a6c9a35ef892c6ec0bc3b56faac37c44591dc939b4ebffc2e"
+  },
+  {
+    "area": "AREA03",
+    "classification": "static_candidate",
+    "group": 3,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 127450,
+        "sha256": "be939737e3abf07bc4395ba0e6797d18073866a7c224d6df79f49cf574e255f4"
+      },
+      "indexed": {
+        "bytes": 115452,
+        "sha256": "d43fb7d853896935bae3f71cffd94ca632ac5e3536381734285158086ce40dd4"
+      },
+      "packed": {
+        "bytes": 109364,
+        "sha256": "828caa1b0928b3c9902628a08c70ef6dc8ffa17eb8286aed8cd1f3b9720d0d6a"
+      }
+    },
+    "objects": 38,
+    "polygons": 2817,
+    "record": 7,
+    "roundtrip_byte_identical": true,
+    "source": "AREA03/D206.GAM",
+    "source_bytes": 130100,
+    "source_offset": 0,
+    "source_sha256": "99cb26926039e5294fc4f45f5f293e944790bc482df59abcece416336aa7a5ff"
+  },
+  {
+    "area": "AREA03",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 3,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 23898,
+        "sha256": "80faa20f726a458a0434d11de70d031e01e129cfa28d74e85089477ab128b92f"
+      },
+      "indexed": {
+        "bytes": 26236,
+        "sha256": "254f3124d1b279c9f3a94fe2cbe3dfd8bd93dececb74e22d2b2dab0c6381b20b"
+      },
+      "packed": {
+        "bytes": 24558,
+        "sha256": "392f57afe9ed3296ac4f4d27c632508df14810ddda5b6ffd2b64e71842ddd7d3"
+      }
+    },
+    "objects": 34,
+    "polygons": 527,
+    "record": 8,
+    "roundtrip_byte_identical": true,
+    "source": "AREA03/D206.GAM",
+    "source_bytes": 35180,
+    "source_offset": 130100,
+    "source_sha256": "59ae89aadf9c43e84705a06533794c3bb24955f604d9825a23630bea38df986b"
+  },
+  {
+    "area": "AREA03",
+    "classification": "static_candidate",
+    "group": 4,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 68640,
+        "sha256": "cb8e3bb8ac1c0cb394123cd2fc500e389556b41f96e5d408e1c177f6c4fc4077"
+      },
+      "indexed": {
+        "bytes": 59958,
+        "sha256": "48309dd39ef35fe7374bd39f9b0062e15d7e4efd2656e41abe805502c439d006"
+      },
+      "packed": {
+        "bytes": 56786,
+        "sha256": "74318cb3a34fc520a3a72fda48d546914bf82e7abd01af43fcdbcebc162d61de"
+      }
+    },
+    "objects": 14,
+    "polygons": 1558,
+    "record": 5,
+    "roundtrip_byte_identical": true,
+    "source": "AREA03/D304.GAM",
+    "source_bytes": 71276,
+    "source_offset": 0,
+    "source_sha256": "49af7c07b853929ffa541f3702ec950fa281fdda5924daed52ec3950c297327d"
+  },
+  {
+    "area": "AREA03",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 4,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 10596,
+        "sha256": "021d44e2913c41ec41740774f023cf376abf1194ed64e65c4ac556ecdd1129c6"
+      },
+      "indexed": {
+        "bytes": 10960,
+        "sha256": "47b16b75e2040a873f90894fac1f3de793f9e079f19490321c69380b27153fc2"
+      },
+      "packed": {
+        "bytes": 9963,
+        "sha256": "32c2023c2bb40de70e6f8afed5a002cc75731077c53b4266ba5d1207d4b630c9"
+      }
+    },
+    "objects": 18,
+    "polygons": 211,
+    "record": 6,
+    "roundtrip_byte_identical": true,
+    "source": "AREA03/D304.GAM",
+    "source_bytes": 13904,
+    "source_offset": 71276,
+    "source_sha256": "e0c4e89a8d6499bbbd0698a80a829d49df31c7be4d825b97eefcd3e5f1f2737f"
+  },
+  {
+    "area": "AREA03",
+    "classification": "static_candidate",
+    "group": 5,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 209390,
+        "sha256": "a5d470aa4b8ae4a32805353de665a61343d14a953940841334e4f7d5ac159bc3"
+      },
+      "indexed": {
+        "bytes": 176896,
+        "sha256": "c88696055355d2983ca7626471ab2f5b1d42a798b59ab45fe7f52ea3e1fc9a62"
+      },
+      "packed": {
+        "bytes": 169321,
+        "sha256": "331d920ae9aa3b9a010ae395a132c2d9deb700a0fac9dec74eafb878af6e48c7"
+      }
+    },
+    "objects": 54,
+    "polygons": 5062,
+    "record": 5,
+    "roundtrip_byte_identical": true,
+    "source": "AREA03/D404.GAM",
+    "source_bytes": 235896,
+    "source_offset": 0,
+    "source_sha256": "b788182638978e720696ea263a81b815b27f952295ff08bf119bb50a43db945b"
+  },
+  {
+    "area": "AREA03",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 5,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 12432,
+        "sha256": "c264dbb9ebd098c8a0e4e8f9ba1f70ff4c99d2c5928b04d39ff54662a82a76e9"
+      },
+      "indexed": {
+        "bytes": 13210,
+        "sha256": "bab2c1efc721c592eb112255d5477e53158986f670ab7667b272fdce6dca3d4d"
+      },
+      "packed": {
+        "bytes": 12144,
+        "sha256": "9d98877adf5776be1356b2e05c8fc19c7a13c5b7b4f7fbed4a7b045999c8938f"
+      }
+    },
+    "objects": 18,
+    "polygons": 267,
+    "record": 6,
+    "roundtrip_byte_identical": true,
+    "source": "AREA03/D404.GAM",
+    "source_bytes": 18368,
+    "source_offset": 235896,
+    "source_sha256": "2f0838e1d5f8d391c15e42427bbf9707ed3d833845bf395ca9e05f343d198286"
+  },
+  {
+    "area": "AREA03",
+    "classification": "static_candidate",
+    "group": 6,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 164800,
+        "sha256": "86fddfa6b4f06040c171f1b3ee489ea7420aaa9340155019b69076c2e4848725"
+      },
+      "indexed": {
+        "bytes": 136518,
+        "sha256": "2f81723c80208a8d49f618fc498672ddc85cc63e7eb5a922fc3fa12b91362208"
+      },
+      "packed": {
+        "bytes": 130122,
+        "sha256": "72bb56b633939368c2d2a99824f0b6f61ff3745b8a7783bd2ab0fc716f33f5f1"
+      }
+    },
+    "objects": 41,
+    "polygons": 3768,
+    "record": 6,
+    "roundtrip_byte_identical": true,
+    "source": "AREA03/D505.GAM",
+    "source_bytes": 176916,
+    "source_offset": 0,
+    "source_sha256": "c4c9532bfbc1e5acf9c07a18f3c36a574f35f9b8890918ce4f4fae74992ccfba"
+  },
+  {
+    "area": "AREA03",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 6,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 4048,
+        "sha256": "9c8de34ca09660aa3e8bb52328b57efea54688cd1598253d075641e33262ea86"
+      },
+      "indexed": {
+        "bytes": 4050,
+        "sha256": "f048c6f514acf1ec585d3a66cae9ed5367b90a34cce145516162c29e0c9cec34"
+      },
+      "packed": {
+        "bytes": 3634,
+        "sha256": "83833331d916b5a3aa740d0c1f814488313d9eeebdc731e5d12f5b6aa26d82da"
+      }
+    },
+    "objects": 13,
+    "polygons": 68,
+    "record": 7,
+    "roundtrip_byte_identical": true,
+    "source": "AREA03/D505.GAM",
+    "source_bytes": 4488,
+    "source_offset": 176916,
+    "source_sha256": "104f8dffbb18b435144374077401e29088938a44693cee65a1de5eb8883cbbff"
+  },
+  {
+    "area": "AREA03",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 6,
+    "kind": 82,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 356,
+        "sha256": "4c1bb5daac7005c41f0f16cb01249c583fd75f3fb42f8fd376156a9848bcb272"
+      },
+      "indexed": {
+        "bytes": 344,
+        "sha256": "45a7cdc70323a494caa2951862f5c98172ff5253a26775cefb693fd9d3488936"
+      },
+      "packed": {
+        "bytes": 301,
+        "sha256": "ee7a6fdeca7988fdc88b0f9e90b905eb00be8a659c6ceba9005d5f2463ba5b07"
+      }
+    },
+    "objects": 1,
+    "polygons": 8,
+    "record": 8,
+    "roundtrip_byte_identical": true,
+    "source": "AREA03/D505.GAM",
+    "source_bytes": 340,
+    "source_offset": 181404,
+    "source_sha256": "96452e651718f96a6c9a35ef892c6ec0bc3b56faac37c44591dc939b4ebffc2e"
+  },
+  {
+    "area": "AREA04",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 0,
+    "kind": 83,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 536,
+        "sha256": "acbb37a3485e4214b1e41b7e5379f8342d58dac9503d7f73b56266a52180a81b"
+      },
+      "indexed": {
+        "bytes": 536,
+        "sha256": "4cc09596ce9a9dd2f19f1cc52b46a2b7bafbea20d8e097b95bf00d8bf59c6572"
+      },
+      "packed": {
+        "bytes": 502,
+        "sha256": "cf961682549ebc6d933d24854c8703852bfcd28c221bff2803d31fb0e2398b80"
+      }
+    },
+    "objects": 1,
+    "polygons": 6,
+    "record": 9,
+    "roundtrip_byte_identical": true,
+    "source": "AREA04/A006.GAM",
+    "source_bytes": 500,
+    "source_offset": 28284,
+    "source_sha256": "104649f8157b42d801bf3fabacfcc07aab47d5591f99849561f2a4f990545154"
+  },
+  {
+    "area": "AREA04",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 0,
+    "kind": 84,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 3162,
+        "sha256": "d978c0241ad6ff01a89d712b8bbeefe05e03fa92132d560872c866420c21dd67"
+      },
+      "indexed": {
+        "bytes": 3174,
+        "sha256": "e59de7eaa86da943a72817980374324ab3d0fc7db14e864f70a155ea1a8880ac"
+      },
+      "packed": {
+        "bytes": 2859,
+        "sha256": "fb036e2bb4898b46b1110686dd90897778dc26da06e6177198082b1899008729"
+      }
+    },
+    "objects": 3,
+    "polygons": 101,
+    "record": 13,
+    "roundtrip_byte_identical": true,
+    "source": "AREA04/A006.GAM",
+    "source_bytes": 4028,
+    "source_offset": 48140,
+    "source_sha256": "e7824e2883be0706171f3c599678d479b391ec1c0929d8d0063e6ce92de1ffc6"
+  },
+  {
+    "area": "AREA04",
+    "classification": "static_candidate",
+    "group": 1,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 179938,
+        "sha256": "ce6dafceee953844d1eebe427acdb8f5e7649b352e11c3d8dfeb9e1489fe13b8"
+      },
+      "indexed": {
+        "bytes": 140714,
+        "sha256": "ff8e1129a2a0c71a32ada2fc1a02474c21e9fe4a7c4059b79537047347441f84"
+      },
+      "packed": {
+        "bytes": 134336,
+        "sha256": "44c6bf65ba0562143d62ad9eae745d3b6209917b73e6e89dd4f348393f2b1697"
+      }
+    },
+    "objects": 240,
+    "polygons": 3726,
+    "record": 2,
+    "roundtrip_byte_identical": true,
+    "source": "AREA04/D001.GAM",
+    "source_bytes": 182236,
+    "source_offset": 0,
+    "source_sha256": "fd64e6b0b7ff81015f6728faab4d1fe90c1337c1c849fe3d0af577418726a051"
+  },
+  {
+    "area": "AREA04",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 1,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 13740,
+        "sha256": "8d8f6f42a5682526a82327c50b29b1dcea8e643213e1f8c8179b343a47ad9e35"
+      },
+      "indexed": {
+        "bytes": 11128,
+        "sha256": "f590cce0cd92b5cf3714110c498d9f21258b0c10d9b9bf368a62ff66b577dfc8"
+      },
+      "packed": {
+        "bytes": 10261,
+        "sha256": "2eac699537291564fd3fa32e31d0b625edcf0c724a75bb092c8b554e49502197"
+      }
+    },
+    "objects": 28,
+    "polygons": 303,
+    "record": 3,
+    "roundtrip_byte_identical": true,
+    "source": "AREA04/D002.GAM",
+    "source_bytes": 15736,
+    "source_offset": 0,
+    "source_sha256": "dc342968b17818b4600a808b1e09233024c95746b48e55afd25a063a44c7264f"
+  },
+  {
+    "area": "AREA04",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 1,
+    "kind": 82,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 16962,
+        "sha256": "31074c01f7c3c1e9e15f127a89bb2f02fac7f3d7657b06f8d3bc85547f65b653"
+      },
+      "indexed": {
+        "bytes": 10920,
+        "sha256": "5085ef52976dab98a651523cff2d309e6783f6ccd466852f5cb4a2b0afb2bc31"
+      },
+      "packed": {
+        "bytes": 10030,
+        "sha256": "985f6b33071fba814c9439cfdec5e107691fa4a2467c49dd118f3f88b3ffbb13"
+      }
+    },
+    "objects": 2,
+    "polygons": 365,
+    "record": 4,
+    "roundtrip_byte_identical": true,
+    "source": "AREA04/D002.GAM",
+    "source_bytes": 14736,
+    "source_offset": 15736,
+    "source_sha256": "d6ff8748dff908aa5f945e5192566e72437d2ce3f709455650006c30e87505f0"
+  },
+  {
+    "area": "AREA04",
+    "classification": "static_candidate",
+    "group": 2,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 179938,
+        "sha256": "ce6dafceee953844d1eebe427acdb8f5e7649b352e11c3d8dfeb9e1489fe13b8"
+      },
+      "indexed": {
+        "bytes": 140714,
+        "sha256": "ff8e1129a2a0c71a32ada2fc1a02474c21e9fe4a7c4059b79537047347441f84"
+      },
+      "packed": {
+        "bytes": 134336,
+        "sha256": "44c6bf65ba0562143d62ad9eae745d3b6209917b73e6e89dd4f348393f2b1697"
+      }
+    },
+    "objects": 240,
+    "polygons": 3726,
+    "record": 2,
+    "roundtrip_byte_identical": true,
+    "source": "AREA04/D101.GAM",
+    "source_bytes": 182236,
+    "source_offset": 0,
+    "source_sha256": "fd64e6b0b7ff81015f6728faab4d1fe90c1337c1c849fe3d0af577418726a051"
+  },
+  {
+    "area": "AREA04",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 2,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 13740,
+        "sha256": "8d8f6f42a5682526a82327c50b29b1dcea8e643213e1f8c8179b343a47ad9e35"
+      },
+      "indexed": {
+        "bytes": 11128,
+        "sha256": "f590cce0cd92b5cf3714110c498d9f21258b0c10d9b9bf368a62ff66b577dfc8"
+      },
+      "packed": {
+        "bytes": 10261,
+        "sha256": "2eac699537291564fd3fa32e31d0b625edcf0c724a75bb092c8b554e49502197"
+      }
+    },
+    "objects": 28,
+    "polygons": 303,
+    "record": 3,
+    "roundtrip_byte_identical": true,
+    "source": "AREA04/D102.GAM",
+    "source_bytes": 15736,
+    "source_offset": 0,
+    "source_sha256": "dc342968b17818b4600a808b1e09233024c95746b48e55afd25a063a44c7264f"
+  },
+  {
+    "area": "AREA04",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 2,
+    "kind": 82,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 16962,
+        "sha256": "31074c01f7c3c1e9e15f127a89bb2f02fac7f3d7657b06f8d3bc85547f65b653"
+      },
+      "indexed": {
+        "bytes": 10920,
+        "sha256": "5085ef52976dab98a651523cff2d309e6783f6ccd466852f5cb4a2b0afb2bc31"
+      },
+      "packed": {
+        "bytes": 10030,
+        "sha256": "985f6b33071fba814c9439cfdec5e107691fa4a2467c49dd118f3f88b3ffbb13"
+      }
+    },
+    "objects": 2,
+    "polygons": 365,
+    "record": 4,
+    "roundtrip_byte_identical": true,
+    "source": "AREA04/D102.GAM",
+    "source_bytes": 14736,
+    "source_offset": 15736,
+    "source_sha256": "d6ff8748dff908aa5f945e5192566e72437d2ce3f709455650006c30e87505f0"
+  },
+  {
+    "area": "AREA04",
+    "classification": "static_candidate",
+    "group": 3,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 172278,
+        "sha256": "5bd1f805f26309e88a04aa9a1f3217d57280c3f763ddb86b080f4a4b0dae4f76"
+      },
+      "indexed": {
+        "bytes": 135594,
+        "sha256": "9d24c966b070ed00481d91caa1396b5253562014f9bc51eebe1d7291de8583f5"
+      },
+      "packed": {
+        "bytes": 129568,
+        "sha256": "52fe94471d8fb257da0d3f71a0798fca30955a4dadf555fedec59a304638dcb7"
+      }
+    },
+    "objects": 192,
+    "polygons": 3560,
+    "record": 2,
+    "roundtrip_byte_identical": true,
+    "source": "AREA04/D201.GAM",
+    "source_bytes": 173484,
+    "source_offset": 0,
+    "source_sha256": "14fd7249e88e79f7569a0c6b9d4e65ff7fdaa869db727ae522e7e059723ab81a"
+  },
+  {
+    "area": "AREA04",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 3,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 13740,
+        "sha256": "8d8f6f42a5682526a82327c50b29b1dcea8e643213e1f8c8179b343a47ad9e35"
+      },
+      "indexed": {
+        "bytes": 11128,
+        "sha256": "f590cce0cd92b5cf3714110c498d9f21258b0c10d9b9bf368a62ff66b577dfc8"
+      },
+      "packed": {
+        "bytes": 10261,
+        "sha256": "2eac699537291564fd3fa32e31d0b625edcf0c724a75bb092c8b554e49502197"
+      }
+    },
+    "objects": 28,
+    "polygons": 303,
+    "record": 3,
+    "roundtrip_byte_identical": true,
+    "source": "AREA04/D202.GAM",
+    "source_bytes": 15736,
+    "source_offset": 0,
+    "source_sha256": "dc342968b17818b4600a808b1e09233024c95746b48e55afd25a063a44c7264f"
+  },
+  {
+    "area": "AREA04",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 3,
+    "kind": 82,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 16962,
+        "sha256": "31074c01f7c3c1e9e15f127a89bb2f02fac7f3d7657b06f8d3bc85547f65b653"
+      },
+      "indexed": {
+        "bytes": 10920,
+        "sha256": "5085ef52976dab98a651523cff2d309e6783f6ccd466852f5cb4a2b0afb2bc31"
+      },
+      "packed": {
+        "bytes": 10030,
+        "sha256": "985f6b33071fba814c9439cfdec5e107691fa4a2467c49dd118f3f88b3ffbb13"
+      }
+    },
+    "objects": 2,
+    "polygons": 365,
+    "record": 4,
+    "roundtrip_byte_identical": true,
+    "source": "AREA04/D202.GAM",
+    "source_bytes": 14736,
+    "source_offset": 15736,
+    "source_sha256": "d6ff8748dff908aa5f945e5192566e72437d2ce3f709455650006c30e87505f0"
+  },
+  {
+    "area": "AREA04",
+    "classification": "static_candidate",
+    "group": 4,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 172278,
+        "sha256": "5bd1f805f26309e88a04aa9a1f3217d57280c3f763ddb86b080f4a4b0dae4f76"
+      },
+      "indexed": {
+        "bytes": 135594,
+        "sha256": "9d24c966b070ed00481d91caa1396b5253562014f9bc51eebe1d7291de8583f5"
+      },
+      "packed": {
+        "bytes": 129568,
+        "sha256": "52fe94471d8fb257da0d3f71a0798fca30955a4dadf555fedec59a304638dcb7"
+      }
+    },
+    "objects": 192,
+    "polygons": 3560,
+    "record": 2,
+    "roundtrip_byte_identical": true,
+    "source": "AREA04/D301.GAM",
+    "source_bytes": 173484,
+    "source_offset": 0,
+    "source_sha256": "14fd7249e88e79f7569a0c6b9d4e65ff7fdaa869db727ae522e7e059723ab81a"
+  },
+  {
+    "area": "AREA04",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 4,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 13740,
+        "sha256": "8d8f6f42a5682526a82327c50b29b1dcea8e643213e1f8c8179b343a47ad9e35"
+      },
+      "indexed": {
+        "bytes": 11128,
+        "sha256": "f590cce0cd92b5cf3714110c498d9f21258b0c10d9b9bf368a62ff66b577dfc8"
+      },
+      "packed": {
+        "bytes": 10261,
+        "sha256": "2eac699537291564fd3fa32e31d0b625edcf0c724a75bb092c8b554e49502197"
+      }
+    },
+    "objects": 28,
+    "polygons": 303,
+    "record": 3,
+    "roundtrip_byte_identical": true,
+    "source": "AREA04/D302.GAM",
+    "source_bytes": 15736,
+    "source_offset": 0,
+    "source_sha256": "dc342968b17818b4600a808b1e09233024c95746b48e55afd25a063a44c7264f"
+  },
+  {
+    "area": "AREA04",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 4,
+    "kind": 82,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 16962,
+        "sha256": "31074c01f7c3c1e9e15f127a89bb2f02fac7f3d7657b06f8d3bc85547f65b653"
+      },
+      "indexed": {
+        "bytes": 10920,
+        "sha256": "5085ef52976dab98a651523cff2d309e6783f6ccd466852f5cb4a2b0afb2bc31"
+      },
+      "packed": {
+        "bytes": 10030,
+        "sha256": "985f6b33071fba814c9439cfdec5e107691fa4a2467c49dd118f3f88b3ffbb13"
+      }
+    },
+    "objects": 2,
+    "polygons": 365,
+    "record": 4,
+    "roundtrip_byte_identical": true,
+    "source": "AREA04/D302.GAM",
+    "source_bytes": 14736,
+    "source_offset": 15736,
+    "source_sha256": "d6ff8748dff908aa5f945e5192566e72437d2ce3f709455650006c30e87505f0"
+  },
+  {
+    "area": "AREA04",
+    "classification": "static_candidate",
+    "group": 5,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 12422,
+        "sha256": "7995daaaf6403aa5f29a84206cd942acfb0959fdd38a32cb1a78d5d701bb14b2"
+      },
+      "indexed": {
+        "bytes": 10100,
+        "sha256": "c1f04f6c63e86a9fbcb6f1612b5d2d9d22eae30a6104ad0dd160fce862f4a55c"
+      },
+      "packed": {
+        "bytes": 9488,
+        "sha256": "67dbfc0c2875b6638865911e5c430cbf7d5e1c55bc5783b71a5bbf5b35e357bc"
+      }
+    },
+    "objects": 1,
+    "polygons": 305,
+    "record": 2,
+    "roundtrip_byte_identical": true,
+    "source": "AREA04/D401.GAM",
+    "source_bytes": 13184,
+    "source_offset": 0,
+    "source_sha256": "c2813a7c1dea3ebb62f4d2a9d2cc6980df70e41f29bcb7a73e74cb47d19b2958"
+  },
+  {
+    "area": "AREA04",
+    "classification": "static_candidate",
+    "group": 6,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 7930,
+        "sha256": "c5d1e5451686ff539503e641bc2f599cc70db40d862088db61facd290d57cdd9"
+      },
+      "indexed": {
+        "bytes": 5898,
+        "sha256": "c4db426726a66e0bb033db1ba86d38f214db944e6105cec8c76515bf87df30fd"
+      },
+      "packed": {
+        "bytes": 5542,
+        "sha256": "fca4455871302d17cb39bbb60857e90daee59fffb9e52fe9c7af7df9f241ee3e"
+      }
+    },
+    "objects": 1,
+    "polygons": 171,
+    "record": 2,
+    "roundtrip_byte_identical": true,
+    "source": "AREA04/D501.GAM",
+    "source_bytes": 7152,
+    "source_offset": 0,
+    "source_sha256": "3ceac628bf3895b47c4faca865d62e066913dd19db5977fdeb6c0e5fae8566c3"
+  },
+  {
+    "area": "AREA04",
+    "classification": "static_candidate",
+    "group": 7,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 17964,
+        "sha256": "e4f304fb91f0d7248ca33e477a5586d42d5cf0208cc81f373dbc34ed34d29f1a"
+      },
+      "indexed": {
+        "bytes": 15852,
+        "sha256": "61005a8a4d1e9656fd369791004e46a43adb93523e4b07888741615f96745691"
+      },
+      "packed": {
+        "bytes": 14788,
+        "sha256": "3ba58864c963614034545a45b8dd19f60efd3aa2052dfaecbe564cd1b53bd8db"
+      }
+    },
+    "objects": 1,
+    "polygons": 493,
+    "record": 2,
+    "roundtrip_byte_identical": true,
+    "source": "AREA04/D601.GAM",
+    "source_bytes": 21316,
+    "source_offset": 0,
+    "source_sha256": "6e9fa81205ba1a830214101895b7073ee4bc2a9f3abc430a85517a21abffc653"
+  },
+  {
+    "area": "AREA04",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 7,
+    "kind": 82,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 1696,
+        "sha256": "ee6cc416dfbae21a095df79f4a74ec18aab22cab9f1dc749262e86ed4087c693"
+      },
+      "indexed": {
+        "bytes": 1812,
+        "sha256": "a887ab3fe209d2bc637a1fecc054fe009f267e4c33cb187337c43a15ae997cc3"
+      },
+      "packed": {
+        "bytes": 1519,
+        "sha256": "9a2a55230f4f83479c4e0be57448d9e59c062b47bc81ccb4f7b778dbe9f01947"
+      }
+    },
+    "objects": 1,
+    "polygons": 45,
+    "record": 3,
+    "roundtrip_byte_identical": true,
+    "source": "AREA04/D601.GAM",
+    "source_bytes": 2272,
+    "source_offset": 21316,
+    "source_sha256": "152a03d28f519a34a6691427cd24a97d88f6cfbed7877549a32e3d8436a26b40"
+  },
+  {
+    "area": "AREA04",
+    "classification": "static_candidate",
+    "group": 8,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 21110,
+        "sha256": "404d7112045f607e66546527473de417e2c9194c321c22ac411bbb5d3f35d19c"
+      },
+      "indexed": {
+        "bytes": 17904,
+        "sha256": "1a330be3a776c0f102850768599f659295cd9c5f8cf538842601724f39243d91"
+      },
+      "packed": {
+        "bytes": 16778,
+        "sha256": "c961032ead5f85ebbf79eca3a8f28492b336a67e6288208379638114a845430d"
+      }
+    },
+    "objects": 1,
+    "polygons": 547,
+    "record": 2,
+    "roundtrip_byte_identical": true,
+    "source": "AREA04/D701.GAM",
+    "source_bytes": 24172,
+    "source_offset": 0,
+    "source_sha256": "e5a1ea1f1437b89188fe8dd2c596d102d02bb9aca5ae270a87155a0878238905"
+  },
+  {
+    "area": "AREA04",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 8,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 932,
+        "sha256": "fe9da87eb050d23e21db52ec9b7b28a2a3a0da02bd3203803811294e342b1bd1"
+      },
+      "indexed": {
+        "bytes": 922,
+        "sha256": "d9d0fb5343e99261eb280a29efbe55cbd0e64b6942bfbf0673d24fb8ccd5d219"
+      },
+      "packed": {
+        "bytes": 829,
+        "sha256": "736dfa4a61c3e07f71305990f15fc92c658f0347ffa2f1aabac6ed25a91743bb"
+      }
+    },
+    "objects": 1,
+    "polygons": 24,
+    "record": 3,
+    "roundtrip_byte_identical": true,
+    "source": "AREA04/D701.GAM",
+    "source_bytes": 1192,
+    "source_offset": 24172,
+    "source_sha256": "765af1616d78bdfdf5e9ecb2024f8c0622bc442cf46c9efc56db44e93e956633"
+  },
+  {
+    "area": "AREA04",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 8,
+    "kind": 82,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 1712,
+        "sha256": "98e6a0ec6264c3f652256c3cc76c0823c447aabb4e5d8d255323b85c45df0e5e"
+      },
+      "indexed": {
+        "bytes": 1836,
+        "sha256": "2881ac60f7873bd442dfa014773fe9571384b48bb03f401b9e8b72032c83b02f"
+      },
+      "packed": {
+        "bytes": 1528,
+        "sha256": "00e75963a6afc54dfcb96de3aca5a5aafe4040ae6a95f65d9e5f2b8ee2746063"
+      }
+    },
+    "objects": 1,
+    "polygons": 47,
+    "record": 4,
+    "roundtrip_byte_identical": true,
+    "source": "AREA04/D701.GAM",
+    "source_bytes": 2376,
+    "source_offset": 25364,
+    "source_sha256": "21faa3efb4a67aece95352c38ddafdea75349e6f04e688fe07dbe617ab491526"
+  },
+  {
+    "area": "AREA04",
+    "classification": "static_candidate",
+    "group": 9,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 14418,
+        "sha256": "c72b1eaf4ceec000f800039eb5d936b263b43cb1a1475ba0666871556727da37"
+      },
+      "indexed": {
+        "bytes": 11954,
+        "sha256": "07d86e6bd3c52a3a42b529dc97c93838ca7b7a4308e5de981fad36c936487490"
+      },
+      "packed": {
+        "bytes": 11259,
+        "sha256": "51957f73c89bbae0cd8154ff6f973f847465bd265fcaa797480444cd12e2aae9"
+      }
+    },
+    "objects": 1,
+    "polygons": 384,
+    "record": 2,
+    "roundtrip_byte_identical": true,
+    "source": "AREA04/D801.GAM",
+    "source_bytes": 16036,
+    "source_offset": 0,
+    "source_sha256": "a8745e23a1475ff2be1f10728c183694babf3fe29cdb61d905fd577c4f461d42"
+  },
+  {
+    "area": "AREA04",
+    "classification": "static_candidate",
+    "group": 10,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 10536,
+        "sha256": "6342cce7baaf2a04b3afa9171bb57564374bda0c69b432989db5c9865485bde7"
+      },
+      "indexed": {
+        "bytes": 8068,
+        "sha256": "1d6d88dbde5aa3a0a57ce6c82409768aefb7f865ecbb3937d23384dfdf9db7b4"
+      },
+      "packed": {
+        "bytes": 7562,
+        "sha256": "54d98b1fda58afd5b9782d727aabd95ede67de1c91c5bdadafa401f6867c9b14"
+      }
+    },
+    "objects": 1,
+    "polygons": 240,
+    "record": 3,
+    "roundtrip_byte_identical": true,
+    "source": "AREA04/D901.GAM",
+    "source_bytes": 10464,
+    "source_offset": 2920,
+    "source_sha256": "1cbcf4e082861cd4928d66c6323d98d690c56fc6e0806facf762a6a823258038"
+  },
+  {
+    "area": "AREA04",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 10,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 5252,
+        "sha256": "940ffe34a414aeeaeb38c606d6e31458cdb9dab904eb05bc75ac3d556cb70de6"
+      },
+      "indexed": {
+        "bytes": 4962,
+        "sha256": "1b0b171b142546fec257acbe9b41f830dd4690d0818a7705afd3445e1e043445"
+      },
+      "packed": {
+        "bytes": 4544,
+        "sha256": "dffe26a7fd50ba476b2e08457fcb5e64940c326705f86989e23d063be5bce9e9"
+      }
+    },
+    "objects": 1,
+    "polygons": 121,
+    "record": 4,
+    "roundtrip_byte_identical": true,
+    "source": "AREA04/D901.GAM",
+    "source_bytes": 5612,
+    "source_offset": 13384,
+    "source_sha256": "07c8ed7bbbfb713804c84748d5896d3372b47ccb85abf421732570fd615a2026"
+  },
+  {
+    "area": "AREA04",
+    "classification": "static_candidate",
+    "group": 11,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 9574,
+        "sha256": "cccacf972883e8f6b0c1803ea9b72c264b77c9223ec51f12bd2dd15a5ffe76ce"
+      },
+      "indexed": {
+        "bytes": 7188,
+        "sha256": "f690bbe6e524951af30255529e154d0ee009a1bb0df835d50df41fa5cb25f9e5"
+      },
+      "packed": {
+        "bytes": 6766,
+        "sha256": "0fafa3fe6255244fc8b4a08bc915d298ec2a07d014b00625f1164a3614613d03"
+      }
+    },
+    "objects": 1,
+    "polygons": 213,
+    "record": 1,
+    "roundtrip_byte_identical": true,
+    "source": "AREA04/DA00.GAM",
+    "source_bytes": 9204,
+    "source_offset": 0,
+    "source_sha256": "da4caa3c7f3381f658d743b16b2aa15a4b50e46b0131eb45833d18b6e41ef777"
+  },
+  {
+    "area": "AREA04",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 11,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 3542,
+        "sha256": "fa7bf8003f4fadf7afd01e866cc729d7b2e22fca01a214a6177292693cfb46c6"
+      },
+      "indexed": {
+        "bytes": 3584,
+        "sha256": "b23f55185fa6d0f13cc5e777de0416129fd2d3d5ec39d827d7a56e328bdba30c"
+      },
+      "packed": {
+        "bytes": 3359,
+        "sha256": "36d354d6607e081e1ba0323a1da58ff9edec71ce045357f0be8be37f70b3d1d8"
+      }
+    },
+    "objects": 11,
+    "polygons": 67,
+    "record": 2,
+    "roundtrip_byte_identical": true,
+    "source": "AREA04/DA00.GAM",
+    "source_bytes": 4320,
+    "source_offset": 9204,
+    "source_sha256": "2a31a204c9d025e077cb3e3658d272ef2c130b2522704fdbab017142a627b300"
+  },
+  {
+    "area": "AREA04",
+    "classification": "static_candidate",
+    "group": 12,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 14088,
+        "sha256": "4aa2f99d3d26f4391651ba7fb3ff45b47691d50470cbea4274f624de55643543"
+      },
+      "indexed": {
+        "bytes": 10740,
+        "sha256": "1c9c2d0cf60f50a2204506fb1282da5ae89f5db25327b47d8ca2c17d6fba05e7"
+      },
+      "packed": {
+        "bytes": 10121,
+        "sha256": "b652becba81986e219ed25e21ad7edcef0070795a57d95ce01c5539b071a5197"
+      }
+    },
+    "objects": 1,
+    "polygons": 300,
+    "record": 2,
+    "roundtrip_byte_identical": true,
+    "source": "AREA04/DB01.GAM",
+    "source_bytes": 13720,
+    "source_offset": 0,
+    "source_sha256": "61a2e50dbb576e55b11059282974d5560d39bf05f163f12b1fabf5f4ef0d6d8c"
+  },
+  {
+    "area": "AREA04",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 12,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 3542,
+        "sha256": "fa7bf8003f4fadf7afd01e866cc729d7b2e22fca01a214a6177292693cfb46c6"
+      },
+      "indexed": {
+        "bytes": 3584,
+        "sha256": "b23f55185fa6d0f13cc5e777de0416129fd2d3d5ec39d827d7a56e328bdba30c"
+      },
+      "packed": {
+        "bytes": 3359,
+        "sha256": "36d354d6607e081e1ba0323a1da58ff9edec71ce045357f0be8be37f70b3d1d8"
+      }
+    },
+    "objects": 11,
+    "polygons": 67,
+    "record": 3,
+    "roundtrip_byte_identical": true,
+    "source": "AREA04/DB01.GAM",
+    "source_bytes": 4320,
+    "source_offset": 13720,
+    "source_sha256": "2a31a204c9d025e077cb3e3658d272ef2c130b2522704fdbab017142a627b300"
+  },
+  {
+    "area": "AREA04",
+    "classification": "static_candidate",
+    "group": 13,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 14976,
+        "sha256": "ed0a2c46821451e7404c7ad9c368184e6ad0dd005a779e8add7e2ddaf7411343"
+      },
+      "indexed": {
+        "bytes": 11394,
+        "sha256": "dc9b60fef8a9cd89d81c13401fb2240703bd854381920552b5e6eea938ccc7bc"
+      },
+      "packed": {
+        "bytes": 10693,
+        "sha256": "9ad1c0d52919090afca676b5ef0b809309d7ca69ceb8492c94ad460c4aa73c4e"
+      }
+    },
+    "objects": 1,
+    "polygons": 362,
+    "record": 4,
+    "roundtrip_byte_identical": true,
+    "source": "AREA04/DC03.GAM",
+    "source_bytes": 15180,
+    "source_offset": 0,
+    "source_sha256": "8d82256afab2e67c4a18135e52ff1b15ea64ea5df439e2f9410d267b7cdf953a"
+  },
+  {
+    "area": "AREA04",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 13,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 1708,
+        "sha256": "7099069754cda866bc46084b51c5fe787df6493fe4b0212f89f4a6b92fa0772e"
+      },
+      "indexed": {
+        "bytes": 1732,
+        "sha256": "c8389b3215ee6bb6bfbcf051aa4086412e7c48cf8731d01c7c0e573ab14e73f1"
+      },
+      "packed": {
+        "bytes": 1537,
+        "sha256": "e6fd7ca9c2d2b4e5005a88c10d284e9a8fea3eb6b4334b114263c30ebbe157aa"
+      }
+    },
+    "objects": 2,
+    "polygons": 44,
+    "record": 5,
+    "roundtrip_byte_identical": true,
+    "source": "AREA04/DC03.GAM",
+    "source_bytes": 2000,
+    "source_offset": 15180,
+    "source_sha256": "fc1a28cdef18e619acf6055c592c7143befeb092626fe78aec66d4adc25f3f1d"
+  },
+  {
+    "area": "AREA04",
+    "classification": "static_candidate",
+    "group": 14,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 13434,
+        "sha256": "4dd57a4c14aa6a8ab853212acf0af73b22f3dafa8639153debac593b9da91b6b"
+      },
+      "indexed": {
+        "bytes": 9984,
+        "sha256": "47d6fdb90f961226989c05bf344176c25688c14c2b81a67c4cba973b25815634"
+      },
+      "packed": {
+        "bytes": 9352,
+        "sha256": "a5ebf6f0e2888538903fe6f18f6fa2dc506178e738e1cfb40fe69a8f741996b4"
+      }
+    },
+    "objects": 1,
+    "polygons": 325,
+    "record": 1,
+    "roundtrip_byte_identical": true,
+    "source": "AREA04/DD00.GAM",
+    "source_bytes": 14136,
+    "source_offset": 0,
+    "source_sha256": "b3c2c4c31570ae481c5bafc57c42849ceccf2eb7c0af13734374e19248d9c87a"
+  },
+  {
+    "area": "AREA04",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 14,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 2120,
+        "sha256": "24f76d73247664afbfc61a64f2c56bb21fd44f2cdbfef46b3d4139513a538181"
+      },
+      "indexed": {
+        "bytes": 2080,
+        "sha256": "c9af283a7269bd96068012c210697bee9a954be7b99dd3480ebf3309ec339b2e"
+      },
+      "packed": {
+        "bytes": 1863,
+        "sha256": "1b6069fda6d523e177795023643a0ae49fae23973653f56bafd8b66883376f49"
+      }
+    },
+    "objects": 1,
+    "polygons": 58,
+    "record": 2,
+    "roundtrip_byte_identical": true,
+    "source": "AREA04/DD00.GAM",
+    "source_bytes": 2768,
+    "source_offset": 14136,
+    "source_sha256": "4d5c828de87c3afe564d12d8336f33d96de1d24a48e404a009cf4ee898350434"
+  },
+  {
+    "area": "AREA04",
+    "classification": "static_candidate",
+    "group": 15,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 9322,
+        "sha256": "57cc4322a8321a2ead5b7c27048dbd808f2017f0da15f7f532d1f7db2988baff"
+      },
+      "indexed": {
+        "bytes": 7514,
+        "sha256": "72c507887766da34baf7fa04444afb0e53de0ad10e07607e553030736a312e0b"
+      },
+      "packed": {
+        "bytes": 7058,
+        "sha256": "e329116fcccfcb4a15991a632ed417791484c895e327940ed03465225c2f7602"
+      }
+    },
+    "objects": 1,
+    "polygons": 215,
+    "record": 1,
+    "roundtrip_byte_identical": true,
+    "source": "AREA04/DE00.GAM",
+    "source_bytes": 9480,
+    "source_offset": 0,
+    "source_sha256": "95384191507862f1514d4fbc88c4f4167a259c6156ef19793b8ed6dfe126e0a9"
+  },
+  {
+    "area": "AREA04",
+    "classification": "static_candidate",
+    "group": 16,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 8002,
+        "sha256": "449fdd02449e80cc914933697025fc6366e033da091e6691301f42c8ef5a47c1"
+      },
+      "indexed": {
+        "bytes": 5970,
+        "sha256": "c631d08849ae7a93740a05f17b41d595a9b46093b4ea597eccc706e6d564f33f"
+      },
+      "packed": {
+        "bytes": 5614,
+        "sha256": "d976985fd8a3bb7bb9682c615fed90495dbb7622a9ae81f1adbecb9d2da3a7e8"
+      }
+    },
+    "objects": 1,
+    "polygons": 171,
+    "record": 2,
+    "roundtrip_byte_identical": true,
+    "source": "AREA04/DF01.GAM",
+    "source_bytes": 7152,
+    "source_offset": 0,
+    "source_sha256": "65e1f51aae49254682f5e083817fa457d022f994a4e94358a71edbe60942477a"
+  },
+  {
+    "area": "AREA04",
+    "classification": "static_candidate",
+    "group": 17,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 12162,
+        "sha256": "99d383e7dd944340e687110692cb8b2349183c7a8fca299b3829716384dbc7cd"
+      },
+      "indexed": {
+        "bytes": 9832,
+        "sha256": "be157fda93ffb4349549a2319d7a58c497f99998e2682c694ff42417af7e0cc9"
+      },
+      "packed": {
+        "bytes": 9220,
+        "sha256": "edcc8ee8646b1c1c2ee232ad856c452480e7ff8518a28fe062be03bebd1fbac9"
+      }
+    },
+    "objects": 1,
+    "polygons": 305,
+    "record": 2,
+    "roundtrip_byte_identical": true,
+    "source": "AREA04/DG01.GAM",
+    "source_bytes": 13168,
+    "source_offset": 0,
+    "source_sha256": "a714aebe27112982c04626b7c8e5de11768da31f488321809c60e9cd6bd6775f"
+  },
+  {
+    "area": "AREA04",
+    "classification": "static_candidate",
+    "group": 18,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 7974,
+        "sha256": "38436be981fd05e89bc1ee675a2c9f21ae93243f18bef6ac71e9abecf004c67e"
+      },
+      "indexed": {
+        "bytes": 5942,
+        "sha256": "b73f14c4a96accdb0c59ef48b8e27f9a5aca5ae184d461e7d940fb50a8889b6a"
+      },
+      "packed": {
+        "bytes": 5586,
+        "sha256": "034ce79061868314f79857736d149b7d1fca6f5d371ce82bbab4ae33d4db4cf1"
+      }
+    },
+    "objects": 1,
+    "polygons": 171,
+    "record": 2,
+    "roundtrip_byte_identical": true,
+    "source": "AREA04/DH01.GAM",
+    "source_bytes": 7152,
+    "source_offset": 0,
+    "source_sha256": "2a88207b4a6789c34906e6fc6cfb82473d6987135313b48769c49d9b436088be"
+  },
+  {
+    "area": "AREA04",
+    "classification": "static_candidate",
+    "group": 19,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 8030,
+        "sha256": "df2ea2f72e1b16398dacfefd0a676a49442ecc65b809647c699cf4e2be754328"
+      },
+      "indexed": {
+        "bytes": 5998,
+        "sha256": "4c92597986e9f955eb79ba68034ebcadc4083aa0a91d0c474787cecd180e8539"
+      },
+      "packed": {
+        "bytes": 5642,
+        "sha256": "0ff8747a5c9b5eaa67d6e8a5fcb419da5d41dfd6bc95e4e79d710c6860b1ec96"
+      }
+    },
+    "objects": 1,
+    "polygons": 171,
+    "record": 2,
+    "roundtrip_byte_identical": true,
+    "source": "AREA04/DI01.GAM",
+    "source_bytes": 7152,
+    "source_offset": 0,
+    "source_sha256": "062d85e6cd4ffa2e554ea04ebc7d0d00c4a7a28547f00066a23a24d9512b1450"
+  },
+  {
+    "area": "AREA04",
+    "classification": "static_candidate",
+    "group": 20,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 9698,
+        "sha256": "1c2ff75a1d625d7e77d1e2ed63b6784823573d9e5c4f80378b908bb78b45ffaf"
+      },
+      "indexed": {
+        "bytes": 7312,
+        "sha256": "7b38e148ac3e22f0e4f6d0adb59468abfa81a20cdbc16fab8d8131870049b22b"
+      },
+      "packed": {
+        "bytes": 6890,
+        "sha256": "8732e20167e7947a909144a469b9327d6fe2f9ed86b8319c296dd795231d04c7"
+      }
+    },
+    "objects": 1,
+    "polygons": 213,
+    "record": 1,
+    "roundtrip_byte_identical": true,
+    "source": "AREA04/DJ00.GAM",
+    "source_bytes": 10348,
+    "source_offset": 0,
+    "source_sha256": "26f95f4f45daf7329e2b1d05d2c28af109d16b0135fbb7b6e3fbacd486dddceb"
+  },
+  {
+    "area": "AREA05",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 0,
+    "kind": 83,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 536,
+        "sha256": "acbb37a3485e4214b1e41b7e5379f8342d58dac9503d7f73b56266a52180a81b"
+      },
+      "indexed": {
+        "bytes": 536,
+        "sha256": "4cc09596ce9a9dd2f19f1cc52b46a2b7bafbea20d8e097b95bf00d8bf59c6572"
+      },
+      "packed": {
+        "bytes": 502,
+        "sha256": "cf961682549ebc6d933d24854c8703852bfcd28c221bff2803d31fb0e2398b80"
+      }
+    },
+    "objects": 1,
+    "polygons": 6,
+    "record": 4,
+    "roundtrip_byte_identical": true,
+    "source": "AREA05/A002.GAM",
+    "source_bytes": 500,
+    "source_offset": 24004,
+    "source_sha256": "104649f8157b42d801bf3fabacfcc07aab47d5591f99849561f2a4f990545154"
+  },
+  {
+    "area": "AREA05",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 2,
+    "kind": 84,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 3162,
+        "sha256": "d978c0241ad6ff01a89d712b8bbeefe05e03fa92132d560872c866420c21dd67"
+      },
+      "indexed": {
+        "bytes": 3174,
+        "sha256": "e59de7eaa86da943a72817980374324ab3d0fc7db14e864f70a155ea1a8880ac"
+      },
+      "packed": {
+        "bytes": 2859,
+        "sha256": "fb036e2bb4898b46b1110686dd90897778dc26da06e6177198082b1899008729"
+      }
+    },
+    "objects": 3,
+    "polygons": 101,
+    "record": 8,
+    "roundtrip_byte_identical": true,
+    "source": "AREA05/D105.GAM",
+    "source_bytes": 4028,
+    "source_offset": 13012,
+    "source_sha256": "e7824e2883be0706171f3c599678d479b391ec1c0929d8d0063e6ce92de1ffc6"
+  },
+  {
+    "area": "AREA05",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 4,
+    "kind": 84,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 3162,
+        "sha256": "d978c0241ad6ff01a89d712b8bbeefe05e03fa92132d560872c866420c21dd67"
+      },
+      "indexed": {
+        "bytes": 3174,
+        "sha256": "e59de7eaa86da943a72817980374324ab3d0fc7db14e864f70a155ea1a8880ac"
+      },
+      "packed": {
+        "bytes": 2859,
+        "sha256": "fb036e2bb4898b46b1110686dd90897778dc26da06e6177198082b1899008729"
+      }
+    },
+    "objects": 3,
+    "polygons": 101,
+    "record": 8,
+    "roundtrip_byte_identical": true,
+    "source": "AREA05/D305.GAM",
+    "source_bytes": 4028,
+    "source_offset": 13012,
+    "source_sha256": "e7824e2883be0706171f3c599678d479b391ec1c0929d8d0063e6ce92de1ffc6"
+  },
+  {
+    "area": "AREA06",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 0,
+    "kind": 83,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 536,
+        "sha256": "acbb37a3485e4214b1e41b7e5379f8342d58dac9503d7f73b56266a52180a81b"
+      },
+      "indexed": {
+        "bytes": 536,
+        "sha256": "4cc09596ce9a9dd2f19f1cc52b46a2b7bafbea20d8e097b95bf00d8bf59c6572"
+      },
+      "packed": {
+        "bytes": 502,
+        "sha256": "cf961682549ebc6d933d24854c8703852bfcd28c221bff2803d31fb0e2398b80"
+      }
+    },
+    "objects": 1,
+    "polygons": 6,
+    "record": 4,
+    "roundtrip_byte_identical": true,
+    "source": "AREA06/A002.GAM",
+    "source_bytes": 500,
+    "source_offset": 24004,
+    "source_sha256": "104649f8157b42d801bf3fabacfcc07aab47d5591f99849561f2a4f990545154"
+  },
+  {
+    "area": "AREA06",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 0,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 51746,
+        "sha256": "83f1106216541cec3aec0564acfa68c19d33d5440558b9106d6ab8f424add28c"
+      },
+      "indexed": {
+        "bytes": 58822,
+        "sha256": "e8ae9ae5f142f18a226cf24e7e47b4dee889569308a0d8dd2eadae4931311676"
+      },
+      "packed": {
+        "bytes": 55944,
+        "sha256": "92b136b155ec34e510442fa80360bb329264d422819e9731b5adbe7549a8823b"
+      }
+    },
+    "objects": 27,
+    "polygons": 1838,
+    "record": 13,
+    "roundtrip_byte_identical": true,
+    "source": "AREA06/A002.GAM",
+    "source_bytes": 111640,
+    "source_offset": 80808,
+    "source_sha256": "3447ba8e4fc46ec4f442a72469631298c3bf2b4b368849c1c80da2571ac4b774"
+  },
+  {
+    "area": "AREA06",
+    "classification": "static_candidate",
+    "group": 1,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 344924,
+        "sha256": "3f699072f29039fc3ed8a8030f0fe78d4259d9e6c7b7cc5313083707a34e4349"
+      },
+      "indexed": {
+        "bytes": 293922,
+        "sha256": "3d0e33cc41cdc433c32f85044271c0cf8123b7fa025387001f6a033f4d450170"
+      },
+      "packed": {
+        "bytes": 285194,
+        "sha256": "cf51d52f493a9f7958ca05d5eb1ae4f78665afef04931aca776aec8a35785f9b"
+      }
+    },
+    "objects": 60,
+    "polygons": 6910,
+    "record": 5,
+    "roundtrip_byte_identical": true,
+    "source": "AREA06/D004.000",
+    "source_bytes": 327132,
+    "source_offset": 0,
+    "source_sha256": "04d3bc85ba73e9ca5c2e50e70bfc814992eddcd513fea4a7114e9363eb57334e"
+  },
+  {
+    "area": "AREA06",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 2,
+    "kind": 84,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 3162,
+        "sha256": "d978c0241ad6ff01a89d712b8bbeefe05e03fa92132d560872c866420c21dd67"
+      },
+      "indexed": {
+        "bytes": 3174,
+        "sha256": "e59de7eaa86da943a72817980374324ab3d0fc7db14e864f70a155ea1a8880ac"
+      },
+      "packed": {
+        "bytes": 2859,
+        "sha256": "fb036e2bb4898b46b1110686dd90897778dc26da06e6177198082b1899008729"
+      }
+    },
+    "objects": 3,
+    "polygons": 101,
+    "record": 11,
+    "roundtrip_byte_identical": true,
+    "source": "AREA06/D105.GAM",
+    "source_bytes": 4028,
+    "source_offset": 23608,
+    "source_sha256": "e7824e2883be0706171f3c599678d479b391ec1c0929d8d0063e6ce92de1ffc6"
+  },
+  {
+    "area": "AREA06",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 3,
+    "kind": 84,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 3162,
+        "sha256": "d978c0241ad6ff01a89d712b8bbeefe05e03fa92132d560872c866420c21dd67"
+      },
+      "indexed": {
+        "bytes": 3174,
+        "sha256": "e59de7eaa86da943a72817980374324ab3d0fc7db14e864f70a155ea1a8880ac"
+      },
+      "packed": {
+        "bytes": 2859,
+        "sha256": "fb036e2bb4898b46b1110686dd90897778dc26da06e6177198082b1899008729"
+      }
+    },
+    "objects": 3,
+    "polygons": 101,
+    "record": 11,
+    "roundtrip_byte_identical": true,
+    "source": "AREA06/D205.GAM",
+    "source_bytes": 4028,
+    "source_offset": 23608,
+    "source_sha256": "e7824e2883be0706171f3c599678d479b391ec1c0929d8d0063e6ce92de1ffc6"
+  },
+  {
+    "area": "AREA07",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 0,
+    "kind": 83,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 536,
+        "sha256": "acbb37a3485e4214b1e41b7e5379f8342d58dac9503d7f73b56266a52180a81b"
+      },
+      "indexed": {
+        "bytes": 536,
+        "sha256": "4cc09596ce9a9dd2f19f1cc52b46a2b7bafbea20d8e097b95bf00d8bf59c6572"
+      },
+      "packed": {
+        "bytes": 502,
+        "sha256": "cf961682549ebc6d933d24854c8703852bfcd28c221bff2803d31fb0e2398b80"
+      }
+    },
+    "objects": 1,
+    "polygons": 6,
+    "record": 12,
+    "roundtrip_byte_identical": true,
+    "source": "AREA07/A006.GAM",
+    "source_bytes": 500,
+    "source_offset": 51264,
+    "source_sha256": "104649f8157b42d801bf3fabacfcc07aab47d5591f99849561f2a4f990545154"
+  },
+  {
+    "area": "AREA07",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 0,
+    "kind": 84,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 3162,
+        "sha256": "d978c0241ad6ff01a89d712b8bbeefe05e03fa92132d560872c866420c21dd67"
+      },
+      "indexed": {
+        "bytes": 3174,
+        "sha256": "e59de7eaa86da943a72817980374324ab3d0fc7db14e864f70a155ea1a8880ac"
+      },
+      "packed": {
+        "bytes": 2859,
+        "sha256": "fb036e2bb4898b46b1110686dd90897778dc26da06e6177198082b1899008729"
+      }
+    },
+    "objects": 3,
+    "polygons": 101,
+    "record": 13,
+    "roundtrip_byte_identical": true,
+    "source": "AREA07/A006.GAM",
+    "source_bytes": 4028,
+    "source_offset": 51764,
+    "source_sha256": "e7824e2883be0706171f3c599678d479b391ec1c0929d8d0063e6ce92de1ffc6"
+  },
+  {
+    "area": "AREA07",
+    "classification": "static_candidate",
+    "group": 1,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 134400,
+        "sha256": "7b434c44417a4699b28bed170f3f5f54be3865fceffc9664e98ae0ce491b26a0"
+      },
+      "indexed": {
+        "bytes": 107518,
+        "sha256": "414fa1209b1b1f4a2f67dd9607d4ee3e7c6bc331d02299ed2c9a8a033db25809"
+      },
+      "packed": {
+        "bytes": 101931,
+        "sha256": "097c1b8f3d31abc5fdeb8c7a6200b6231a0c423fd5a126f828c4baf839b470ea"
+      }
+    },
+    "objects": 58,
+    "polygons": 3020,
+    "record": 6,
+    "roundtrip_byte_identical": true,
+    "source": "AREA07/D004.GAM",
+    "source_bytes": 147008,
+    "source_offset": 11532,
+    "source_sha256": "c3b408e83760b67939621b3949afddeb3f33601cd7ba411df6e4247530084a81"
+  },
+  {
+    "area": "AREA07",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 1,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 16744,
+        "sha256": "5c60c4a791389cb91c7306986dd7ac0107518d1fce175470f1a3106598a8ea25"
+      },
+      "indexed": {
+        "bytes": 15290,
+        "sha256": "7b65e17509501265af109ff59542be72e1b728eb4c145e459f973338208fbf99"
+      },
+      "packed": {
+        "bytes": 13770,
+        "sha256": "63c8b630d476c9597bc6e7bbdda362f1effaf45d46f9544f74082aa72dcd55e7"
+      }
+    },
+    "objects": 23,
+    "polygons": 382,
+    "record": 7,
+    "roundtrip_byte_identical": true,
+    "source": "AREA07/D004.GAM",
+    "source_bytes": 20832,
+    "source_offset": 158540,
+    "source_sha256": "3e65a0d5d0be59b0d815a750b994265138e717505136ccf6a35dabd9afbe6e10"
+  },
+  {
+    "area": "AREA07",
+    "classification": "static_candidate",
+    "group": 2,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 134400,
+        "sha256": "7b434c44417a4699b28bed170f3f5f54be3865fceffc9664e98ae0ce491b26a0"
+      },
+      "indexed": {
+        "bytes": 107518,
+        "sha256": "414fa1209b1b1f4a2f67dd9607d4ee3e7c6bc331d02299ed2c9a8a033db25809"
+      },
+      "packed": {
+        "bytes": 101931,
+        "sha256": "097c1b8f3d31abc5fdeb8c7a6200b6231a0c423fd5a126f828c4baf839b470ea"
+      }
+    },
+    "objects": 58,
+    "polygons": 3020,
+    "record": 6,
+    "roundtrip_byte_identical": true,
+    "source": "AREA07/D104.GAM",
+    "source_bytes": 147008,
+    "source_offset": 11532,
+    "source_sha256": "c3b408e83760b67939621b3949afddeb3f33601cd7ba411df6e4247530084a81"
+  },
+  {
+    "area": "AREA07",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 2,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 16744,
+        "sha256": "5c60c4a791389cb91c7306986dd7ac0107518d1fce175470f1a3106598a8ea25"
+      },
+      "indexed": {
+        "bytes": 15290,
+        "sha256": "7b65e17509501265af109ff59542be72e1b728eb4c145e459f973338208fbf99"
+      },
+      "packed": {
+        "bytes": 13770,
+        "sha256": "63c8b630d476c9597bc6e7bbdda362f1effaf45d46f9544f74082aa72dcd55e7"
+      }
+    },
+    "objects": 23,
+    "polygons": 382,
+    "record": 7,
+    "roundtrip_byte_identical": true,
+    "source": "AREA07/D104.GAM",
+    "source_bytes": 20832,
+    "source_offset": 158540,
+    "source_sha256": "3e65a0d5d0be59b0d815a750b994265138e717505136ccf6a35dabd9afbe6e10"
+  },
+  {
+    "area": "AREA07",
+    "classification": "static_candidate",
+    "group": 3,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 96426,
+        "sha256": "7cdca54d31fe6f3d858d867299657a7110fb76c857cf58c84661324ba21043c6"
+      },
+      "indexed": {
+        "bytes": 82692,
+        "sha256": "85e0ccaf2ec256b1a6cc756fb65014306b25cb1512a29eba55fbe06bab7714c3"
+      },
+      "packed": {
+        "bytes": 78479,
+        "sha256": "d9f90934b28ff17807857210f467cb2bdfede2ba5c7882e35346659a7ed079fe"
+      }
+    },
+    "objects": 88,
+    "polygons": 2507,
+    "record": 5,
+    "roundtrip_byte_identical": true,
+    "source": "AREA07/D203.GAM",
+    "source_bytes": 112592,
+    "source_offset": 6596,
+    "source_sha256": "c98b93c800a3842db51cb471f1d14541bbda8a74717e71da8b476616966b1a4e"
+  },
+  {
+    "area": "AREA07",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 3,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 9588,
+        "sha256": "c7a902c77e76e316ce3b580e2a4f177d1a9353ef80891f148d2efd4e3e4c94b1"
+      },
+      "indexed": {
+        "bytes": 9516,
+        "sha256": "852342bf0aa1ed58fcb39c2eb20cdc6332012fc59216b763abb565b9ef48c453"
+      },
+      "packed": {
+        "bytes": 8790,
+        "sha256": "9a4581d92cae943b7c6e2a8ade34f4bc2fcc15cc841026585341b0d829ce2120"
+      }
+    },
+    "objects": 11,
+    "polygons": 232,
+    "record": 6,
+    "roundtrip_byte_identical": true,
+    "source": "AREA07/D203.GAM",
+    "source_bytes": 10684,
+    "source_offset": 119188,
+    "source_sha256": "b142a49ce447f0be4f012ab0c231cefa97fef66d5d57a01a8a9f5c2555be5c9d"
+  },
+  {
+    "area": "AREA07",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 3,
+    "kind": 82,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 22706,
+        "sha256": "2618a5d721443641424c4aa59b5dbf7c5f628ac791b3b20fd7c4b8b73169c771"
+      },
+      "indexed": {
+        "bytes": 19978,
+        "sha256": "66b41a6d0f298ffbddb5bd897fbc7408e54cd6a92729670075268dd5918211f0"
+      },
+      "packed": {
+        "bytes": 18585,
+        "sha256": "9b32737bee4bc916a23103215571335ba9c079fd6c008e6415f83803b1adb62b"
+      }
+    },
+    "objects": 11,
+    "polygons": 538,
+    "record": 7,
+    "roundtrip_byte_identical": true,
+    "source": "AREA07/D203.GAM",
+    "source_bytes": 26992,
+    "source_offset": 129872,
+    "source_sha256": "d59be90dcaf0708336a3c1892fd431fbdc56c2d1e11c077a0d7c62288d6c1b43"
+  },
+  {
+    "area": "AREA07",
+    "classification": "static_candidate",
+    "group": 4,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 166726,
+        "sha256": "82ab33b96ff9547164faee92f863f525f574c1316bba7eff8c98001512f82ed9"
+      },
+      "indexed": {
+        "bytes": 133954,
+        "sha256": "673641319dd38ca0d2f981de4097faeced289137f2940ec4af12a798e8cf9445"
+      },
+      "packed": {
+        "bytes": 126924,
+        "sha256": "5a2df3bd5a8a619f1ac1ccb0d4e70a58a696631766b047a46748a1617666c6f4"
+      }
+    },
+    "objects": 41,
+    "polygons": 3444,
+    "record": 8,
+    "roundtrip_byte_identical": true,
+    "source": "AREA07/D305.GAM",
+    "source_bytes": 169416,
+    "source_offset": 22568,
+    "source_sha256": "8580f4ac1cacbc2547727b5ce3a52fa0e8e92840c21454687df332d4cd2e45f6"
+  },
+  {
+    "area": "AREA07",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 4,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 17624,
+        "sha256": "972a95bcb1ffee145d7ccc80354953637a375d03d63b2c4f58fd901f827f73e4"
+      },
+      "indexed": {
+        "bytes": 17174,
+        "sha256": "f9de8f5d11de3f4a2d1aee4e3edc80de9c23470c1f43de19ea56d50974352c15"
+      },
+      "packed": {
+        "bytes": 15968,
+        "sha256": "975a5e7cb083c6bfe37b8c9deefe3f91237905a994e8025b7424cfd50615219d"
+      }
+    },
+    "objects": 19,
+    "polygons": 435,
+    "record": 9,
+    "roundtrip_byte_identical": true,
+    "source": "AREA07/D305.GAM",
+    "source_bytes": 23272,
+    "source_offset": 191984,
+    "source_sha256": "07d5df91e28489fead56680ab506839a95a3164d34ed07d8146808dad4560092"
+  },
+  {
+    "area": "AREA07",
+    "classification": "static_candidate",
+    "group": 5,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 104982,
+        "sha256": "a69071c05791199c28f3fc7494bcbfef1551d516b6b9d1cba03c050835bb8e7d"
+      },
+      "indexed": {
+        "bytes": 78908,
+        "sha256": "efffa35f5dd41cbc3425bb7daabb8d81f9e2ae90661fa352d3732ff5bfdce9e1"
+      },
+      "packed": {
+        "bytes": 74262,
+        "sha256": "1cf2852b98a859649749ce72c2aacb0ef18f866400ca72960491579d57183080"
+      }
+    },
+    "objects": 37,
+    "polygons": 2364,
+    "record": 8,
+    "roundtrip_byte_identical": true,
+    "source": "AREA07/D403.GAM",
+    "source_bytes": 113092,
+    "source_offset": 14480,
+    "source_sha256": "39f6706b9ebc32f21507649a75da20c87fa5b53131ad75a2d3e572c0151e078d"
+  },
+  {
+    "area": "AREA07",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 5,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 17214,
+        "sha256": "733ab50a1faeadfcea2d9f93f46cbe0bdd0073d62b7551e76551d2705b76dfe4"
+      },
+      "indexed": {
+        "bytes": 15960,
+        "sha256": "59824e9eb57b9afc90552c2767475c6d95f501970384aaa5a9b5a09c1e0790fd"
+      },
+      "packed": {
+        "bytes": 15040,
+        "sha256": "ce1341b98b89384ecd535019ec8bc3f7b2275d4c5559e05883e170d0ed08ff60"
+      }
+    },
+    "objects": 9,
+    "polygons": 362,
+    "record": 9,
+    "roundtrip_byte_identical": true,
+    "source": "AREA07/D403.GAM",
+    "source_bytes": 17368,
+    "source_offset": 127572,
+    "source_sha256": "d873b09f78c6adfb68b7fa71f637cb05c1101f3012393bce431b38c482152dc1"
+  },
+  {
+    "area": "AREA07",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 5,
+    "kind": 82,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 6638,
+        "sha256": "10437407285ba2b677d3c289a70359d0ddf453a3a8bc765702e7e9da39f9b824"
+      },
+      "indexed": {
+        "bytes": 5018,
+        "sha256": "70c43419c3a5494cfeb8d7ca904cbdd266a6c678ff6806b91ce423e1901ec089"
+      },
+      "packed": {
+        "bytes": 4539,
+        "sha256": "6f81189ea058086336d0e03628761f4615952a89bbbf7a611604610577066d18"
+      }
+    },
+    "objects": 2,
+    "polygons": 163,
+    "record": 10,
+    "roundtrip_byte_identical": true,
+    "source": "AREA07/D403.GAM",
+    "source_bytes": 7220,
+    "source_offset": 144940,
+    "source_sha256": "333368ffd596e230f22847d3d75329e2cc6496ff02eea5bb20aa37c7ba3e3abd"
+  },
+  {
+    "area": "AREA08",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 0,
+    "kind": 83,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 536,
+        "sha256": "acbb37a3485e4214b1e41b7e5379f8342d58dac9503d7f73b56266a52180a81b"
+      },
+      "indexed": {
+        "bytes": 536,
+        "sha256": "4cc09596ce9a9dd2f19f1cc52b46a2b7bafbea20d8e097b95bf00d8bf59c6572"
+      },
+      "packed": {
+        "bytes": 502,
+        "sha256": "cf961682549ebc6d933d24854c8703852bfcd28c221bff2803d31fb0e2398b80"
+      }
+    },
+    "objects": 1,
+    "polygons": 6,
+    "record": 4,
+    "roundtrip_byte_identical": true,
+    "source": "AREA08/A002.GAM",
+    "source_bytes": 500,
+    "source_offset": 24004,
+    "source_sha256": "104649f8157b42d801bf3fabacfcc07aab47d5591f99849561f2a4f990545154"
+  },
+  {
+    "area": "AREA08",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 2,
+    "kind": 84,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 3162,
+        "sha256": "d978c0241ad6ff01a89d712b8bbeefe05e03fa92132d560872c866420c21dd67"
+      },
+      "indexed": {
+        "bytes": 3174,
+        "sha256": "e59de7eaa86da943a72817980374324ab3d0fc7db14e864f70a155ea1a8880ac"
+      },
+      "packed": {
+        "bytes": 2859,
+        "sha256": "fb036e2bb4898b46b1110686dd90897778dc26da06e6177198082b1899008729"
+      }
+    },
+    "objects": 3,
+    "polygons": 101,
+    "record": 7,
+    "roundtrip_byte_identical": true,
+    "source": "AREA08/D104.GAM",
+    "source_bytes": 4028,
+    "source_offset": 13012,
+    "source_sha256": "e7824e2883be0706171f3c599678d479b391ec1c0929d8d0063e6ce92de1ffc6"
+  },
+  {
+    "area": "AREA08",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 4,
+    "kind": 84,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 3162,
+        "sha256": "d978c0241ad6ff01a89d712b8bbeefe05e03fa92132d560872c866420c21dd67"
+      },
+      "indexed": {
+        "bytes": 3174,
+        "sha256": "e59de7eaa86da943a72817980374324ab3d0fc7db14e864f70a155ea1a8880ac"
+      },
+      "packed": {
+        "bytes": 2859,
+        "sha256": "fb036e2bb4898b46b1110686dd90897778dc26da06e6177198082b1899008729"
+      }
+    },
+    "objects": 3,
+    "polygons": 101,
+    "record": 7,
+    "roundtrip_byte_identical": true,
+    "source": "AREA08/D304.GAM",
+    "source_bytes": 4028,
+    "source_offset": 13012,
+    "source_sha256": "e7824e2883be0706171f3c599678d479b391ec1c0929d8d0063e6ce92de1ffc6"
+  },
+  {
+    "area": "AREA09",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 0,
+    "kind": 83,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 536,
+        "sha256": "acbb37a3485e4214b1e41b7e5379f8342d58dac9503d7f73b56266a52180a81b"
+      },
+      "indexed": {
+        "bytes": 536,
+        "sha256": "4cc09596ce9a9dd2f19f1cc52b46a2b7bafbea20d8e097b95bf00d8bf59c6572"
+      },
+      "packed": {
+        "bytes": 502,
+        "sha256": "cf961682549ebc6d933d24854c8703852bfcd28c221bff2803d31fb0e2398b80"
+      }
+    },
+    "objects": 1,
+    "polygons": 6,
+    "record": 8,
+    "roundtrip_byte_identical": true,
+    "source": "AREA09/A003.GAM",
+    "source_bytes": 500,
+    "source_offset": 43360,
+    "source_sha256": "104649f8157b42d801bf3fabacfcc07aab47d5591f99849561f2a4f990545154"
+  },
+  {
+    "area": "AREA09",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 0,
+    "kind": 84,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 3162,
+        "sha256": "d978c0241ad6ff01a89d712b8bbeefe05e03fa92132d560872c866420c21dd67"
+      },
+      "indexed": {
+        "bytes": 3174,
+        "sha256": "e59de7eaa86da943a72817980374324ab3d0fc7db14e864f70a155ea1a8880ac"
+      },
+      "packed": {
+        "bytes": 2859,
+        "sha256": "fb036e2bb4898b46b1110686dd90897778dc26da06e6177198082b1899008729"
+      }
+    },
+    "objects": 3,
+    "polygons": 101,
+    "record": 9,
+    "roundtrip_byte_identical": true,
+    "source": "AREA09/A003.GAM",
+    "source_bytes": 4028,
+    "source_offset": 43860,
+    "source_sha256": "e7824e2883be0706171f3c599678d479b391ec1c0929d8d0063e6ce92de1ffc6"
+  },
+  {
+    "area": "AREA09",
+    "classification": "static_candidate",
+    "group": 1,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 181068,
+        "sha256": "969c24fd646b57f5109a510a41aa504f62c5ab4c602d2a5265f4724db7ac2b48"
+      },
+      "indexed": {
+        "bytes": 153100,
+        "sha256": "d1c982923044ed6f8b6fb0b3f8c7d18867e0b83b493e8cb35765124cfae961d2"
+      },
+      "packed": {
+        "bytes": 144856,
+        "sha256": "dbe77d8d7dcae5529e494a64929385cfe691c400fcb7f2573e42cdf2ffa26a62"
+      }
+    },
+    "objects": 80,
+    "polygons": 4124,
+    "record": 6,
+    "roundtrip_byte_identical": true,
+    "source": "AREA09/D004.GAM",
+    "source_bytes": 196908,
+    "source_offset": 27908,
+    "source_sha256": "381a37a8ab81c5987a3a7ef3c84f8b8509dadc2a923f02b4c0ac9efa0e1f77bc"
+  },
+  {
+    "area": "AREA09",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 1,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 24620,
+        "sha256": "1571402d870a7994b1cdaff788bd0806fde0aa27c0106ae1b51156bf076636a7"
+      },
+      "indexed": {
+        "bytes": 23082,
+        "sha256": "9986a55094030940be2be49d3b7fe02f56e728f746513cc5e4e422034f0f103e"
+      },
+      "packed": {
+        "bytes": 21267,
+        "sha256": "731b80403dde7e6ca5318fd9b43443ddc968f96981a98c1d8bca0cf1ee5ea0ba"
+      }
+    },
+    "objects": 25,
+    "polygons": 502,
+    "record": 7,
+    "roundtrip_byte_identical": true,
+    "source": "AREA09/D004.GAM",
+    "source_bytes": 27340,
+    "source_offset": 224816,
+    "source_sha256": "e2dfd9fb6cec73eb8692abef53dc3e7add4a32dd125bcd813a39d83fc5ec1870"
+  },
+  {
+    "area": "AREA09",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 1,
+    "kind": 82,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 72328,
+        "sha256": "937df38f652bf7ac9de4c569cd3d9a7055db913e9ad310e0ebee1b14ef76380c"
+      },
+      "indexed": {
+        "bytes": 76584,
+        "sha256": "f8ede42ee89bafe14eb397dc66c2e5225b3f4c14c280be9b393720b1fad30de3"
+      },
+      "packed": {
+        "bytes": 73295,
+        "sha256": "4a8b64e710be65c7e7d26b62fb5158de3d65f0bee0b35952d3a5e820165b3389"
+      }
+    },
+    "objects": 10,
+    "polygons": 895,
+    "record": 8,
+    "roundtrip_byte_identical": true,
+    "source": "AREA09/D004.GAM",
+    "source_bytes": 73724,
+    "source_offset": 252156,
+    "source_sha256": "18f38e97de9f9a335ac4b5411b090a78ce13fcb8e496823670a210dd6e38ef4b"
+  },
+  {
+    "area": "AREA09",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 2,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 748,
+        "sha256": "8b92e0a390786a8a6505600bf0c5f9ef3ace74ee58032bea6851639134097c0f"
+      },
+      "indexed": {
+        "bytes": 682,
+        "sha256": "6c00e50572a2360834436c4f910d7c86d496ff14ccfac94f073184afb6877ca8"
+      },
+      "packed": {
+        "bytes": 610,
+        "sha256": "a3ca2eb5eb252d2326875ab2091d1d67794c49dde64112037f1b38a6524b41d2"
+      }
+    },
+    "objects": 1,
+    "polygons": 13,
+    "record": 9,
+    "roundtrip_byte_identical": true,
+    "source": "AREA09/D106.GAM",
+    "source_bytes": 660,
+    "source_offset": 2004,
+    "source_sha256": "61a861666f84aeac5fcdc714bc213b0117253e91f07baa2b23f8691e6cee8a41"
+  },
+  {
+    "area": "AREA09",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 3,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 2912,
+        "sha256": "e169b2d0fa66cfc6adc06d76a473199245af62ad319c88f8a27e4e2e8474f100"
+      },
+      "indexed": {
+        "bytes": 2960,
+        "sha256": "1415fe1f178a7cc2ce71867241237e2c56718b3c2549a2caddca1c01d2d015f5"
+      },
+      "packed": {
+        "bytes": 2780,
+        "sha256": "b3456ab55f2bb5787442095370c3e96c5f66a4b6fd49aad1b64bfb95fb074a58"
+      }
+    },
+    "objects": 3,
+    "polygons": 48,
+    "record": 5,
+    "roundtrip_byte_identical": true,
+    "source": "AREA09/D203.GAM",
+    "source_bytes": 3248,
+    "source_offset": 1336,
+    "source_sha256": "933e0176787590fcbfe07ff2694fbee6a16a9856e6e26e6d8089c202637a5e7b"
+  },
+  {
+    "area": "AREA09",
+    "classification": "static_candidate",
+    "group": 7,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 54632,
+        "sha256": "f7bfe9757c0fb2f1ccabefeebcdf5d502b3086f40ba17afe6349f62e7aeb06b7"
+      },
+      "indexed": {
+        "bytes": 60892,
+        "sha256": "4af044bedcef47e2b50a4849be84449ede45628b0ad20e773ef85ac9a149c230"
+      },
+      "packed": {
+        "bytes": 57081,
+        "sha256": "7f91d7057f5c417d8f9a60376943e8046a49b3c3f93e24092cdce24171e0301b"
+      }
+    },
+    "objects": 1,
+    "polygons": 2160,
+    "record": 4,
+    "roundtrip_byte_identical": true,
+    "source": "AREA09/D603.GAM",
+    "source_bytes": 92200,
+    "source_offset": 0,
+    "source_sha256": "c839c32b66a31f61bba1767c8f7ff89438eb517a72e8fda060d512f920ab5d81"
+  },
+  {
+    "area": "AREA10",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 0,
+    "kind": 83,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 536,
+        "sha256": "acbb37a3485e4214b1e41b7e5379f8342d58dac9503d7f73b56266a52180a81b"
+      },
+      "indexed": {
+        "bytes": 536,
+        "sha256": "4cc09596ce9a9dd2f19f1cc52b46a2b7bafbea20d8e097b95bf00d8bf59c6572"
+      },
+      "packed": {
+        "bytes": 502,
+        "sha256": "cf961682549ebc6d933d24854c8703852bfcd28c221bff2803d31fb0e2398b80"
+      }
+    },
+    "objects": 1,
+    "polygons": 6,
+    "record": 8,
+    "roundtrip_byte_identical": true,
+    "source": "AREA10/A003.GAM",
+    "source_bytes": 500,
+    "source_offset": 43360,
+    "source_sha256": "104649f8157b42d801bf3fabacfcc07aab47d5591f99849561f2a4f990545154"
+  },
+  {
+    "area": "AREA10",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 0,
+    "kind": 84,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 3162,
+        "sha256": "d978c0241ad6ff01a89d712b8bbeefe05e03fa92132d560872c866420c21dd67"
+      },
+      "indexed": {
+        "bytes": 3174,
+        "sha256": "e59de7eaa86da943a72817980374324ab3d0fc7db14e864f70a155ea1a8880ac"
+      },
+      "packed": {
+        "bytes": 2859,
+        "sha256": "fb036e2bb4898b46b1110686dd90897778dc26da06e6177198082b1899008729"
+      }
+    },
+    "objects": 3,
+    "polygons": 101,
+    "record": 9,
+    "roundtrip_byte_identical": true,
+    "source": "AREA10/A003.GAM",
+    "source_bytes": 4028,
+    "source_offset": 43860,
+    "source_sha256": "e7824e2883be0706171f3c599678d479b391ec1c0929d8d0063e6ce92de1ffc6"
+  },
+  {
+    "area": "AREA10",
+    "classification": "static_candidate",
+    "group": 1,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 100890,
+        "sha256": "ae6d85339dbf2a478c9632855f5eb6a4d072d11b21cfe3b890268d0dfc804e03"
+      },
+      "indexed": {
+        "bytes": 81832,
+        "sha256": "bee71606f0ffd02234f7ab99b9d463ff8005012c373e7a48b3f7a25b2a4e840b"
+      },
+      "packed": {
+        "bytes": 74464,
+        "sha256": "15cb7e4d3636b03ff5f5b6e7a7b5ee4f5a75da99715a8ebe831f06b6dea291ff"
+      }
+    },
+    "objects": 93,
+    "polygons": 2248,
+    "record": 6,
+    "roundtrip_byte_identical": true,
+    "source": "AREA10/D005.GAM",
+    "source_bytes": 114532,
+    "source_offset": 0,
+    "source_sha256": "9c43b8ac7daff094b11849ef4a42f895e525fc3e6277f3e6ac874e408ee142bc"
+  },
+  {
+    "area": "AREA10",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 1,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 10726,
+        "sha256": "b56c5543698d3cf1e9c8c00286361d8c3eb5b04a738f1ed538eaba0f3cbf2bf0"
+      },
+      "indexed": {
+        "bytes": 9918,
+        "sha256": "5eddf551d3bb5028f6e12fbe483dfaa450d5bea15eb81131a73fb4b5d6971143"
+      },
+      "packed": {
+        "bytes": 9225,
+        "sha256": "9983e351f6740cab83e0219ee6ba6d192e330b4684dbc6ae608360113c6f1fc2"
+      }
+    },
+    "objects": 16,
+    "polygons": 220,
+    "record": 7,
+    "roundtrip_byte_identical": true,
+    "source": "AREA10/D005.GAM",
+    "source_bytes": 11508,
+    "source_offset": 114532,
+    "source_sha256": "bf04a112c1184a0eeb8b1d3417cfa5b53d4219a79e7c6d8a8dc10ffba7a173c1"
+  },
+  {
+    "area": "AREA10",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 1,
+    "kind": 82,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 5216,
+        "sha256": "2ac4f094338ba85df41eee686a5fcc07b2bea2d34d691955b8c71503da033d69"
+      },
+      "indexed": {
+        "bytes": 3384,
+        "sha256": "9e17fd52a43245ef6ab3fd0daff15bf162a635e15e81582ae44f4fa7047c3873"
+      },
+      "packed": {
+        "bytes": 3054,
+        "sha256": "6c0ce6aa8ade18eb89d062d66a4cc055a9c81fa6dd62a891b56ddccc11d57670"
+      }
+    },
+    "objects": 1,
+    "polygons": 110,
+    "record": 8,
+    "roundtrip_byte_identical": true,
+    "source": "AREA10/D005.GAM",
+    "source_bytes": 4680,
+    "source_offset": 126040,
+    "source_sha256": "735f0513688e4e36b4fa55620e1d93c84339c321cfa0eb089ee08997f1a0d2e9"
+  },
+  {
+    "area": "AREA10",
+    "classification": "static_candidate",
+    "group": 2,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 28836,
+        "sha256": "51de4002d2e3bdadeda51ced8136123dfa5c72e509de4b28fea6181973702547"
+      },
+      "indexed": {
+        "bytes": 22782,
+        "sha256": "b5e92ce792996725133f6f8b865663cbd37bc8f666cb08d07959bbac425a432c"
+      },
+      "packed": {
+        "bytes": 21017,
+        "sha256": "288b83f816513488f12a17696a0861db6c57f1359284528ff7acf8098ecc5afe"
+      }
+    },
+    "objects": 18,
+    "polygons": 640,
+    "record": 6,
+    "roundtrip_byte_identical": true,
+    "source": "AREA10/D105.GAM",
+    "source_bytes": 29744,
+    "source_offset": 0,
+    "source_sha256": "9c2f9bab35574491ac85b4cf7e72682cbc6ad2338dc543729c8529061671e784"
+  },
+  {
+    "area": "AREA10",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 2,
+    "kind": 82,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 8322,
+        "sha256": "a7668a3670a8d0aee040be9d1c0a699517f70676e8ecd30e667db7d096cf4a40"
+      },
+      "indexed": {
+        "bytes": 6236,
+        "sha256": "85943b12a7a0f2962e8da5e9d33cb41794640d4a9b2bf7e6684cfb06c092432b"
+      },
+      "packed": {
+        "bytes": 5786,
+        "sha256": "aa9706a0e0a0b4376d2adb393cea0237e683b33283ca6f6dcd3dbde7622d341e"
+      }
+    },
+    "objects": 4,
+    "polygons": 172,
+    "record": 7,
+    "roundtrip_byte_identical": true,
+    "source": "AREA10/D105.GAM",
+    "source_bytes": 8272,
+    "source_offset": 29744,
+    "source_sha256": "63ae59295960600d2acacd5d663c63fcd3c269d2f235a802ff057a223a7724c3"
+  },
+  {
+    "area": "AREA10",
+    "classification": "static_candidate",
+    "group": 3,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 63526,
+        "sha256": "0e9b3dd7df756267d207e6af44000a1e4b843ca9fac5d1e144b60b55b2159518"
+      },
+      "indexed": {
+        "bytes": 50404,
+        "sha256": "50799cb61b3c984c42c72ffc963e604da171fffc774d09a345f463905cece601"
+      },
+      "packed": {
+        "bytes": 46184,
+        "sha256": "cf4eb0ec67d0ecaad60f7512ea98a9212b1c8eebbca086a0795123601716adaf"
+      }
+    },
+    "objects": 25,
+    "polygons": 1410,
+    "record": 5,
+    "roundtrip_byte_identical": true,
+    "source": "AREA10/D204.GAM",
+    "source_bytes": 64936,
+    "source_offset": 0,
+    "source_sha256": "87120d0a8afd7c67c9b896ee02fe46f0bd9904f1e860a79b17be678b894558e4"
+  },
+  {
+    "area": "AREA10",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 3,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 6706,
+        "sha256": "1310a2c33985b4f93099cee9565c805ff2f7e9cbe1091e0f81872be900043678"
+      },
+      "indexed": {
+        "bytes": 7048,
+        "sha256": "cca8e949854fb28215d15fcc6115aead581ae0d78d7d775e4c7f32e2b44f06c8"
+      },
+      "packed": {
+        "bytes": 6353,
+        "sha256": "62a0e897a066c81ddb3692b7c8ba89cc4a50199f02d3ffd7e59552e934efe084"
+      }
+    },
+    "objects": 8,
+    "polygons": 164,
+    "record": 6,
+    "roundtrip_byte_identical": true,
+    "source": "AREA10/D204.GAM",
+    "source_bytes": 10116,
+    "source_offset": 64936,
+    "source_sha256": "0eba7bb7955ace01d6ce626e62bb56524c94fba9569ea6f099d789d82cadec40"
+  },
+  {
+    "area": "AREA10",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 3,
+    "kind": 82,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 5268,
+        "sha256": "29cc1e6943719bc47c661d139e9a38949f4688eb8a0be64414d780dd62a965fd"
+      },
+      "indexed": {
+        "bytes": 3674,
+        "sha256": "09fec3d7d02e5ece123da7d078676775f474380c7b264d27bd795c5d60e4c1b9"
+      },
+      "packed": {
+        "bytes": 3252,
+        "sha256": "b067ba1ef63b0fc09709574954095663cbc6ac7c23b7fe7555d53d9df81b7efc"
+      }
+    },
+    "objects": 1,
+    "polygons": 112,
+    "record": 7,
+    "roundtrip_byte_identical": true,
+    "source": "AREA10/D204.GAM",
+    "source_bytes": 5012,
+    "source_offset": 75052,
+    "source_sha256": "a8129c40e3b65a196dbef430becf9a75e0422406c148bfe05c15086ed7770204"
+  },
+  {
+    "area": "AREA10",
+    "classification": "static_candidate",
+    "group": 4,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 165882,
+        "sha256": "3f035aad221954c4240023d2e9923fc3dabeec8b4582328e6e684f7cea6a89e2"
+      },
+      "indexed": {
+        "bytes": 130666,
+        "sha256": "38278dd9b3724d6f848d35c1c68f0b74d6aa1a39f5c057ad379fbc1ba6c2cc85"
+      },
+      "packed": {
+        "bytes": 123436,
+        "sha256": "61faf50c846996b62f3142181b8a90597059ec92e92a427d7c66e628be228081"
+      }
+    },
+    "objects": 150,
+    "polygons": 3659,
+    "record": 4,
+    "roundtrip_byte_identical": true,
+    "source": "AREA10/D303.GAM",
+    "source_bytes": 173712,
+    "source_offset": 0,
+    "source_sha256": "b75f7b2782f30b202b3839690e63661ce97fcb5f766257ec415431c1b609e217"
+  },
+  {
+    "area": "AREA10",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 4,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 34756,
+        "sha256": "dd6eb46d00f6992f4db9043eca099911eadf43aa4aa85c06dc7134a57a93603e"
+      },
+      "indexed": {
+        "bytes": 26682,
+        "sha256": "2331d0d5010b54e017a53d785b3627ccbfa7fdda23652999c3efc5e938e7acc5"
+      },
+      "packed": {
+        "bytes": 24265,
+        "sha256": "2ffa13427b8de82e21ad127b8419efe276a03cd7e82e0afe1fd3a996fa90cff7"
+      }
+    },
+    "objects": 10,
+    "polygons": 856,
+    "record": 5,
+    "roundtrip_byte_identical": true,
+    "source": "AREA10/D303.GAM",
+    "source_bytes": 40976,
+    "source_offset": 173712,
+    "source_sha256": "4a29a11e675ff7bdfd3f123b23c9db914599b4e51b34ac0cde5a4dd58ef433a6"
+  },
+  {
+    "area": "AREA10",
+    "classification": "static_candidate",
+    "group": 5,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 100374,
+        "sha256": "01a9ef9e750b48caa4e44ff3bc195d80fe19065453651f14900cd363ed7e1fa7"
+      },
+      "indexed": {
+        "bytes": 81316,
+        "sha256": "4746a6263a4204a0967f839aee87a204f5bc6a9d57d1a23f2257422b35c8bb14"
+      },
+      "packed": {
+        "bytes": 73948,
+        "sha256": "953b002a1335f409c7e4fac6cbe026c383e1ed00d8fa56392ae6c74612993922"
+      }
+    },
+    "objects": 93,
+    "polygons": 2248,
+    "record": 6,
+    "roundtrip_byte_identical": true,
+    "source": "AREA10/D405.GAM",
+    "source_bytes": 112708,
+    "source_offset": 0,
+    "source_sha256": "dcf0067831db1915fc31cd747f6bec7f88a55c40207636c8926413706c41b8fd"
+  },
+  {
+    "area": "AREA10",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 5,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 10726,
+        "sha256": "b56c5543698d3cf1e9c8c00286361d8c3eb5b04a738f1ed538eaba0f3cbf2bf0"
+      },
+      "indexed": {
+        "bytes": 9918,
+        "sha256": "5eddf551d3bb5028f6e12fbe483dfaa450d5bea15eb81131a73fb4b5d6971143"
+      },
+      "packed": {
+        "bytes": 9225,
+        "sha256": "9983e351f6740cab83e0219ee6ba6d192e330b4684dbc6ae608360113c6f1fc2"
+      }
+    },
+    "objects": 16,
+    "polygons": 220,
+    "record": 7,
+    "roundtrip_byte_identical": true,
+    "source": "AREA10/D405.GAM",
+    "source_bytes": 11508,
+    "source_offset": 112708,
+    "source_sha256": "bf04a112c1184a0eeb8b1d3417cfa5b53d4219a79e7c6d8a8dc10ffba7a173c1"
+  },
+  {
+    "area": "AREA10",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 5,
+    "kind": 82,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 5216,
+        "sha256": "2ac4f094338ba85df41eee686a5fcc07b2bea2d34d691955b8c71503da033d69"
+      },
+      "indexed": {
+        "bytes": 3384,
+        "sha256": "9e17fd52a43245ef6ab3fd0daff15bf162a635e15e81582ae44f4fa7047c3873"
+      },
+      "packed": {
+        "bytes": 3054,
+        "sha256": "6c0ce6aa8ade18eb89d062d66a4cc055a9c81fa6dd62a891b56ddccc11d57670"
+      }
+    },
+    "objects": 1,
+    "polygons": 110,
+    "record": 8,
+    "roundtrip_byte_identical": true,
+    "source": "AREA10/D405.GAM",
+    "source_bytes": 4680,
+    "source_offset": 124216,
+    "source_sha256": "735f0513688e4e36b4fa55620e1d93c84339c321cfa0eb089ee08997f1a0d2e9"
+  },
+  {
+    "area": "AREA10",
+    "classification": "static_candidate",
+    "group": 6,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 28716,
+        "sha256": "ce8419ebb2faae158bf7e2d5f16d99372deac3255a05eafc4a821274d9e474a6"
+      },
+      "indexed": {
+        "bytes": 22662,
+        "sha256": "ea29ccb9b4b3e247ee478ae7e55fe2dab252c847127fc867ae47fae9c4e61517"
+      },
+      "packed": {
+        "bytes": 20897,
+        "sha256": "742943af0e7a7d1bffa982a01cfce28a3ccf22399265156271c1275de22e2dc8"
+      }
+    },
+    "objects": 18,
+    "polygons": 640,
+    "record": 6,
+    "roundtrip_byte_identical": true,
+    "source": "AREA10/D505.GAM",
+    "source_bytes": 29480,
+    "source_offset": 0,
+    "source_sha256": "49a893b6aa21106aacdebb8e9e6b0e82355c8e83615177751637e3ab7b9a1d6c"
+  },
+  {
+    "area": "AREA10",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 6,
+    "kind": 82,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 8322,
+        "sha256": "a7668a3670a8d0aee040be9d1c0a699517f70676e8ecd30e667db7d096cf4a40"
+      },
+      "indexed": {
+        "bytes": 6236,
+        "sha256": "85943b12a7a0f2962e8da5e9d33cb41794640d4a9b2bf7e6684cfb06c092432b"
+      },
+      "packed": {
+        "bytes": 5786,
+        "sha256": "aa9706a0e0a0b4376d2adb393cea0237e683b33283ca6f6dcd3dbde7622d341e"
+      }
+    },
+    "objects": 4,
+    "polygons": 172,
+    "record": 7,
+    "roundtrip_byte_identical": true,
+    "source": "AREA10/D505.GAM",
+    "source_bytes": 8272,
+    "source_offset": 29480,
+    "source_sha256": "63ae59295960600d2acacd5d663c63fcd3c269d2f235a802ff057a223a7724c3"
+  },
+  {
+    "area": "AREA10",
+    "classification": "static_candidate",
+    "group": 7,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 63526,
+        "sha256": "0e9b3dd7df756267d207e6af44000a1e4b843ca9fac5d1e144b60b55b2159518"
+      },
+      "indexed": {
+        "bytes": 50404,
+        "sha256": "50799cb61b3c984c42c72ffc963e604da171fffc774d09a345f463905cece601"
+      },
+      "packed": {
+        "bytes": 46184,
+        "sha256": "cf4eb0ec67d0ecaad60f7512ea98a9212b1c8eebbca086a0795123601716adaf"
+      }
+    },
+    "objects": 25,
+    "polygons": 1410,
+    "record": 5,
+    "roundtrip_byte_identical": true,
+    "source": "AREA10/D604.GAM",
+    "source_bytes": 64936,
+    "source_offset": 0,
+    "source_sha256": "87120d0a8afd7c67c9b896ee02fe46f0bd9904f1e860a79b17be678b894558e4"
+  },
+  {
+    "area": "AREA10",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 7,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 6706,
+        "sha256": "1310a2c33985b4f93099cee9565c805ff2f7e9cbe1091e0f81872be900043678"
+      },
+      "indexed": {
+        "bytes": 7048,
+        "sha256": "cca8e949854fb28215d15fcc6115aead581ae0d78d7d775e4c7f32e2b44f06c8"
+      },
+      "packed": {
+        "bytes": 6353,
+        "sha256": "62a0e897a066c81ddb3692b7c8ba89cc4a50199f02d3ffd7e59552e934efe084"
+      }
+    },
+    "objects": 8,
+    "polygons": 164,
+    "record": 6,
+    "roundtrip_byte_identical": true,
+    "source": "AREA10/D604.GAM",
+    "source_bytes": 10116,
+    "source_offset": 64936,
+    "source_sha256": "0eba7bb7955ace01d6ce626e62bb56524c94fba9569ea6f099d789d82cadec40"
+  },
+  {
+    "area": "AREA10",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 7,
+    "kind": 82,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 5268,
+        "sha256": "29cc1e6943719bc47c661d139e9a38949f4688eb8a0be64414d780dd62a965fd"
+      },
+      "indexed": {
+        "bytes": 3674,
+        "sha256": "09fec3d7d02e5ece123da7d078676775f474380c7b264d27bd795c5d60e4c1b9"
+      },
+      "packed": {
+        "bytes": 3252,
+        "sha256": "b067ba1ef63b0fc09709574954095663cbc6ac7c23b7fe7555d53d9df81b7efc"
+      }
+    },
+    "objects": 1,
+    "polygons": 112,
+    "record": 7,
+    "roundtrip_byte_identical": true,
+    "source": "AREA10/D604.GAM",
+    "source_bytes": 5012,
+    "source_offset": 75052,
+    "source_sha256": "a8129c40e3b65a196dbef430becf9a75e0422406c148bfe05c15086ed7770204"
+  },
+  {
+    "area": "AREA10",
+    "classification": "static_candidate",
+    "group": 8,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 144366,
+        "sha256": "d77f06d25daa7ceeb3fc832505484709e77b52203c7acf810f0309ba2e9e2555"
+      },
+      "indexed": {
+        "bytes": 111834,
+        "sha256": "6bee0f97d102c9df2f67a076b6b9838fdfb43e3c6d198f3a77469e1e27eb9fdb"
+      },
+      "packed": {
+        "bytes": 105780,
+        "sha256": "71f9d262572f63b3766399640c43d117c614796070fe616d470bc34fbbe43392"
+      }
+    },
+    "objects": 150,
+    "polygons": 3050,
+    "record": 4,
+    "roundtrip_byte_identical": true,
+    "source": "AREA10/D703.GAM",
+    "source_bytes": 147568,
+    "source_offset": 0,
+    "source_sha256": "b0a17c30172ca8b1378663e68e0424a25a1ea62dfdc6e518d20d6bb58f0b65aa"
+  },
+  {
+    "area": "AREA10",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 8,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 34756,
+        "sha256": "dd6eb46d00f6992f4db9043eca099911eadf43aa4aa85c06dc7134a57a93603e"
+      },
+      "indexed": {
+        "bytes": 26682,
+        "sha256": "2331d0d5010b54e017a53d785b3627ccbfa7fdda23652999c3efc5e938e7acc5"
+      },
+      "packed": {
+        "bytes": 24265,
+        "sha256": "2ffa13427b8de82e21ad127b8419efe276a03cd7e82e0afe1fd3a996fa90cff7"
+      }
+    },
+    "objects": 10,
+    "polygons": 856,
+    "record": 5,
+    "roundtrip_byte_identical": true,
+    "source": "AREA10/D703.GAM",
+    "source_bytes": 40976,
+    "source_offset": 147568,
+    "source_sha256": "4a29a11e675ff7bdfd3f123b23c9db914599b4e51b34ac0cde5a4dd58ef433a6"
+  },
+  {
+    "area": "AREA11",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 0,
+    "kind": 83,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 536,
+        "sha256": "acbb37a3485e4214b1e41b7e5379f8342d58dac9503d7f73b56266a52180a81b"
+      },
+      "indexed": {
+        "bytes": 536,
+        "sha256": "4cc09596ce9a9dd2f19f1cc52b46a2b7bafbea20d8e097b95bf00d8bf59c6572"
+      },
+      "packed": {
+        "bytes": 502,
+        "sha256": "cf961682549ebc6d933d24854c8703852bfcd28c221bff2803d31fb0e2398b80"
+      }
+    },
+    "objects": 1,
+    "polygons": 6,
+    "record": 5,
+    "roundtrip_byte_identical": true,
+    "source": "AREA11/A002.GAM",
+    "source_bytes": 500,
+    "source_offset": 30348,
+    "source_sha256": "104649f8157b42d801bf3fabacfcc07aab47d5591f99849561f2a4f990545154"
+  },
+  {
+    "area": "AREA11",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 0,
+    "kind": 84,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 3162,
+        "sha256": "d978c0241ad6ff01a89d712b8bbeefe05e03fa92132d560872c866420c21dd67"
+      },
+      "indexed": {
+        "bytes": 3174,
+        "sha256": "e59de7eaa86da943a72817980374324ab3d0fc7db14e864f70a155ea1a8880ac"
+      },
+      "packed": {
+        "bytes": 2859,
+        "sha256": "fb036e2bb4898b46b1110686dd90897778dc26da06e6177198082b1899008729"
+      }
+    },
+    "objects": 3,
+    "polygons": 101,
+    "record": 6,
+    "roundtrip_byte_identical": true,
+    "source": "AREA11/A002.GAM",
+    "source_bytes": 4028,
+    "source_offset": 30848,
+    "source_sha256": "e7824e2883be0706171f3c599678d479b391ec1c0929d8d0063e6ce92de1ffc6"
+  },
+  {
+    "area": "AREA11",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 2,
+    "kind": 84,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 3162,
+        "sha256": "d978c0241ad6ff01a89d712b8bbeefe05e03fa92132d560872c866420c21dd67"
+      },
+      "indexed": {
+        "bytes": 3174,
+        "sha256": "e59de7eaa86da943a72817980374324ab3d0fc7db14e864f70a155ea1a8880ac"
+      },
+      "packed": {
+        "bytes": 2859,
+        "sha256": "fb036e2bb4898b46b1110686dd90897778dc26da06e6177198082b1899008729"
+      }
+    },
+    "objects": 3,
+    "polygons": 101,
+    "record": 7,
+    "roundtrip_byte_identical": true,
+    "source": "AREA11/D104.GAM",
+    "source_bytes": 4028,
+    "source_offset": 13012,
+    "source_sha256": "e7824e2883be0706171f3c599678d479b391ec1c0929d8d0063e6ce92de1ffc6"
+  },
+  {
+    "area": "AREA11",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 2,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 30216,
+        "sha256": "b5b453d7d88bb558e576175a3fdf32a616713d7cd289be7f0294dd1a3adfc35c"
+      },
+      "indexed": {
+        "bytes": 35998,
+        "sha256": "24cdf0929c6cf5b4e4e114f331a15925fa3543df692245d795ba9270c0e3e5c7"
+      },
+      "packed": {
+        "bytes": 33747,
+        "sha256": "7a42502c89b00b3670f877acca1113afd7af7135f99ea96bff3cfea4e69e96d1"
+      }
+    },
+    "objects": 8,
+    "polygons": 1418,
+    "record": 8,
+    "roundtrip_byte_identical": true,
+    "source": "AREA11/D104.GAM",
+    "source_bytes": 84312,
+    "source_offset": 17040,
+    "source_sha256": "bf6493d9d4809f3d75c1e026ccf98c017879e8d2c83bef2c05e1845e7dc59a4b"
+  },
+  {
+    "area": "AREA11",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 3,
+    "kind": 84,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 3162,
+        "sha256": "d978c0241ad6ff01a89d712b8bbeefe05e03fa92132d560872c866420c21dd67"
+      },
+      "indexed": {
+        "bytes": 3174,
+        "sha256": "e59de7eaa86da943a72817980374324ab3d0fc7db14e864f70a155ea1a8880ac"
+      },
+      "packed": {
+        "bytes": 2859,
+        "sha256": "fb036e2bb4898b46b1110686dd90897778dc26da06e6177198082b1899008729"
+      }
+    },
+    "objects": 3,
+    "polygons": 101,
+    "record": 6,
+    "roundtrip_byte_identical": true,
+    "source": "AREA11/D204.GAM",
+    "source_bytes": 4028,
+    "source_offset": 0,
+    "source_sha256": "e7824e2883be0706171f3c599678d479b391ec1c0929d8d0063e6ce92de1ffc6"
+  },
+  {
+    "area": "AREA12",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 0,
+    "kind": 83,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 536,
+        "sha256": "acbb37a3485e4214b1e41b7e5379f8342d58dac9503d7f73b56266a52180a81b"
+      },
+      "indexed": {
+        "bytes": 536,
+        "sha256": "4cc09596ce9a9dd2f19f1cc52b46a2b7bafbea20d8e097b95bf00d8bf59c6572"
+      },
+      "packed": {
+        "bytes": 502,
+        "sha256": "cf961682549ebc6d933d24854c8703852bfcd28c221bff2803d31fb0e2398b80"
+      }
+    },
+    "objects": 1,
+    "polygons": 6,
+    "record": 9,
+    "roundtrip_byte_identical": true,
+    "source": "AREA12/A006.GAM",
+    "source_bytes": 500,
+    "source_offset": 28284,
+    "source_sha256": "104649f8157b42d801bf3fabacfcc07aab47d5591f99849561f2a4f990545154"
+  },
+  {
+    "area": "AREA12",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 0,
+    "kind": 84,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 3162,
+        "sha256": "d978c0241ad6ff01a89d712b8bbeefe05e03fa92132d560872c866420c21dd67"
+      },
+      "indexed": {
+        "bytes": 3174,
+        "sha256": "e59de7eaa86da943a72817980374324ab3d0fc7db14e864f70a155ea1a8880ac"
+      },
+      "packed": {
+        "bytes": 2859,
+        "sha256": "fb036e2bb4898b46b1110686dd90897778dc26da06e6177198082b1899008729"
+      }
+    },
+    "objects": 3,
+    "polygons": 101,
+    "record": 13,
+    "roundtrip_byte_identical": true,
+    "source": "AREA12/A006.GAM",
+    "source_bytes": 4028,
+    "source_offset": 48140,
+    "source_sha256": "e7824e2883be0706171f3c599678d479b391ec1c0929d8d0063e6ce92de1ffc6"
+  },
+  {
+    "area": "AREA12",
+    "classification": "static_candidate",
+    "group": 1,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 178194,
+        "sha256": "a027632ecbfbee62dd973929d4ba823601a08723bb51e9d70a0a532100ab0da9"
+      },
+      "indexed": {
+        "bytes": 139788,
+        "sha256": "6b3362bd83f981c4e6dd92bfdaabaf8ff0066e97f0f140b3d854cbd192c50a59"
+      },
+      "packed": {
+        "bytes": 133410,
+        "sha256": "c8cad3be2080a94a43946d9c86503eaa14b2c400405cb0b519d619750ec2a250"
+      }
+    },
+    "objects": 240,
+    "polygons": 3679,
+    "record": 2,
+    "roundtrip_byte_identical": true,
+    "source": "AREA12/D001.GAM",
+    "source_bytes": 186704,
+    "source_offset": 0,
+    "source_sha256": "47e0a9ad76556f017ddceba50c04db5faa25c23031b84039116dbbca9175619d"
+  },
+  {
+    "area": "AREA12",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 1,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 13508,
+        "sha256": "bd6d11bba02b32ace49f4a6ab792ebfe65aeb379c524d95e45db0698b67616f8"
+      },
+      "indexed": {
+        "bytes": 10896,
+        "sha256": "750be76b83ae57154ec2ee72814436d6240948a28c2b859a61df3b869eeef338"
+      },
+      "packed": {
+        "bytes": 10029,
+        "sha256": "41d0aea81820b766136f2d43b42a7460c3d0f8342fca26f7cf251f8c95a7271a"
+      }
+    },
+    "objects": 28,
+    "polygons": 303,
+    "record": 3,
+    "roundtrip_byte_identical": true,
+    "source": "AREA12/D002.GAM",
+    "source_bytes": 15384,
+    "source_offset": 0,
+    "source_sha256": "4c6fd7c39c9bddb030865066aa20c0d39dc064bec621db9cc4b298d378334ff6"
+  },
+  {
+    "area": "AREA12",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 1,
+    "kind": 82,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 16962,
+        "sha256": "31074c01f7c3c1e9e15f127a89bb2f02fac7f3d7657b06f8d3bc85547f65b653"
+      },
+      "indexed": {
+        "bytes": 10920,
+        "sha256": "5085ef52976dab98a651523cff2d309e6783f6ccd466852f5cb4a2b0afb2bc31"
+      },
+      "packed": {
+        "bytes": 10030,
+        "sha256": "985f6b33071fba814c9439cfdec5e107691fa4a2467c49dd118f3f88b3ffbb13"
+      }
+    },
+    "objects": 2,
+    "polygons": 365,
+    "record": 4,
+    "roundtrip_byte_identical": true,
+    "source": "AREA12/D002.GAM",
+    "source_bytes": 14736,
+    "source_offset": 15384,
+    "source_sha256": "d6ff8748dff908aa5f945e5192566e72437d2ce3f709455650006c30e87505f0"
+  },
+  {
+    "area": "AREA12",
+    "classification": "static_candidate",
+    "group": 2,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 178194,
+        "sha256": "a027632ecbfbee62dd973929d4ba823601a08723bb51e9d70a0a532100ab0da9"
+      },
+      "indexed": {
+        "bytes": 139788,
+        "sha256": "6b3362bd83f981c4e6dd92bfdaabaf8ff0066e97f0f140b3d854cbd192c50a59"
+      },
+      "packed": {
+        "bytes": 133410,
+        "sha256": "c8cad3be2080a94a43946d9c86503eaa14b2c400405cb0b519d619750ec2a250"
+      }
+    },
+    "objects": 240,
+    "polygons": 3679,
+    "record": 2,
+    "roundtrip_byte_identical": true,
+    "source": "AREA12/D101.GAM",
+    "source_bytes": 186704,
+    "source_offset": 0,
+    "source_sha256": "47e0a9ad76556f017ddceba50c04db5faa25c23031b84039116dbbca9175619d"
+  },
+  {
+    "area": "AREA12",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 2,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 13508,
+        "sha256": "bd6d11bba02b32ace49f4a6ab792ebfe65aeb379c524d95e45db0698b67616f8"
+      },
+      "indexed": {
+        "bytes": 10896,
+        "sha256": "750be76b83ae57154ec2ee72814436d6240948a28c2b859a61df3b869eeef338"
+      },
+      "packed": {
+        "bytes": 10029,
+        "sha256": "41d0aea81820b766136f2d43b42a7460c3d0f8342fca26f7cf251f8c95a7271a"
+      }
+    },
+    "objects": 28,
+    "polygons": 303,
+    "record": 3,
+    "roundtrip_byte_identical": true,
+    "source": "AREA12/D102.GAM",
+    "source_bytes": 15384,
+    "source_offset": 0,
+    "source_sha256": "4c6fd7c39c9bddb030865066aa20c0d39dc064bec621db9cc4b298d378334ff6"
+  },
+  {
+    "area": "AREA12",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 2,
+    "kind": 82,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 16962,
+        "sha256": "31074c01f7c3c1e9e15f127a89bb2f02fac7f3d7657b06f8d3bc85547f65b653"
+      },
+      "indexed": {
+        "bytes": 10920,
+        "sha256": "5085ef52976dab98a651523cff2d309e6783f6ccd466852f5cb4a2b0afb2bc31"
+      },
+      "packed": {
+        "bytes": 10030,
+        "sha256": "985f6b33071fba814c9439cfdec5e107691fa4a2467c49dd118f3f88b3ffbb13"
+      }
+    },
+    "objects": 2,
+    "polygons": 365,
+    "record": 4,
+    "roundtrip_byte_identical": true,
+    "source": "AREA12/D102.GAM",
+    "source_bytes": 14736,
+    "source_offset": 15384,
+    "source_sha256": "d6ff8748dff908aa5f945e5192566e72437d2ce3f709455650006c30e87505f0"
+  },
+  {
+    "area": "AREA12",
+    "classification": "static_candidate",
+    "group": 3,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 170534,
+        "sha256": "58ea341c85c0ce305a9092ca5558c6384764c0c502b07f597823e0550ad2b296"
+      },
+      "indexed": {
+        "bytes": 134668,
+        "sha256": "b1fbdd6a14dbdf9f435863776056e9f2017ae30741af76557662b2e0727b0f1b"
+      },
+      "packed": {
+        "bytes": 128642,
+        "sha256": "4bff4e2f1604f19a1c36f60ade2c62136e7441bc004451c3dba42fbbebec5ac8"
+      }
+    },
+    "objects": 192,
+    "polygons": 3513,
+    "record": 2,
+    "roundtrip_byte_identical": true,
+    "source": "AREA12/D201.GAM",
+    "source_bytes": 177952,
+    "source_offset": 0,
+    "source_sha256": "81c412b4808eed9daf07d70e27e11cfc623ebd4d6d2cfa2483a959d865f1258a"
+  },
+  {
+    "area": "AREA12",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 3,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 13508,
+        "sha256": "bd6d11bba02b32ace49f4a6ab792ebfe65aeb379c524d95e45db0698b67616f8"
+      },
+      "indexed": {
+        "bytes": 10896,
+        "sha256": "750be76b83ae57154ec2ee72814436d6240948a28c2b859a61df3b869eeef338"
+      },
+      "packed": {
+        "bytes": 10029,
+        "sha256": "41d0aea81820b766136f2d43b42a7460c3d0f8342fca26f7cf251f8c95a7271a"
+      }
+    },
+    "objects": 28,
+    "polygons": 303,
+    "record": 3,
+    "roundtrip_byte_identical": true,
+    "source": "AREA12/D202.GAM",
+    "source_bytes": 15384,
+    "source_offset": 0,
+    "source_sha256": "4c6fd7c39c9bddb030865066aa20c0d39dc064bec621db9cc4b298d378334ff6"
+  },
+  {
+    "area": "AREA12",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 3,
+    "kind": 82,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 16962,
+        "sha256": "31074c01f7c3c1e9e15f127a89bb2f02fac7f3d7657b06f8d3bc85547f65b653"
+      },
+      "indexed": {
+        "bytes": 10920,
+        "sha256": "5085ef52976dab98a651523cff2d309e6783f6ccd466852f5cb4a2b0afb2bc31"
+      },
+      "packed": {
+        "bytes": 10030,
+        "sha256": "985f6b33071fba814c9439cfdec5e107691fa4a2467c49dd118f3f88b3ffbb13"
+      }
+    },
+    "objects": 2,
+    "polygons": 365,
+    "record": 4,
+    "roundtrip_byte_identical": true,
+    "source": "AREA12/D202.GAM",
+    "source_bytes": 14736,
+    "source_offset": 15384,
+    "source_sha256": "d6ff8748dff908aa5f945e5192566e72437d2ce3f709455650006c30e87505f0"
+  },
+  {
+    "area": "AREA12",
+    "classification": "static_candidate",
+    "group": 4,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 170534,
+        "sha256": "58ea341c85c0ce305a9092ca5558c6384764c0c502b07f597823e0550ad2b296"
+      },
+      "indexed": {
+        "bytes": 134668,
+        "sha256": "b1fbdd6a14dbdf9f435863776056e9f2017ae30741af76557662b2e0727b0f1b"
+      },
+      "packed": {
+        "bytes": 128642,
+        "sha256": "4bff4e2f1604f19a1c36f60ade2c62136e7441bc004451c3dba42fbbebec5ac8"
+      }
+    },
+    "objects": 192,
+    "polygons": 3513,
+    "record": 2,
+    "roundtrip_byte_identical": true,
+    "source": "AREA12/D301.GAM",
+    "source_bytes": 177952,
+    "source_offset": 0,
+    "source_sha256": "81c412b4808eed9daf07d70e27e11cfc623ebd4d6d2cfa2483a959d865f1258a"
+  },
+  {
+    "area": "AREA12",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 4,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 13508,
+        "sha256": "bd6d11bba02b32ace49f4a6ab792ebfe65aeb379c524d95e45db0698b67616f8"
+      },
+      "indexed": {
+        "bytes": 10896,
+        "sha256": "750be76b83ae57154ec2ee72814436d6240948a28c2b859a61df3b869eeef338"
+      },
+      "packed": {
+        "bytes": 10029,
+        "sha256": "41d0aea81820b766136f2d43b42a7460c3d0f8342fca26f7cf251f8c95a7271a"
+      }
+    },
+    "objects": 28,
+    "polygons": 303,
+    "record": 3,
+    "roundtrip_byte_identical": true,
+    "source": "AREA12/D302.GAM",
+    "source_bytes": 15384,
+    "source_offset": 0,
+    "source_sha256": "4c6fd7c39c9bddb030865066aa20c0d39dc064bec621db9cc4b298d378334ff6"
+  },
+  {
+    "area": "AREA12",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 4,
+    "kind": 82,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 16962,
+        "sha256": "31074c01f7c3c1e9e15f127a89bb2f02fac7f3d7657b06f8d3bc85547f65b653"
+      },
+      "indexed": {
+        "bytes": 10920,
+        "sha256": "5085ef52976dab98a651523cff2d309e6783f6ccd466852f5cb4a2b0afb2bc31"
+      },
+      "packed": {
+        "bytes": 10030,
+        "sha256": "985f6b33071fba814c9439cfdec5e107691fa4a2467c49dd118f3f88b3ffbb13"
+      }
+    },
+    "objects": 2,
+    "polygons": 365,
+    "record": 4,
+    "roundtrip_byte_identical": true,
+    "source": "AREA12/D302.GAM",
+    "source_bytes": 14736,
+    "source_offset": 15384,
+    "source_sha256": "d6ff8748dff908aa5f945e5192566e72437d2ce3f709455650006c30e87505f0"
+  },
+  {
+    "area": "AREA12",
+    "classification": "static_candidate",
+    "group": 5,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 12422,
+        "sha256": "7995daaaf6403aa5f29a84206cd942acfb0959fdd38a32cb1a78d5d701bb14b2"
+      },
+      "indexed": {
+        "bytes": 10100,
+        "sha256": "c1f04f6c63e86a9fbcb6f1612b5d2d9d22eae30a6104ad0dd160fce862f4a55c"
+      },
+      "packed": {
+        "bytes": 9488,
+        "sha256": "67dbfc0c2875b6638865911e5c430cbf7d5e1c55bc5783b71a5bbf5b35e357bc"
+      }
+    },
+    "objects": 1,
+    "polygons": 305,
+    "record": 2,
+    "roundtrip_byte_identical": true,
+    "source": "AREA12/D401.GAM",
+    "source_bytes": 13184,
+    "source_offset": 0,
+    "source_sha256": "c2813a7c1dea3ebb62f4d2a9d2cc6980df70e41f29bcb7a73e74cb47d19b2958"
+  },
+  {
+    "area": "AREA12",
+    "classification": "static_candidate",
+    "group": 6,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 7930,
+        "sha256": "c5d1e5451686ff539503e641bc2f599cc70db40d862088db61facd290d57cdd9"
+      },
+      "indexed": {
+        "bytes": 5898,
+        "sha256": "c4db426726a66e0bb033db1ba86d38f214db944e6105cec8c76515bf87df30fd"
+      },
+      "packed": {
+        "bytes": 5542,
+        "sha256": "fca4455871302d17cb39bbb60857e90daee59fffb9e52fe9c7af7df9f241ee3e"
+      }
+    },
+    "objects": 1,
+    "polygons": 171,
+    "record": 2,
+    "roundtrip_byte_identical": true,
+    "source": "AREA12/D501.GAM",
+    "source_bytes": 7152,
+    "source_offset": 0,
+    "source_sha256": "3ceac628bf3895b47c4faca865d62e066913dd19db5977fdeb6c0e5fae8566c3"
+  },
+  {
+    "area": "AREA12",
+    "classification": "static_candidate",
+    "group": 7,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 17964,
+        "sha256": "e4f304fb91f0d7248ca33e477a5586d42d5cf0208cc81f373dbc34ed34d29f1a"
+      },
+      "indexed": {
+        "bytes": 15852,
+        "sha256": "61005a8a4d1e9656fd369791004e46a43adb93523e4b07888741615f96745691"
+      },
+      "packed": {
+        "bytes": 14788,
+        "sha256": "3ba58864c963614034545a45b8dd19f60efd3aa2052dfaecbe564cd1b53bd8db"
+      }
+    },
+    "objects": 1,
+    "polygons": 493,
+    "record": 2,
+    "roundtrip_byte_identical": true,
+    "source": "AREA12/D601.GAM",
+    "source_bytes": 21316,
+    "source_offset": 0,
+    "source_sha256": "6e9fa81205ba1a830214101895b7073ee4bc2a9f3abc430a85517a21abffc653"
+  },
+  {
+    "area": "AREA12",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 7,
+    "kind": 82,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 1696,
+        "sha256": "ee6cc416dfbae21a095df79f4a74ec18aab22cab9f1dc749262e86ed4087c693"
+      },
+      "indexed": {
+        "bytes": 1812,
+        "sha256": "a887ab3fe209d2bc637a1fecc054fe009f267e4c33cb187337c43a15ae997cc3"
+      },
+      "packed": {
+        "bytes": 1519,
+        "sha256": "9a2a55230f4f83479c4e0be57448d9e59c062b47bc81ccb4f7b778dbe9f01947"
+      }
+    },
+    "objects": 1,
+    "polygons": 45,
+    "record": 3,
+    "roundtrip_byte_identical": true,
+    "source": "AREA12/D601.GAM",
+    "source_bytes": 2272,
+    "source_offset": 21316,
+    "source_sha256": "152a03d28f519a34a6691427cd24a97d88f6cfbed7877549a32e3d8436a26b40"
+  },
+  {
+    "area": "AREA12",
+    "classification": "static_candidate",
+    "group": 8,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 21110,
+        "sha256": "404d7112045f607e66546527473de417e2c9194c321c22ac411bbb5d3f35d19c"
+      },
+      "indexed": {
+        "bytes": 17904,
+        "sha256": "1a330be3a776c0f102850768599f659295cd9c5f8cf538842601724f39243d91"
+      },
+      "packed": {
+        "bytes": 16778,
+        "sha256": "c961032ead5f85ebbf79eca3a8f28492b336a67e6288208379638114a845430d"
+      }
+    },
+    "objects": 1,
+    "polygons": 547,
+    "record": 2,
+    "roundtrip_byte_identical": true,
+    "source": "AREA12/D701.GAM",
+    "source_bytes": 24172,
+    "source_offset": 0,
+    "source_sha256": "e5a1ea1f1437b89188fe8dd2c596d102d02bb9aca5ae270a87155a0878238905"
+  },
+  {
+    "area": "AREA12",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 8,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 932,
+        "sha256": "fe9da87eb050d23e21db52ec9b7b28a2a3a0da02bd3203803811294e342b1bd1"
+      },
+      "indexed": {
+        "bytes": 922,
+        "sha256": "d9d0fb5343e99261eb280a29efbe55cbd0e64b6942bfbf0673d24fb8ccd5d219"
+      },
+      "packed": {
+        "bytes": 829,
+        "sha256": "736dfa4a61c3e07f71305990f15fc92c658f0347ffa2f1aabac6ed25a91743bb"
+      }
+    },
+    "objects": 1,
+    "polygons": 24,
+    "record": 3,
+    "roundtrip_byte_identical": true,
+    "source": "AREA12/D701.GAM",
+    "source_bytes": 1192,
+    "source_offset": 24172,
+    "source_sha256": "765af1616d78bdfdf5e9ecb2024f8c0622bc442cf46c9efc56db44e93e956633"
+  },
+  {
+    "area": "AREA12",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 8,
+    "kind": 82,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 1712,
+        "sha256": "98e6a0ec6264c3f652256c3cc76c0823c447aabb4e5d8d255323b85c45df0e5e"
+      },
+      "indexed": {
+        "bytes": 1836,
+        "sha256": "2881ac60f7873bd442dfa014773fe9571384b48bb03f401b9e8b72032c83b02f"
+      },
+      "packed": {
+        "bytes": 1528,
+        "sha256": "00e75963a6afc54dfcb96de3aca5a5aafe4040ae6a95f65d9e5f2b8ee2746063"
+      }
+    },
+    "objects": 1,
+    "polygons": 47,
+    "record": 4,
+    "roundtrip_byte_identical": true,
+    "source": "AREA12/D701.GAM",
+    "source_bytes": 2376,
+    "source_offset": 25364,
+    "source_sha256": "21faa3efb4a67aece95352c38ddafdea75349e6f04e688fe07dbe617ab491526"
+  },
+  {
+    "area": "AREA12",
+    "classification": "static_candidate",
+    "group": 9,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 14418,
+        "sha256": "c72b1eaf4ceec000f800039eb5d936b263b43cb1a1475ba0666871556727da37"
+      },
+      "indexed": {
+        "bytes": 11954,
+        "sha256": "07d86e6bd3c52a3a42b529dc97c93838ca7b7a4308e5de981fad36c936487490"
+      },
+      "packed": {
+        "bytes": 11259,
+        "sha256": "51957f73c89bbae0cd8154ff6f973f847465bd265fcaa797480444cd12e2aae9"
+      }
+    },
+    "objects": 1,
+    "polygons": 384,
+    "record": 2,
+    "roundtrip_byte_identical": true,
+    "source": "AREA12/D801.GAM",
+    "source_bytes": 16036,
+    "source_offset": 0,
+    "source_sha256": "a8745e23a1475ff2be1f10728c183694babf3fe29cdb61d905fd577c4f461d42"
+  },
+  {
+    "area": "AREA12",
+    "classification": "static_candidate",
+    "group": 10,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 10536,
+        "sha256": "6342cce7baaf2a04b3afa9171bb57564374bda0c69b432989db5c9865485bde7"
+      },
+      "indexed": {
+        "bytes": 8068,
+        "sha256": "1d6d88dbde5aa3a0a57ce6c82409768aefb7f865ecbb3937d23384dfdf9db7b4"
+      },
+      "packed": {
+        "bytes": 7562,
+        "sha256": "54d98b1fda58afd5b9782d727aabd95ede67de1c91c5bdadafa401f6867c9b14"
+      }
+    },
+    "objects": 1,
+    "polygons": 240,
+    "record": 3,
+    "roundtrip_byte_identical": true,
+    "source": "AREA12/D901.GAM",
+    "source_bytes": 10464,
+    "source_offset": 2920,
+    "source_sha256": "1cbcf4e082861cd4928d66c6323d98d690c56fc6e0806facf762a6a823258038"
+  },
+  {
+    "area": "AREA12",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 10,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 5252,
+        "sha256": "940ffe34a414aeeaeb38c606d6e31458cdb9dab904eb05bc75ac3d556cb70de6"
+      },
+      "indexed": {
+        "bytes": 4962,
+        "sha256": "1b0b171b142546fec257acbe9b41f830dd4690d0818a7705afd3445e1e043445"
+      },
+      "packed": {
+        "bytes": 4544,
+        "sha256": "dffe26a7fd50ba476b2e08457fcb5e64940c326705f86989e23d063be5bce9e9"
+      }
+    },
+    "objects": 1,
+    "polygons": 121,
+    "record": 4,
+    "roundtrip_byte_identical": true,
+    "source": "AREA12/D901.GAM",
+    "source_bytes": 5612,
+    "source_offset": 13384,
+    "source_sha256": "07c8ed7bbbfb713804c84748d5896d3372b47ccb85abf421732570fd615a2026"
+  },
+  {
+    "area": "AREA12",
+    "classification": "static_candidate",
+    "group": 11,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 9574,
+        "sha256": "cccacf972883e8f6b0c1803ea9b72c264b77c9223ec51f12bd2dd15a5ffe76ce"
+      },
+      "indexed": {
+        "bytes": 7188,
+        "sha256": "f690bbe6e524951af30255529e154d0ee009a1bb0df835d50df41fa5cb25f9e5"
+      },
+      "packed": {
+        "bytes": 6766,
+        "sha256": "0fafa3fe6255244fc8b4a08bc915d298ec2a07d014b00625f1164a3614613d03"
+      }
+    },
+    "objects": 1,
+    "polygons": 213,
+    "record": 1,
+    "roundtrip_byte_identical": true,
+    "source": "AREA12/DA00.GAM",
+    "source_bytes": 9204,
+    "source_offset": 0,
+    "source_sha256": "da4caa3c7f3381f658d743b16b2aa15a4b50e46b0131eb45833d18b6e41ef777"
+  },
+  {
+    "area": "AREA12",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 11,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 3542,
+        "sha256": "fa7bf8003f4fadf7afd01e866cc729d7b2e22fca01a214a6177292693cfb46c6"
+      },
+      "indexed": {
+        "bytes": 3584,
+        "sha256": "b23f55185fa6d0f13cc5e777de0416129fd2d3d5ec39d827d7a56e328bdba30c"
+      },
+      "packed": {
+        "bytes": 3359,
+        "sha256": "36d354d6607e081e1ba0323a1da58ff9edec71ce045357f0be8be37f70b3d1d8"
+      }
+    },
+    "objects": 11,
+    "polygons": 67,
+    "record": 2,
+    "roundtrip_byte_identical": true,
+    "source": "AREA12/DA00.GAM",
+    "source_bytes": 4320,
+    "source_offset": 9204,
+    "source_sha256": "2a31a204c9d025e077cb3e3658d272ef2c130b2522704fdbab017142a627b300"
+  },
+  {
+    "area": "AREA12",
+    "classification": "static_candidate",
+    "group": 12,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 14088,
+        "sha256": "4aa2f99d3d26f4391651ba7fb3ff45b47691d50470cbea4274f624de55643543"
+      },
+      "indexed": {
+        "bytes": 10740,
+        "sha256": "1c9c2d0cf60f50a2204506fb1282da5ae89f5db25327b47d8ca2c17d6fba05e7"
+      },
+      "packed": {
+        "bytes": 10121,
+        "sha256": "b652becba81986e219ed25e21ad7edcef0070795a57d95ce01c5539b071a5197"
+      }
+    },
+    "objects": 1,
+    "polygons": 300,
+    "record": 2,
+    "roundtrip_byte_identical": true,
+    "source": "AREA12/DB01.GAM",
+    "source_bytes": 13720,
+    "source_offset": 0,
+    "source_sha256": "61a2e50dbb576e55b11059282974d5560d39bf05f163f12b1fabf5f4ef0d6d8c"
+  },
+  {
+    "area": "AREA12",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 12,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 3542,
+        "sha256": "fa7bf8003f4fadf7afd01e866cc729d7b2e22fca01a214a6177292693cfb46c6"
+      },
+      "indexed": {
+        "bytes": 3584,
+        "sha256": "b23f55185fa6d0f13cc5e777de0416129fd2d3d5ec39d827d7a56e328bdba30c"
+      },
+      "packed": {
+        "bytes": 3359,
+        "sha256": "36d354d6607e081e1ba0323a1da58ff9edec71ce045357f0be8be37f70b3d1d8"
+      }
+    },
+    "objects": 11,
+    "polygons": 67,
+    "record": 3,
+    "roundtrip_byte_identical": true,
+    "source": "AREA12/DB01.GAM",
+    "source_bytes": 4320,
+    "source_offset": 13720,
+    "source_sha256": "2a31a204c9d025e077cb3e3658d272ef2c130b2522704fdbab017142a627b300"
+  },
+  {
+    "area": "AREA12",
+    "classification": "static_candidate",
+    "group": 13,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 14976,
+        "sha256": "ed0a2c46821451e7404c7ad9c368184e6ad0dd005a779e8add7e2ddaf7411343"
+      },
+      "indexed": {
+        "bytes": 11394,
+        "sha256": "dc9b60fef8a9cd89d81c13401fb2240703bd854381920552b5e6eea938ccc7bc"
+      },
+      "packed": {
+        "bytes": 10693,
+        "sha256": "9ad1c0d52919090afca676b5ef0b809309d7ca69ceb8492c94ad460c4aa73c4e"
+      }
+    },
+    "objects": 1,
+    "polygons": 362,
+    "record": 4,
+    "roundtrip_byte_identical": true,
+    "source": "AREA12/DC03.GAM",
+    "source_bytes": 15180,
+    "source_offset": 0,
+    "source_sha256": "8d82256afab2e67c4a18135e52ff1b15ea64ea5df439e2f9410d267b7cdf953a"
+  },
+  {
+    "area": "AREA12",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 13,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 1708,
+        "sha256": "7099069754cda866bc46084b51c5fe787df6493fe4b0212f89f4a6b92fa0772e"
+      },
+      "indexed": {
+        "bytes": 1732,
+        "sha256": "c8389b3215ee6bb6bfbcf051aa4086412e7c48cf8731d01c7c0e573ab14e73f1"
+      },
+      "packed": {
+        "bytes": 1537,
+        "sha256": "e6fd7ca9c2d2b4e5005a88c10d284e9a8fea3eb6b4334b114263c30ebbe157aa"
+      }
+    },
+    "objects": 2,
+    "polygons": 44,
+    "record": 5,
+    "roundtrip_byte_identical": true,
+    "source": "AREA12/DC03.GAM",
+    "source_bytes": 2000,
+    "source_offset": 15180,
+    "source_sha256": "fc1a28cdef18e619acf6055c592c7143befeb092626fe78aec66d4adc25f3f1d"
+  },
+  {
+    "area": "AREA12",
+    "classification": "static_candidate",
+    "group": 14,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 13434,
+        "sha256": "4dd57a4c14aa6a8ab853212acf0af73b22f3dafa8639153debac593b9da91b6b"
+      },
+      "indexed": {
+        "bytes": 9984,
+        "sha256": "47d6fdb90f961226989c05bf344176c25688c14c2b81a67c4cba973b25815634"
+      },
+      "packed": {
+        "bytes": 9352,
+        "sha256": "a5ebf6f0e2888538903fe6f18f6fa2dc506178e738e1cfb40fe69a8f741996b4"
+      }
+    },
+    "objects": 1,
+    "polygons": 325,
+    "record": 1,
+    "roundtrip_byte_identical": true,
+    "source": "AREA12/DD00.GAM",
+    "source_bytes": 14136,
+    "source_offset": 0,
+    "source_sha256": "b3c2c4c31570ae481c5bafc57c42849ceccf2eb7c0af13734374e19248d9c87a"
+  },
+  {
+    "area": "AREA12",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 14,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 2120,
+        "sha256": "24f76d73247664afbfc61a64f2c56bb21fd44f2cdbfef46b3d4139513a538181"
+      },
+      "indexed": {
+        "bytes": 2080,
+        "sha256": "c9af283a7269bd96068012c210697bee9a954be7b99dd3480ebf3309ec339b2e"
+      },
+      "packed": {
+        "bytes": 1863,
+        "sha256": "1b6069fda6d523e177795023643a0ae49fae23973653f56bafd8b66883376f49"
+      }
+    },
+    "objects": 1,
+    "polygons": 58,
+    "record": 2,
+    "roundtrip_byte_identical": true,
+    "source": "AREA12/DD00.GAM",
+    "source_bytes": 2768,
+    "source_offset": 14136,
+    "source_sha256": "4d5c828de87c3afe564d12d8336f33d96de1d24a48e404a009cf4ee898350434"
+  },
+  {
+    "area": "AREA12",
+    "classification": "static_candidate",
+    "group": 15,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 9322,
+        "sha256": "57cc4322a8321a2ead5b7c27048dbd808f2017f0da15f7f532d1f7db2988baff"
+      },
+      "indexed": {
+        "bytes": 7514,
+        "sha256": "72c507887766da34baf7fa04444afb0e53de0ad10e07607e553030736a312e0b"
+      },
+      "packed": {
+        "bytes": 7058,
+        "sha256": "e329116fcccfcb4a15991a632ed417791484c895e327940ed03465225c2f7602"
+      }
+    },
+    "objects": 1,
+    "polygons": 215,
+    "record": 1,
+    "roundtrip_byte_identical": true,
+    "source": "AREA12/DE00.GAM",
+    "source_bytes": 9480,
+    "source_offset": 0,
+    "source_sha256": "95384191507862f1514d4fbc88c4f4167a259c6156ef19793b8ed6dfe126e0a9"
+  },
+  {
+    "area": "AREA12",
+    "classification": "static_candidate",
+    "group": 16,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 8002,
+        "sha256": "449fdd02449e80cc914933697025fc6366e033da091e6691301f42c8ef5a47c1"
+      },
+      "indexed": {
+        "bytes": 5970,
+        "sha256": "c631d08849ae7a93740a05f17b41d595a9b46093b4ea597eccc706e6d564f33f"
+      },
+      "packed": {
+        "bytes": 5614,
+        "sha256": "d976985fd8a3bb7bb9682c615fed90495dbb7622a9ae81f1adbecb9d2da3a7e8"
+      }
+    },
+    "objects": 1,
+    "polygons": 171,
+    "record": 2,
+    "roundtrip_byte_identical": true,
+    "source": "AREA12/DF01.GAM",
+    "source_bytes": 7152,
+    "source_offset": 0,
+    "source_sha256": "65e1f51aae49254682f5e083817fa457d022f994a4e94358a71edbe60942477a"
+  },
+  {
+    "area": "AREA12",
+    "classification": "static_candidate",
+    "group": 17,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 12162,
+        "sha256": "99d383e7dd944340e687110692cb8b2349183c7a8fca299b3829716384dbc7cd"
+      },
+      "indexed": {
+        "bytes": 9832,
+        "sha256": "be157fda93ffb4349549a2319d7a58c497f99998e2682c694ff42417af7e0cc9"
+      },
+      "packed": {
+        "bytes": 9220,
+        "sha256": "edcc8ee8646b1c1c2ee232ad856c452480e7ff8518a28fe062be03bebd1fbac9"
+      }
+    },
+    "objects": 1,
+    "polygons": 305,
+    "record": 1,
+    "roundtrip_byte_identical": true,
+    "source": "AREA12/DG00.GAM",
+    "source_bytes": 13168,
+    "source_offset": 0,
+    "source_sha256": "a714aebe27112982c04626b7c8e5de11768da31f488321809c60e9cd6bd6775f"
+  },
+  {
+    "area": "AREA12",
+    "classification": "static_candidate",
+    "group": 18,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 7974,
+        "sha256": "38436be981fd05e89bc1ee675a2c9f21ae93243f18bef6ac71e9abecf004c67e"
+      },
+      "indexed": {
+        "bytes": 5942,
+        "sha256": "b73f14c4a96accdb0c59ef48b8e27f9a5aca5ae184d461e7d940fb50a8889b6a"
+      },
+      "packed": {
+        "bytes": 5586,
+        "sha256": "034ce79061868314f79857736d149b7d1fca6f5d371ce82bbab4ae33d4db4cf1"
+      }
+    },
+    "objects": 1,
+    "polygons": 171,
+    "record": 2,
+    "roundtrip_byte_identical": true,
+    "source": "AREA12/DH01.GAM",
+    "source_bytes": 7152,
+    "source_offset": 0,
+    "source_sha256": "2a88207b4a6789c34906e6fc6cfb82473d6987135313b48769c49d9b436088be"
+  },
+  {
+    "area": "AREA12",
+    "classification": "static_candidate",
+    "group": 19,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 8030,
+        "sha256": "df2ea2f72e1b16398dacfefd0a676a49442ecc65b809647c699cf4e2be754328"
+      },
+      "indexed": {
+        "bytes": 5998,
+        "sha256": "4c92597986e9f955eb79ba68034ebcadc4083aa0a91d0c474787cecd180e8539"
+      },
+      "packed": {
+        "bytes": 5642,
+        "sha256": "0ff8747a5c9b5eaa67d6e8a5fcb419da5d41dfd6bc95e4e79d710c6860b1ec96"
+      }
+    },
+    "objects": 1,
+    "polygons": 171,
+    "record": 2,
+    "roundtrip_byte_identical": true,
+    "source": "AREA12/DI01.GAM",
+    "source_bytes": 7152,
+    "source_offset": 0,
+    "source_sha256": "062d85e6cd4ffa2e554ea04ebc7d0d00c4a7a28547f00066a23a24d9512b1450"
+  },
+  {
+    "area": "AREA12",
+    "classification": "static_candidate",
+    "group": 20,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 9698,
+        "sha256": "1c2ff75a1d625d7e77d1e2ed63b6784823573d9e5c4f80378b908bb78b45ffaf"
+      },
+      "indexed": {
+        "bytes": 7312,
+        "sha256": "7b38e148ac3e22f0e4f6d0adb59468abfa81a20cdbc16fab8d8131870049b22b"
+      },
+      "packed": {
+        "bytes": 6890,
+        "sha256": "8732e20167e7947a909144a469b9327d6fe2f9ed86b8319c296dd795231d04c7"
+      }
+    },
+    "objects": 1,
+    "polygons": 213,
+    "record": 1,
+    "roundtrip_byte_identical": true,
+    "source": "AREA12/DJ01.GAM",
+    "source_bytes": 10348,
+    "source_offset": 0,
+    "source_sha256": "26f95f4f45daf7329e2b1d05d2c28af109d16b0135fbb7b6e3fbacd486dddceb"
+  },
+  {
+    "area": "AREA13",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 0,
+    "kind": 83,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 536,
+        "sha256": "acbb37a3485e4214b1e41b7e5379f8342d58dac9503d7f73b56266a52180a81b"
+      },
+      "indexed": {
+        "bytes": 536,
+        "sha256": "4cc09596ce9a9dd2f19f1cc52b46a2b7bafbea20d8e097b95bf00d8bf59c6572"
+      },
+      "packed": {
+        "bytes": 502,
+        "sha256": "cf961682549ebc6d933d24854c8703852bfcd28c221bff2803d31fb0e2398b80"
+      }
+    },
+    "objects": 1,
+    "polygons": 6,
+    "record": 10,
+    "roundtrip_byte_identical": true,
+    "source": "AREA13/A004.GAM",
+    "source_bytes": 500,
+    "source_offset": 52712,
+    "source_sha256": "104649f8157b42d801bf3fabacfcc07aab47d5591f99849561f2a4f990545154"
+  },
+  {
+    "area": "AREA13",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 0,
+    "kind": 84,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 3162,
+        "sha256": "d978c0241ad6ff01a89d712b8bbeefe05e03fa92132d560872c866420c21dd67"
+      },
+      "indexed": {
+        "bytes": 3174,
+        "sha256": "e59de7eaa86da943a72817980374324ab3d0fc7db14e864f70a155ea1a8880ac"
+      },
+      "packed": {
+        "bytes": 2859,
+        "sha256": "fb036e2bb4898b46b1110686dd90897778dc26da06e6177198082b1899008729"
+      }
+    },
+    "objects": 3,
+    "polygons": 101,
+    "record": 11,
+    "roundtrip_byte_identical": true,
+    "source": "AREA13/A004.GAM",
+    "source_bytes": 4028,
+    "source_offset": 53212,
+    "source_sha256": "e7824e2883be0706171f3c599678d479b391ec1c0929d8d0063e6ce92de1ffc6"
+  },
+  {
+    "area": "AREA13",
+    "classification": "static_candidate",
+    "group": 1,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 13234,
+        "sha256": "7617c8d90c371741f4e350d2db3eceb358b70f7ed0df1f12463070e99b7832c2"
+      },
+      "indexed": {
+        "bytes": 11856,
+        "sha256": "f327bc405dd2f80faa6ae3257ca3f5f2d8427f0f44d47ce3de229d35ab507e80"
+      },
+      "packed": {
+        "bytes": 11132,
+        "sha256": "40bf81f1c8665c48e5d76a766da82020ed662c3f8e10322052b1c6af3c99c5cd"
+      }
+    },
+    "objects": 1,
+    "polygons": 370,
+    "record": 3,
+    "roundtrip_byte_identical": true,
+    "source": "AREA13/D102.GAM",
+    "source_bytes": 14600,
+    "source_offset": 0,
+    "source_sha256": "839cabf56751a959c2958d82eb26c1ce7a7101c60ed705e2c75a88c67ef41990"
+  },
+  {
+    "area": "AREA14",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 0,
+    "kind": 83,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 536,
+        "sha256": "acbb37a3485e4214b1e41b7e5379f8342d58dac9503d7f73b56266a52180a81b"
+      },
+      "indexed": {
+        "bytes": 536,
+        "sha256": "4cc09596ce9a9dd2f19f1cc52b46a2b7bafbea20d8e097b95bf00d8bf59c6572"
+      },
+      "packed": {
+        "bytes": 502,
+        "sha256": "cf961682549ebc6d933d24854c8703852bfcd28c221bff2803d31fb0e2398b80"
+      }
+    },
+    "objects": 1,
+    "polygons": 6,
+    "record": 10,
+    "roundtrip_byte_identical": true,
+    "source": "AREA14/A005.GAM",
+    "source_bytes": 500,
+    "source_offset": 43360,
+    "source_sha256": "104649f8157b42d801bf3fabacfcc07aab47d5591f99849561f2a4f990545154"
+  },
+  {
+    "area": "AREA14",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 0,
+    "kind": 84,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 3162,
+        "sha256": "d978c0241ad6ff01a89d712b8bbeefe05e03fa92132d560872c866420c21dd67"
+      },
+      "indexed": {
+        "bytes": 3174,
+        "sha256": "e59de7eaa86da943a72817980374324ab3d0fc7db14e864f70a155ea1a8880ac"
+      },
+      "packed": {
+        "bytes": 2859,
+        "sha256": "fb036e2bb4898b46b1110686dd90897778dc26da06e6177198082b1899008729"
+      }
+    },
+    "objects": 3,
+    "polygons": 101,
+    "record": 11,
+    "roundtrip_byte_identical": true,
+    "source": "AREA14/A005.GAM",
+    "source_bytes": 4028,
+    "source_offset": 43860,
+    "source_sha256": "e7824e2883be0706171f3c599678d479b391ec1c0929d8d0063e6ce92de1ffc6"
+  },
+  {
+    "area": "AREA14",
+    "classification": "static_candidate",
+    "group": 1,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 55396,
+        "sha256": "398da569f49651507ac88a2e35bc49ab96dc74b3a8d52b93903b060e697c91c7"
+      },
+      "indexed": {
+        "bytes": 50226,
+        "sha256": "0536f6e9555b30a47c27bd55b3c7df760b97bde861db86a82d05170dc22bedc7"
+      },
+      "packed": {
+        "bytes": 47870,
+        "sha256": "4c9d4a0b95cddb92fa9088f52ef3bee6b47a29f810467cfcb74376b6c929610f"
+      }
+    },
+    "objects": 1,
+    "polygons": 1283,
+    "record": 4,
+    "roundtrip_byte_identical": true,
+    "source": "AREA14/D003.GAM",
+    "source_bytes": 57852,
+    "source_offset": 0,
+    "source_sha256": "03b86cc1826a2b4a6b248927932f406cfc2806f8974c63a13091305ed631dd25"
+  },
+  {
+    "area": "AREA14",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 1,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 8916,
+        "sha256": "1cb76e7cacd4d6ab20ecdbcfb32a85c1c04ace42b8b976ca0d9bdad3a95f4848"
+      },
+      "indexed": {
+        "bytes": 7926,
+        "sha256": "3f671f3061ee17e2cb28dffbaf9a30e71cd19f2c12aac141ae0144ef7a3ffc5b"
+      },
+      "packed": {
+        "bytes": 7405,
+        "sha256": "b871e893f8b38ec55ed4afcfc66053fd69faa6ad38b4761e4c339067b0a04f1a"
+      }
+    },
+    "objects": 12,
+    "polygons": 216,
+    "record": 5,
+    "roundtrip_byte_identical": true,
+    "source": "AREA14/D003.GAM",
+    "source_bytes": 10524,
+    "source_offset": 57852,
+    "source_sha256": "25da904a24ff976570deb486681640a4b49adf27ffeb48b9713fd815335d8ffc"
+  },
+  {
+    "area": "AREA14",
+    "classification": "static_candidate",
+    "group": 2,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 21796,
+        "sha256": "7754d3cb9330e3658042dafa37d500b008263af30e004c5a99c297f8fb38ee57"
+      },
+      "indexed": {
+        "bytes": 19698,
+        "sha256": "db9ca8c0ca30564f45246e9a5f0fdab76bec02e11287c44eac42d316e832f42a"
+      },
+      "packed": {
+        "bytes": 18543,
+        "sha256": "1cfee8b0d77b463baa999d70dd786722c09339b3c36781296861803a618daadc"
+      }
+    },
+    "objects": 1,
+    "polygons": 435,
+    "record": 4,
+    "roundtrip_byte_identical": true,
+    "source": "AREA14/D103.GAM",
+    "source_bytes": 20704,
+    "source_offset": 0,
+    "source_sha256": "1ae1d72fa64fd20759733654427c0d53550a7b4e0463bca8feeef4a8578431bd"
+  },
+  {
+    "area": "AREA14",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 2,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 2140,
+        "sha256": "0ea7d165cc8209934a4c273601a3a4b54da6c11958ee80a1b57d376a27bb311d"
+      },
+      "indexed": {
+        "bytes": 1750,
+        "sha256": "082da1bf28e4c5e8f1f883d92b0109495b08e71c63552c1e51199b97418148df"
+      },
+      "packed": {
+        "bytes": 1653,
+        "sha256": "4be39e50b41f9681f421bb7053b760c7b69124523a5f91a82246cea6e3e28c43"
+      }
+    },
+    "objects": 2,
+    "polygons": 40,
+    "record": 5,
+    "roundtrip_byte_identical": true,
+    "source": "AREA14/D103.GAM",
+    "source_bytes": 1796,
+    "source_offset": 20704,
+    "source_sha256": "dcd419d26b0126918fddc5ca5aa31fcbe12d37936502fa6eb0173d966d3c180a"
+  },
+  {
+    "area": "AREA14",
+    "classification": "static_candidate",
+    "group": 3,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 26734,
+        "sha256": "6d1d8baef95afe5b7425abb54ea1eb08220dde50bae1b5fdc7b49cd9834a1ae5"
+      },
+      "indexed": {
+        "bytes": 23342,
+        "sha256": "19c1d3c74504624f9c107188907c5d17a530adab8169008cfe894b184acaaef1"
+      },
+      "packed": {
+        "bytes": 22288,
+        "sha256": "be0c2e5d60791fad4190136b43c0218ae0f1a1936cbd13bc3a41f0002d4558be"
+      }
+    },
+    "objects": 1,
+    "polygons": 493,
+    "record": 4,
+    "roundtrip_byte_identical": true,
+    "source": "AREA14/D203.GAM",
+    "source_bytes": 23180,
+    "source_offset": 0,
+    "source_sha256": "a374b330ff35d5131236a09493fa6644f58dd9312cdbef0b543251bba18d4527"
+  },
+  {
+    "area": "AREA14",
+    "classification": "static_candidate",
+    "group": 4,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 33264,
+        "sha256": "facb58fe657182b9df5ac8c1d88f0dc611918def54fb08920fb209a2bf820295"
+      },
+      "indexed": {
+        "bytes": 29918,
+        "sha256": "f84888bfa3a6f69d3ab2254314877660df0478314d9d1a7c66f10992f8e34068"
+      },
+      "packed": {
+        "bytes": 28019,
+        "sha256": "4bc394fcd312d842a8c91356b23f1a43604790fc2ef5c75a8326eb39ef4773e7"
+      }
+    },
+    "objects": 1,
+    "polygons": 719,
+    "record": 4,
+    "roundtrip_byte_identical": true,
+    "source": "AREA14/D303.GAM",
+    "source_bytes": 33636,
+    "source_offset": 0,
+    "source_sha256": "4e838990211658882b3a5ea1c66f691e06cafbbf293b3d34c2bf5df6c670d158"
+  },
+  {
+    "area": "AREA14",
+    "classification": "static_candidate",
+    "group": 5,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 22888,
+        "sha256": "7d6e1e23a7182e97795a954013f13ff08627a2624a40eb0d48665217c06bb2e8"
+      },
+      "indexed": {
+        "bytes": 20892,
+        "sha256": "6a2b51e093fa8b17233e55b50a0384e3c3733aa19b898e51fbe4b42dfc87b3c3"
+      },
+      "packed": {
+        "bytes": 19568,
+        "sha256": "80320d1bc665ab3ccc419f1ca0751a139595b8982df5dcce573c16c9b5f6c86a"
+      }
+    },
+    "objects": 1,
+    "polygons": 490,
+    "record": 3,
+    "roundtrip_byte_identical": true,
+    "source": "AREA14/D402.GAM",
+    "source_bytes": 23564,
+    "source_offset": 0,
+    "source_sha256": "4ef4c09aadb612458e1b050e002e3a4028672a504607a044215b9eb5e4be340f"
+  },
+  {
+    "area": "AREA14",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 5,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 6736,
+        "sha256": "5c2254dc6e888a64ce5a6f3c132e0def41563b4e3d2aa0a472cf71e146772a05"
+      },
+      "indexed": {
+        "bytes": 5802,
+        "sha256": "28382cc1f9066589b8e8680fc74b8eb1f183e57de1814308826f3713be9ba5e5"
+      },
+      "packed": {
+        "bytes": 4620,
+        "sha256": "d29d3e1d6eb8eadb1ed501630a70fb14c097e1d6ca9d744197241d6d0fe4dafa"
+      }
+    },
+    "objects": 2,
+    "polygons": 151,
+    "record": 4,
+    "roundtrip_byte_identical": true,
+    "source": "AREA14/D402.GAM",
+    "source_bytes": 6076,
+    "source_offset": 23564,
+    "source_sha256": "a70269a7ea11c6482879b23e283e7905e98481e36a4e36cbd7a82656053c3b14"
+  },
+  {
+    "area": "AREA14",
+    "classification": "static_candidate",
+    "group": 6,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 31224,
+        "sha256": "2c9307a94fa956009b9bcc9658da88b04eba80d5fd106476c84bbac7edd04906"
+      },
+      "indexed": {
+        "bytes": 26220,
+        "sha256": "a4a6e23d7f7e5d026a851ef0ea1e920d71ac2aefdf472a7af256c7ca22e3320e"
+      },
+      "packed": {
+        "bytes": 24649,
+        "sha256": "517dd8133fd21d047c9bdd33d18b52a1f1ed82f0dfa592b1a5e2026e2c516f14"
+      }
+    },
+    "objects": 1,
+    "polygons": 646,
+    "record": 3,
+    "roundtrip_byte_identical": true,
+    "source": "AREA14/D502.GAM",
+    "source_bytes": 31824,
+    "source_offset": 0,
+    "source_sha256": "ebff5fa0b678e1c194ba78fd6b250a696e0b2a83012424dbbd58991878fc5c96"
+  },
+  {
+    "area": "AREA14",
+    "classification": "static_candidate",
+    "group": 7,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 60526,
+        "sha256": "c700e6b093fe019c5f4a2b58d612b6b51e009c354caaa62d071fcf01057d2cac"
+      },
+      "indexed": {
+        "bytes": 47630,
+        "sha256": "30cdea5ad75ae5b2b83f6696d62729c5555ee018979d88f657417ad30bacd72a"
+      },
+      "packed": {
+        "bytes": 44429,
+        "sha256": "6e9a216ffcbea2e143f9c729efe304466e6634cfa3939707b6051ae05c35f133"
+      }
+    },
+    "objects": 1,
+    "polygons": 1294,
+    "record": 3,
+    "roundtrip_byte_identical": true,
+    "source": "AREA14/D602.GAM",
+    "source_bytes": 57324,
+    "source_offset": 0,
+    "source_sha256": "791ffd5c4d093dd4e969ae3114a4277fc69095da99aeb4de67e1a1e32c1589a6"
+  },
+  {
+    "area": "AREA14",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 7,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 4392,
+        "sha256": "c7da22c50293271c2a487a24ee47cfb64396c064612ba24013855e66fefdf82e"
+      },
+      "indexed": {
+        "bytes": 5086,
+        "sha256": "270f3fd09a8fc81efc5207eed85012d2a6aa12b891b60bc233828ee9a083ca28"
+      },
+      "packed": {
+        "bytes": 4819,
+        "sha256": "8f7f90d401e77e7929edf6edad593b0b111c6d862b82b026ced23ac9d937c3b4"
+      }
+    },
+    "objects": 1,
+    "polygons": 120,
+    "record": 4,
+    "roundtrip_byte_identical": true,
+    "source": "AREA14/D602.GAM",
+    "source_bytes": 9320,
+    "source_offset": 57324,
+    "source_sha256": "4c1e731361259b17a90353733817cb2aff63601ebf87b3dc0d816d7a19c984a1"
+  },
+  {
+    "area": "AREA14",
+    "classification": "static_candidate",
+    "group": 8,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 49070,
+        "sha256": "55f26e36f7a23767d3fe8b1a98ea258a2f708a39ed1e152d7ca35c337c2f6308"
+      },
+      "indexed": {
+        "bytes": 42410,
+        "sha256": "3c1e5294ca9dfee7ffc9aedf24f7e303890a5d486c520411f687d2d80580e697"
+      },
+      "packed": {
+        "bytes": 40436,
+        "sha256": "39c876af5a8dee0a0f61933e3d4861bddee06f918af6ac6a702c02800d36e184"
+      }
+    },
+    "objects": 1,
+    "polygons": 980,
+    "record": 4,
+    "roundtrip_byte_identical": true,
+    "source": "AREA14/D703.GAM",
+    "source_bytes": 46584,
+    "source_offset": 0,
+    "source_sha256": "f8c9ff84fcb1c2d30a6398eef5ef91940a19c5a7c21c46d3cb1723b81ebfea92"
+  },
+  {
+    "area": "AREA14",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 8,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 13418,
+        "sha256": "599c6d3e7179b63f8bd7525d484af12edb7bd1f12fc2c020d4d1035f98e36c5f"
+      },
+      "indexed": {
+        "bytes": 12812,
+        "sha256": "b9d0132d7de4bef3df4a79bbd90ef0853ac99ef5ae1055eb5b3be15f117398d3"
+      },
+      "packed": {
+        "bytes": 11306,
+        "sha256": "1e1950e9a0e4cd8d39384727c8929700c24c5da219bb62523ea1b12ec533f3c5"
+      }
+    },
+    "objects": 6,
+    "polygons": 316,
+    "record": 5,
+    "roundtrip_byte_identical": true,
+    "source": "AREA14/D703.GAM",
+    "source_bytes": 17460,
+    "source_offset": 46584,
+    "source_sha256": "52d39d3fcc6dbbce6397dfa353ed946f038f3956de698e8731a36b16f72c8c6b"
+  },
+  {
+    "area": "AREA16",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 0,
+    "kind": 83,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 536,
+        "sha256": "acbb37a3485e4214b1e41b7e5379f8342d58dac9503d7f73b56266a52180a81b"
+      },
+      "indexed": {
+        "bytes": 536,
+        "sha256": "4cc09596ce9a9dd2f19f1cc52b46a2b7bafbea20d8e097b95bf00d8bf59c6572"
+      },
+      "packed": {
+        "bytes": 502,
+        "sha256": "cf961682549ebc6d933d24854c8703852bfcd28c221bff2803d31fb0e2398b80"
+      }
+    },
+    "objects": 1,
+    "polygons": 6,
+    "record": 4,
+    "roundtrip_byte_identical": true,
+    "source": "AREA16/A002.GAM",
+    "source_bytes": 500,
+    "source_offset": 24004,
+    "source_sha256": "104649f8157b42d801bf3fabacfcc07aab47d5591f99849561f2a4f990545154"
+  },
+  {
+    "area": "AREA16",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 4,
+    "kind": 84,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 3162,
+        "sha256": "d978c0241ad6ff01a89d712b8bbeefe05e03fa92132d560872c866420c21dd67"
+      },
+      "indexed": {
+        "bytes": 3174,
+        "sha256": "e59de7eaa86da943a72817980374324ab3d0fc7db14e864f70a155ea1a8880ac"
+      },
+      "packed": {
+        "bytes": 2859,
+        "sha256": "fb036e2bb4898b46b1110686dd90897778dc26da06e6177198082b1899008729"
+      }
+    },
+    "objects": 3,
+    "polygons": 101,
+    "record": 6,
+    "roundtrip_byte_identical": true,
+    "source": "AREA16/D304.GAM",
+    "source_bytes": 4028,
+    "source_offset": 0,
+    "source_sha256": "e7824e2883be0706171f3c599678d479b391ec1c0929d8d0063e6ce92de1ffc6"
+  },
+  {
+    "area": "AREA16",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 5,
+    "kind": 84,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 3162,
+        "sha256": "d978c0241ad6ff01a89d712b8bbeefe05e03fa92132d560872c866420c21dd67"
+      },
+      "indexed": {
+        "bytes": 3174,
+        "sha256": "e59de7eaa86da943a72817980374324ab3d0fc7db14e864f70a155ea1a8880ac"
+      },
+      "packed": {
+        "bytes": 2859,
+        "sha256": "fb036e2bb4898b46b1110686dd90897778dc26da06e6177198082b1899008729"
+      }
+    },
+    "objects": 3,
+    "polygons": 101,
+    "record": 8,
+    "roundtrip_byte_identical": true,
+    "source": "AREA16/D405.GAM",
+    "source_bytes": 4028,
+    "source_offset": 13012,
+    "source_sha256": "e7824e2883be0706171f3c599678d479b391ec1c0929d8d0063e6ce92de1ffc6"
+  },
+  {
+    "area": "AREA16",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 6,
+    "kind": 84,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 3162,
+        "sha256": "d978c0241ad6ff01a89d712b8bbeefe05e03fa92132d560872c866420c21dd67"
+      },
+      "indexed": {
+        "bytes": 3174,
+        "sha256": "e59de7eaa86da943a72817980374324ab3d0fc7db14e864f70a155ea1a8880ac"
+      },
+      "packed": {
+        "bytes": 2859,
+        "sha256": "fb036e2bb4898b46b1110686dd90897778dc26da06e6177198082b1899008729"
+      }
+    },
+    "objects": 3,
+    "polygons": 101,
+    "record": 8,
+    "roundtrip_byte_identical": true,
+    "source": "AREA16/D505.GAM",
+    "source_bytes": 4028,
+    "source_offset": 13012,
+    "source_sha256": "e7824e2883be0706171f3c599678d479b391ec1c0929d8d0063e6ce92de1ffc6"
+  },
+  {
+    "area": "AREA16",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 6,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 2912,
+        "sha256": "e169b2d0fa66cfc6adc06d76a473199245af62ad319c88f8a27e4e2e8474f100"
+      },
+      "indexed": {
+        "bytes": 2960,
+        "sha256": "1415fe1f178a7cc2ce71867241237e2c56718b3c2549a2caddca1c01d2d015f5"
+      },
+      "packed": {
+        "bytes": 2780,
+        "sha256": "b3456ab55f2bb5787442095370c3e96c5f66a4b6fd49aad1b64bfb95fb074a58"
+      }
+    },
+    "objects": 3,
+    "polygons": 48,
+    "record": 9,
+    "roundtrip_byte_identical": true,
+    "source": "AREA16/D505.GAM",
+    "source_bytes": 3248,
+    "source_offset": 17040,
+    "source_sha256": "933e0176787590fcbfe07ff2694fbee6a16a9856e6e26e6d8089c202637a5e7b"
+  },
+  {
+    "area": "AREA16",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 7,
+    "kind": 84,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 3162,
+        "sha256": "d978c0241ad6ff01a89d712b8bbeefe05e03fa92132d560872c866420c21dd67"
+      },
+      "indexed": {
+        "bytes": 3174,
+        "sha256": "e59de7eaa86da943a72817980374324ab3d0fc7db14e864f70a155ea1a8880ac"
+      },
+      "packed": {
+        "bytes": 2859,
+        "sha256": "fb036e2bb4898b46b1110686dd90897778dc26da06e6177198082b1899008729"
+      }
+    },
+    "objects": 3,
+    "polygons": 101,
+    "record": 7,
+    "roundtrip_byte_identical": true,
+    "source": "AREA16/D604.GAM",
+    "source_bytes": 4028,
+    "source_offset": 13012,
+    "source_sha256": "e7824e2883be0706171f3c599678d479b391ec1c0929d8d0063e6ce92de1ffc6"
+  },
+  {
+    "area": "AREA17",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 0,
+    "kind": 83,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 536,
+        "sha256": "acbb37a3485e4214b1e41b7e5379f8342d58dac9503d7f73b56266a52180a81b"
+      },
+      "indexed": {
+        "bytes": 536,
+        "sha256": "4cc09596ce9a9dd2f19f1cc52b46a2b7bafbea20d8e097b95bf00d8bf59c6572"
+      },
+      "packed": {
+        "bytes": 502,
+        "sha256": "cf961682549ebc6d933d24854c8703852bfcd28c221bff2803d31fb0e2398b80"
+      }
+    },
+    "objects": 1,
+    "polygons": 6,
+    "record": 5,
+    "roundtrip_byte_identical": true,
+    "source": "AREA17/A003.GAM",
+    "source_bytes": 500,
+    "source_offset": 24004,
+    "source_sha256": "104649f8157b42d801bf3fabacfcc07aab47d5591f99849561f2a4f990545154"
+  },
+  {
+    "area": "AREA17",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 2,
+    "kind": 84,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 3162,
+        "sha256": "d978c0241ad6ff01a89d712b8bbeefe05e03fa92132d560872c866420c21dd67"
+      },
+      "indexed": {
+        "bytes": 3174,
+        "sha256": "e59de7eaa86da943a72817980374324ab3d0fc7db14e864f70a155ea1a8880ac"
+      },
+      "packed": {
+        "bytes": 2859,
+        "sha256": "fb036e2bb4898b46b1110686dd90897778dc26da06e6177198082b1899008729"
+      }
+    },
+    "objects": 3,
+    "polygons": 101,
+    "record": 5,
+    "roundtrip_byte_identical": true,
+    "source": "AREA17/D102.GAM",
+    "source_bytes": 4028,
+    "source_offset": 13012,
+    "source_sha256": "e7824e2883be0706171f3c599678d479b391ec1c0929d8d0063e6ce92de1ffc6"
+  },
+  {
+    "area": "AREA17",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 3,
+    "kind": 84,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 3162,
+        "sha256": "d978c0241ad6ff01a89d712b8bbeefe05e03fa92132d560872c866420c21dd67"
+      },
+      "indexed": {
+        "bytes": 3174,
+        "sha256": "e59de7eaa86da943a72817980374324ab3d0fc7db14e864f70a155ea1a8880ac"
+      },
+      "packed": {
+        "bytes": 2859,
+        "sha256": "fb036e2bb4898b46b1110686dd90897778dc26da06e6177198082b1899008729"
+      }
+    },
+    "objects": 3,
+    "polygons": 101,
+    "record": 7,
+    "roundtrip_byte_identical": true,
+    "source": "AREA17/D204.GAM",
+    "source_bytes": 4028,
+    "source_offset": 13012,
+    "source_sha256": "e7824e2883be0706171f3c599678d479b391ec1c0929d8d0063e6ce92de1ffc6"
+  },
+  {
+    "area": "AREA17",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 4,
+    "kind": 84,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 3162,
+        "sha256": "d978c0241ad6ff01a89d712b8bbeefe05e03fa92132d560872c866420c21dd67"
+      },
+      "indexed": {
+        "bytes": 3174,
+        "sha256": "e59de7eaa86da943a72817980374324ab3d0fc7db14e864f70a155ea1a8880ac"
+      },
+      "packed": {
+        "bytes": 2859,
+        "sha256": "fb036e2bb4898b46b1110686dd90897778dc26da06e6177198082b1899008729"
+      }
+    },
+    "objects": 3,
+    "polygons": 101,
+    "record": 5,
+    "roundtrip_byte_identical": true,
+    "source": "AREA17/D302.GAM",
+    "source_bytes": 4028,
+    "source_offset": 13012,
+    "source_sha256": "e7824e2883be0706171f3c599678d479b391ec1c0929d8d0063e6ce92de1ffc6"
+  },
+  {
+    "area": "AREA17",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 5,
+    "kind": 84,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 3162,
+        "sha256": "d978c0241ad6ff01a89d712b8bbeefe05e03fa92132d560872c866420c21dd67"
+      },
+      "indexed": {
+        "bytes": 3174,
+        "sha256": "e59de7eaa86da943a72817980374324ab3d0fc7db14e864f70a155ea1a8880ac"
+      },
+      "packed": {
+        "bytes": 2859,
+        "sha256": "fb036e2bb4898b46b1110686dd90897778dc26da06e6177198082b1899008729"
+      }
+    },
+    "objects": 3,
+    "polygons": 101,
+    "record": 5,
+    "roundtrip_byte_identical": true,
+    "source": "AREA17/D402.GAM",
+    "source_bytes": 4028,
+    "source_offset": 13012,
+    "source_sha256": "e7824e2883be0706171f3c599678d479b391ec1c0929d8d0063e6ce92de1ffc6"
+  },
+  {
+    "area": "AREA17",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 6,
+    "kind": 84,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 3162,
+        "sha256": "d978c0241ad6ff01a89d712b8bbeefe05e03fa92132d560872c866420c21dd67"
+      },
+      "indexed": {
+        "bytes": 3174,
+        "sha256": "e59de7eaa86da943a72817980374324ab3d0fc7db14e864f70a155ea1a8880ac"
+      },
+      "packed": {
+        "bytes": 2859,
+        "sha256": "fb036e2bb4898b46b1110686dd90897778dc26da06e6177198082b1899008729"
+      }
+    },
+    "objects": 3,
+    "polygons": 101,
+    "record": 7,
+    "roundtrip_byte_identical": true,
+    "source": "AREA17/D504.GAM",
+    "source_bytes": 4028,
+    "source_offset": 13012,
+    "source_sha256": "e7824e2883be0706171f3c599678d479b391ec1c0929d8d0063e6ce92de1ffc6"
+  },
+  {
+    "area": "AREA18",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 0,
+    "kind": 83,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 536,
+        "sha256": "acbb37a3485e4214b1e41b7e5379f8342d58dac9503d7f73b56266a52180a81b"
+      },
+      "indexed": {
+        "bytes": 536,
+        "sha256": "4cc09596ce9a9dd2f19f1cc52b46a2b7bafbea20d8e097b95bf00d8bf59c6572"
+      },
+      "packed": {
+        "bytes": 502,
+        "sha256": "cf961682549ebc6d933d24854c8703852bfcd28c221bff2803d31fb0e2398b80"
+      }
+    },
+    "objects": 1,
+    "polygons": 6,
+    "record": 4,
+    "roundtrip_byte_identical": true,
+    "source": "AREA18/A002.GAM",
+    "source_bytes": 500,
+    "source_offset": 24004,
+    "source_sha256": "104649f8157b42d801bf3fabacfcc07aab47d5591f99849561f2a4f990545154"
+  },
+  {
+    "area": "AREA18",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 2,
+    "kind": 84,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 3162,
+        "sha256": "d978c0241ad6ff01a89d712b8bbeefe05e03fa92132d560872c866420c21dd67"
+      },
+      "indexed": {
+        "bytes": 3174,
+        "sha256": "e59de7eaa86da943a72817980374324ab3d0fc7db14e864f70a155ea1a8880ac"
+      },
+      "packed": {
+        "bytes": 2859,
+        "sha256": "fb036e2bb4898b46b1110686dd90897778dc26da06e6177198082b1899008729"
+      }
+    },
+    "objects": 3,
+    "polygons": 101,
+    "record": 7,
+    "roundtrip_byte_identical": true,
+    "source": "AREA18/D104.GAM",
+    "source_bytes": 4028,
+    "source_offset": 13012,
+    "source_sha256": "e7824e2883be0706171f3c599678d479b391ec1c0929d8d0063e6ce92de1ffc6"
+  },
+  {
+    "area": "AREA18",
+    "classification": "static_candidate",
+    "group": 2,
+    "kind": 80,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 12812,
+        "sha256": "c6fc8225214e6e1714ccf18f43cb6f7817c7512210d6d1638c3f7fa6afe7adda"
+      },
+      "indexed": {
+        "bytes": 10778,
+        "sha256": "52e28c6827e7d6e3a613c2b5dcbe1b578e46d10dcabb629a7b3c81b9d17e9fe0"
+      },
+      "packed": {
+        "bytes": 10126,
+        "sha256": "b3c48af10a17a299790ff76cb548d55f74028c337bcc88eb4f151eb9cf51f621"
+      }
+    },
+    "objects": 1,
+    "polygons": 256,
+    "record": 8,
+    "roundtrip_byte_identical": true,
+    "source": "AREA18/D104.GAM",
+    "source_bytes": 12584,
+    "source_offset": 17040,
+    "source_sha256": "4f2a269e2eaeb00a25e23ab732527867c5505c1acd2b03d2bcbc58ba4e359e22"
+  },
+  {
+    "area": "AREA18",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 2,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 2194,
+        "sha256": "45ea19dfaf8b543589453bfe6639507da7b3d88cd53631e3981e86203b2e42e7"
+      },
+      "indexed": {
+        "bytes": 2002,
+        "sha256": "8faacc58ccf969e162610d4a141a06346596c949615064e1085fc4098119eae7"
+      },
+      "packed": {
+        "bytes": 1747,
+        "sha256": "70f67aa60b9524c26f94cf0ad3394a7100e73549ea57ca63e41d0cd8e28e20d9"
+      }
+    },
+    "objects": 4,
+    "polygons": 45,
+    "record": 9,
+    "roundtrip_byte_identical": true,
+    "source": "AREA18/D104.GAM",
+    "source_bytes": 2196,
+    "source_offset": 29624,
+    "source_sha256": "7138dd8ae29c2e05ca6785f0ab76b6e64b1f206cb2ef1d9409faf70cc59ec02d"
+  },
+  {
+    "area": "AREA18",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 3,
+    "kind": 84,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 3162,
+        "sha256": "d978c0241ad6ff01a89d712b8bbeefe05e03fa92132d560872c866420c21dd67"
+      },
+      "indexed": {
+        "bytes": 3174,
+        "sha256": "e59de7eaa86da943a72817980374324ab3d0fc7db14e864f70a155ea1a8880ac"
+      },
+      "packed": {
+        "bytes": 2859,
+        "sha256": "fb036e2bb4898b46b1110686dd90897778dc26da06e6177198082b1899008729"
+      }
+    },
+    "objects": 3,
+    "polygons": 101,
+    "record": 6,
+    "roundtrip_byte_identical": true,
+    "source": "AREA18/D203.GAM",
+    "source_bytes": 4028,
+    "source_offset": 13012,
+    "source_sha256": "e7824e2883be0706171f3c599678d479b391ec1c0929d8d0063e6ce92de1ffc6"
+  },
+  {
+    "area": "AREA19",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 0,
+    "kind": 83,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 536,
+        "sha256": "acbb37a3485e4214b1e41b7e5379f8342d58dac9503d7f73b56266a52180a81b"
+      },
+      "indexed": {
+        "bytes": 536,
+        "sha256": "4cc09596ce9a9dd2f19f1cc52b46a2b7bafbea20d8e097b95bf00d8bf59c6572"
+      },
+      "packed": {
+        "bytes": 502,
+        "sha256": "cf961682549ebc6d933d24854c8703852bfcd28c221bff2803d31fb0e2398b80"
+      }
+    },
+    "objects": 1,
+    "polygons": 6,
+    "record": 3,
+    "roundtrip_byte_identical": true,
+    "source": "AREA19/A001.GAM",
+    "source_bytes": 500,
+    "source_offset": 24004,
+    "source_sha256": "104649f8157b42d801bf3fabacfcc07aab47d5591f99849561f2a4f990545154"
+  },
+  {
+    "area": "AREA19",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 2,
+    "kind": 84,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 3162,
+        "sha256": "d978c0241ad6ff01a89d712b8bbeefe05e03fa92132d560872c866420c21dd67"
+      },
+      "indexed": {
+        "bytes": 3174,
+        "sha256": "e59de7eaa86da943a72817980374324ab3d0fc7db14e864f70a155ea1a8880ac"
+      },
+      "packed": {
+        "bytes": 2859,
+        "sha256": "fb036e2bb4898b46b1110686dd90897778dc26da06e6177198082b1899008729"
+      }
+    },
+    "objects": 3,
+    "polygons": 101,
+    "record": 10,
+    "roundtrip_byte_identical": true,
+    "source": "AREA19/D107.GAM",
+    "source_bytes": 4028,
+    "source_offset": 13012,
+    "source_sha256": "e7824e2883be0706171f3c599678d479b391ec1c0929d8d0063e6ce92de1ffc6"
+  },
+  {
+    "area": "SYSTEM",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 7,
+    "kind": 85,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 24748,
+        "sha256": "1538efa73d91cba4080bf61c04bfbc88459f7df8ac8c3c42b7c29e74ff71a441"
+      },
+      "indexed": {
+        "bytes": 29878,
+        "sha256": "410541a5b45f0db9dbcebb075816af2999c4915a33402e32788cfa5cb9a87953"
+      },
+      "packed": {
+        "bytes": 27406,
+        "sha256": "45fc3e6f9a78df0ed1cf235ddb70c3f6f2ab8f8068819595593f3355c3ce2550"
+      }
+    },
+    "objects": 1,
+    "polygons": 1160,
+    "record": 5,
+    "roundtrip_byte_identical": true,
+    "source": "SYSTEM/SUBMAP.WMD",
+    "source_bytes": 43064,
+    "source_offset": 0,
+    "source_sha256": "a67776b444164fead3b38b15224813cbf3c63c7c82fc9dd123de491980079eeb"
+  },
+  {
+    "area": "SYSTEM",
+    "classification": "dynamic_or_unknown_bank",
+    "group": 93,
+    "kind": 81,
+    "layouts": {
+      "corner_indexed": {
+        "bytes": 35556,
+        "sha256": "48cb813f1af5367583a0cd3a95d88980d0ed139602949b3412b038489cc232c1"
+      },
+      "indexed": {
+        "bytes": 38872,
+        "sha256": "df3af5b273efc810fe6846b3c6ec6c8326b3b8e56b4e4793dd3c12276995f3fe"
+      },
+      "packed": {
+        "bytes": 37132,
+        "sha256": "2bb0f9d8ae04a3eeefe2f7b66c6842aff6a01eb1bdd60625cb28fe19148799b2"
+      }
+    },
+    "objects": 8,
+    "polygons": 604,
+    "record": 1,
+    "roundtrip_byte_identical": true,
+    "source": "SYSTEM/A09300.000",
+    "source_bytes": 45468,
+    "source_offset": 0,
+    "source_sha256": "46e0f02a01893cc26882c555a5856433cf52396c5b09caeac9bb10ee872a0ca9"
+  }
+]

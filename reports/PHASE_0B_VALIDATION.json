@@ -1,0 +1,137 @@
+{
+  "artifact_verification": "reports/PHASE_0B_VERIFICATION.json",
+  "date": "2026-12-10",
+  "evidence": "local_executed_checks",
+  "files": [
+    {
+      "path": "tests/test_audio.py",
+      "sha256": "a4383bbda9e3414dfdd191bca1aa54129940c61b66f328684608da9113504c72"
+    },
+    {
+      "path": "tests/test_disc.py",
+      "sha256": "65155f2dd9df806a2b8e9ad9cf7d787cbe680a88bc0616f5d379382ce52fffa2"
+    },
+    {
+      "path": "tests/test_geometry_viewer.py",
+      "sha256": "42260e62bf422ecde971e9092817512dc907cfbd9f51a19bd8a2914519d2696f"
+    },
+    {
+      "path": "tests/test_memory_budget.py",
+      "sha256": "5c6b5121f4e8417c045c10036719a164ad8c04acb7d2a57505721b42b09616a2"
+    },
+    {
+      "path": "tests/test_phase0b_geometry.py",
+      "sha256": "b75bcb21197233ec9537b9220bff0252dfb927a56b2dadc0b37e345571003c76"
+    },
+    {
+      "path": "tests/test_resource_pressure.py",
+      "sha256": "a45483d7b2f2be5ce96fc03844f27d202e7e48c6250b4602f36524341ce5fb3a"
+    },
+    {
+      "path": "tests/test_resources.py",
+      "sha256": "386000be8e353af1b143d737214234fdef7f03a9de05616646381255e4ec2bdf"
+    },
+    {
+      "path": "tests/test_runtime.py",
+      "sha256": "a5c8aa9c341d64db00022e53edfd2789e0ffd40d713beff0131277a8b9c7bd25"
+    },
+    {
+      "path": "tests/test_runtime_camera_viewer.py",
+      "sha256": "080e3cc9beaa0819817075def557644f6fcc19e2742fe33b83544e6b400878ed"
+    },
+    {
+      "path": "tests/test_streaming_phase0b.py",
+      "sha256": "e400aefc2e2971b15bfebd2c7eaa8a66991be2051f374a173188f029c11e113d"
+    },
+    {
+      "path": "tests/test_streams.py",
+      "sha256": "525f781be2a4f7158c4f6d628fb9d14566dd0da8080c03a9ca51b01337be9331"
+    },
+    {
+      "path": "tests/test_transitions.py",
+      "sha256": "ff6b96bf8cc38a84d4d2adee6b83c44e0847f64e5ae7b80a018268f90c311c5b"
+    },
+    {
+      "path": "tools/analyze_audio.py",
+      "sha256": "3450560c70c4f3c1babc1708a94130bf29fc7beb54faecda505d97ca40f8253a"
+    },
+    {
+      "path": "tools/analyze_disc.py",
+      "sha256": "68ca48bee8698f7ae61c35fcbdd81b5ed45429ed22e15e7049bf33f40370e364"
+    },
+    {
+      "path": "tools/analyze_resources.py",
+      "sha256": "f74405db5e17a26fa9c6b1c7b18f4b581c49b18a4d8002c96fc340ba4a505892"
+    },
+    {
+      "path": "tools/analyze_streams.py",
+      "sha256": "5a5bfc63d3811a669a801387ed27bc33360d7f86dc1e50e9a332d067c26eecf4"
+    },
+    {
+      "path": "tools/analyze_transitions.py",
+      "sha256": "45be23cf2be0ef790bbcccdc80eec8fa3aea3fc3e99582366ff3dd648d186613"
+    },
+    {
+      "path": "tools/audit_sources.py",
+      "sha256": "32266f2b17bf83bf9944efded6a2252d83feecc6b2be6c6debac46597fbd001c"
+    },
+    {
+      "path": "tools/check_memory_budget.py",
+      "sha256": "9d1f40d28381ad7d9bbc21071c5cecdc9a75f04e15ad516876a1f5f4aa2567c4"
+    },
+    {
+      "path": "tools/check_repository.py",
+      "sha256": "e1a2e255e40b9866d78e33c2c6c93c31d50acf3f745952a695a4f5b713b88987"
+    },
+    {
+      "path": "tools/geometry_viewer.py",
+      "sha256": "55455b34810a7379ec39e7217360134aed7e11ac5983e83272553ccf167f7fdc"
+    },
+    {
+      "path": "tools/phase0b_geometry.py",
+      "sha256": "09ca320dd4647486145557a979b555f5e71385e13fae3cc61d2a9c4e1f04ec72"
+    },
+    {
+      "path": "tools/phase0b_runtime.py",
+      "sha256": "ad1f01c52974d7e227f99d3d1bf6e63ae8b3a153199f76c7367b479d050e270a"
+    },
+    {
+      "path": "tools/phase0b_streaming.py",
+      "sha256": "3ccdb0b958a1c4274a95f13a517656df370d0cb60a7dc95c8eff97feb0bab00f"
+    },
+    {
+      "path": "tools/reference_build.py",
+      "sha256": "a1767b83988464897e10f5d9539e3198c69b2698acbbdf87d029bcc6b96e7cfb"
+    },
+    {
+      "path": "tools/runtime_camera_viewer.py",
+      "sha256": "89ea43c04384251f8caeef783c33377284edd71aa0be98a038a1feead3e0870e"
+    },
+    {
+      "path": "tools/summarize_resource_pressure.py",
+      "sha256": "45f7412fcc449956c36090bb3f3716cf777325ca648faab98d76c3347028dbac"
+    },
+    {
+      "path": "tools/verify_phase0b.py",
+      "sha256": "cd978b2b2ee6fbb7a3a18b8f5fbb99557fdd99f03a2ceaf93e87d6b4287ada71"
+    },
+    {
+      "path": "tools/verify_reproducibility.py",
+      "sha256": "f2841524b91203fbaad824cc15822b471fad49388d48d1fb413582e4c0b8a967"
+    },
+    {
+      "path": "tools/write_provenance.py",
+      "sha256": "4171dc70b569e572f102beed05d770e79fdd009d28bbe95bc32beb25f906a97a"
+    }
+  ],
+  "hardware_tests_executed": false,
+  "native_reference_executed": false,
+  "reference_programs_byte_equal": 26,
+  "repository_audit": "reports/PHASE_0B_REPOSITORY_SAFETY.json",
+  "schema_version": 1,
+  "unit_tests": {
+    "command": "python3 -m unittest discover -s tests -q",
+    "count": 91,
+    "status": "PASS"
+  }
+}

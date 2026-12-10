@@ -1,5 +1,7 @@
 # Quellcodeanalyse – Phase 0
 
+**Aktualisierung Phase 0B:** Der hier dokumentierte Phase-0-Stand bleibt als historische Grundlage erhalten. Inzwischen wurden alle 26 PAL-Rev.-0-Programme unabhängig byteidentisch gelinkt, der case-sensitive Checkout eingerichtet und Original-MIPS-HLE-Traces erfasst. Der native ARM64-Port bleibt blockiert. Aktueller eigener Nachweis: [Referenzbuild und Laufzeit](../reports/runtime/RUNTIME_REPORT.md), [Phase-0B-Bericht](../reports/PHASE_0B_REPORT.md).
+
 Stand: 10.12.2026. **Gemessen** bedeutet hier am lokalen Git-Objektbestand geprüft; es bedeutet keinen erfolgreichen Nachbau oder Hardwaretest. **Berechnet** sind daraus abgeleitete Größen. **Geschätzt** sind Portierungsentscheidungen. **Unbekannt** bleibt unabhängig nicht bestätigtes Laufzeitverhalten. Reproduzierbare Bestandsaufnahme: `python3 tools/audit_sources.py`; Ergebnisse in [sources.json](../reports/sources.json) und [sources.csv](../reports/sources.csv).
 
 ## Verfügbarkeit und tatsächlicher Stand
