@@ -1,0 +1,81 @@
+{
+  "area15_note": "AREA15 has event scripts but no LD?AR15.BIN; events are referenced by shared runtime, not an ordinary independent loading area.",
+  "areas": 20,
+  "disc_executable_sha1": "118459cef9b3747f57b13a498c475ffb8ab512ec",
+  "files": 2287,
+  "gam_decode_errors": 0,
+  "gam_files": 816,
+  "language_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "languages_mapping_status": "source-derived, not text-content validated",
+  "load_tables": [
+    {
+      "exe": "EXE/MAIN0.EXE",
+      "file_offset": 451036,
+      "status": "gemessen",
+      "verified_entries": 1119
+    },
+    {
+      "exe": "EXE/MAIN1.EXE",
+      "file_offset": 451036,
+      "status": "gemessen",
+      "verified_entries": 1119
+    },
+    {
+      "exe": "EXE/MAIN2.EXE",
+      "file_offset": 451036,
+      "status": "gemessen",
+      "verified_entries": 1119
+    },
+    {
+      "exe": "EXE/MAIN3.EXE",
+      "file_offset": 451036,
+      "status": "gemessen",
+      "verified_entries": 1119
+    },
+    {
+      "exe": "EXE/MAIN4.EXE",
+      "file_offset": 451012,
+      "status": "gemessen",
+      "verified_entries": 1119
+    },
+    {
+      "exe": "EXE/MAIN5.EXE",
+      "file_offset": 451012,
+      "status": "gemessen",
+      "verified_entries": 1119
+    },
+    {
+      "exe": "EXE/MAIN6.EXE",
+      "file_offset": 451036,
+      "status": "gemessen",
+      "verified_entries": 1119
+    },
+    {
+      "exe": "EXE/MAIN7.EXE",
+      "file_offset": 451036,
+      "status": "gemessen",
+      "verified_entries": 1119
+    },
+    {
+      "exe": "EXE/MAIN8.EXE",
+      "file_offset": 451036,
+      "status": "gemessen",
+      "verified_entries": 1119
+    }
+  ],
+  "resource_blocks": 17199,
+  "runtime_residency": "unbekannt: static load slices do not include object pools, replacement, allocator lifetimes, or transient peaks",
+  "schema_version": 1,
+  "semantic_errors_all_languages": 0,
+  "semantic_errors_language0": 0
+}

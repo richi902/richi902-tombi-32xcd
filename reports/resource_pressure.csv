@@ -1,0 +1,11 @@
+population,metric,n,mean,median,maximum,maximum_sections,evidence
+section_only_language0,compressed_source_bytes,134,287688.8805970149,238946.5,1018397,"[{""area"": ""AREA05"", ""group"": 1}, {""area"": ""AREA05"", ""group"": 3}]",berechnet aus gemessenen Ladegruppen
+section_only_language0,expanded_source_bytes,134,416114.552238806,406232.0,1218500,"[{""area"": ""AREA05"", ""group"": 1}, {""area"": ""AREA05"", ""group"": 3}]",berechnet aus gemessenen Ladegruppen
+section_only_language0,resource_slice_bytes,134,176590.25373134328,101040.0,743364,"[{""area"": ""AREA05"", ""group"": 1}, {""area"": ""AREA05"", ""group"": 3}]",berechnet aus gemessenen Ladegruppen
+section_only_language0,vram_upload_bytes,134,239524.2985074627,212992.0,638976,"[{""area"": ""AREA09"", ""group"": 2}]",berechnet aus gemessenen Ladegruppen
+section_only_language0,polygons,134,1252.2761194029852,305.0,6910,"[{""area"": ""AREA06"", ""group"": 1}]",berechnet aus gemessenen Ladegruppen
+section_only_language0,vertex_corners,134,4756.223880597015,1116.0,25046,"[{""area"": ""AREA06"", ""group"": 1}]",berechnet aus gemessenen Ladegruppen
+section_only_language0,unique_coordinates_per_wmd_block_sum,134,1255.089552238806,244.5,6112,"[{""area"": ""AREA09"", ""group"": 1}]",berechnet aus gemessenen Ladegruppen
+section_only_language0,geometry_bytes,134,60957.880597014926,13834.0,327132,"[{""area"": ""AREA06"", ""group"": 1}]",berechnet aus gemessenen Ladegruppen
+base_plus_section_language0,base_plus_section_slice_bytes,134,626818.5223880596,632790.0,1065088,"[{""area"": ""AREA00"", ""group"": 1}, {""area"": ""AREA00"", ""group"": 2}, {""area"": ""AREA00"", ""group"": 3}]",berechnet aus gemessenen Ladegruppen
+base_plus_section_language0,base_plus_section_vram_upload_bytes,134,428796.17910447763,491520.0,688128,"[{""area"": ""AREA09"", ""group"": 2}]",berechnet aus gemessenen Ladegruppen

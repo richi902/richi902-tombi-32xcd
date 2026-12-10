@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "identities": [
+    {
+      "serial": "SCES_013.30",
+      "main0_sha1": "118459cef9b3747f57b13a498c475ffb8ab512ec",
+      "revision": "Rev 0",
+      "languages": ["English", "French", "German", "Italian", "Dutch"],
+      "region": "PAL Europe",
+      "sources": [
+        "https://github.com/afsenovilla/Tombi-Decomp/blob/354570dd193441a81a77d1f9b83fe32743942b02/docs/REV0.md",
+        "https://github.com/afsenovilla/Tombi-Decomp/blob/354570dd193441a81a77d1f9b83fe32743942b02/docs/DECOMP.md",
+        "https://github.com/hansbonini/psx_tomba/blob/a95a0de582e6fa2410ada43e1b6218f7b5870d12/config/sces_013.30/main0.yaml"
+      ],
+      "raw_track_sha1": "48833672d22ddbafe8c3e904dd3aa013a280e1ee",
+      "raw_track_source": "https://titlescreen.org/release/ryd9ngrq/tombi",
+      "raw_track_source_kind": "secondary Redump-derived catalogue; Redump primary unavailable"
+    }
+  ]
+}

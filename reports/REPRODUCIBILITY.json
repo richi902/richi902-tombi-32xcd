@@ -1,0 +1,313 @@
+{
+  "status": "PASS",
+  "runs": [
+    {
+      "tool": "disc",
+      "command": [
+        "tools/analyze_disc.py",
+        "original/TOMBI.CUE",
+        "--out",
+        "generated/verification/disc"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"disc_id\": \"SCES_013.30\", \"file_count\": 2287, \"total_iso_file_bytes\": 426091607, \"form2_file_count\": 30}\n",
+      "stderr": ""
+    },
+    {
+      "tool": "resources",
+      "command": [
+        "tools/analyze_resources.py",
+        "generated/disc",
+        "--out",
+        "generated/verification/resources"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"files\": 2287, \"gam_files\": 816, \"gam_decode_errors\": 0, \"areas\": 20, \"resource_blocks\": 17199, \"semantic_errors_language0\": 0}\n",
+      "stderr": ""
+    },
+    {
+      "tool": "streams",
+      "command": [
+        "tools/analyze_streams.py",
+        "generated/disc",
+        "--out",
+        "generated/verification/streams"
+      ],
+      "exit_code": 0,
+      "stdout": "30 XA/STR extents inventoried\n",
+      "stderr": ""
+    },
+    {
+      "tool": "audio",
+      "command": [
+        "tools/analyze_audio.py",
+        "--output",
+        "generated/verification/audio"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"wvd_files\": 52,\n  \"seq_files\": 36,\n  \"parsed_banks\": 83,\n  \"sample_occurrences\": 835,\n  \"error_count\": 0\n}\n",
+      "stderr": ""
+    },
+    {
+      "tool": "transitions",
+      "command": [
+        "tools/analyze_transitions.py",
+        "generated/disc",
+        "--out",
+        "generated/verification/transitions"
+      ],
+      "exit_code": 0,
+      "stdout": "322 bounded destination records; world graph incomplete\n",
+      "stderr": ""
+    },
+    {
+      "tool": "sources",
+      "command": [
+        "tools/audit_sources.py",
+        "--output",
+        "generated/verification"
+      ],
+      "exit_code": 0,
+      "stdout": "[\n  {\n    \"name\": \"Tombi-Decomp\",\n    \"commit\": \"354570dd193441a81a77d1f9b83fe32743942b02\",\n    \"tracked_files\": 12703,\n    \"c_files\": 11671\n  },\n  {\n    \"name\": \"psx_tomba\",\n    \"commit\": \"a95a0de582e6fa2410ada43e1b6218f7b5870d12\",\n    \"tracked_files\": 794,\n    \"c_files\": 290\n  },\n  {\n    \"name\": \"TombaRecomp\",\n    \"commit\": \"f9b9ba25271726b8e4de8d6a9f04e5b334568f53\",\n    \"tracked_files\": 440,\n    \"c_files\": 42\n  }\n]\n",
+      "stderr": ""
+    },
+    {
+      "tool": "pressure",
+      "command": [
+        "tools/summarize_resource_pressure.py",
+        "--output",
+        "generated/verification/resource_pressure"
+      ],
+      "exit_code": 0,
+      "stdout": "10 metrics; 134 language-0 sections; runtime remains unknown.\n",
+      "stderr": ""
+    },
+    {
+      "tool": "budget",
+      "command": [
+        "tools/check_memory_budget.py",
+        "--csv",
+        "generated/verification/memory_budget.csv"
+      ],
+      "exit_code": 0,
+      "stdout": "OVERFLOW cd_only stress_estimate sdram: 24576 bytes\nOVERFLOW cd_only stress_estimate cd_program_ram: 49152 bytes\n40 separate pool budgets validated; 2 declared planning overflows; no hardware measurements.\n",
+      "stderr": ""
+    }
+  ],
+  "byte_comparisons": [
+    {
+      "path": "audio/area_dependencies.csv",
+      "equal": true,
+      "sha256": "57b70c38207edd2f07d7d14b9e5debed1576f8cde07dff2f3206d79aa31b37b2"
+    },
+    {
+      "path": "audio/area_dependencies.json",
+      "equal": true,
+      "sha256": "ab983cc44de6f9b861f6674f64ac4858dec3715f6d3fbc1c69b8a97292bdcf2a"
+    },
+    {
+      "path": "audio/banks.csv",
+      "equal": true,
+      "sha256": "010e7c7e9f5d03bde975390576f375d0a1db016f60bfae8413d1c79e90631c7a"
+    },
+    {
+      "path": "audio/files.csv",
+      "equal": true,
+      "sha256": "bae29175947a01415616bc6e2378837c2262bc87af40d00a17c35fd0939f6422"
+    },
+    {
+      "path": "audio/samples.csv",
+      "equal": true,
+      "sha256": "1a4aa82847feb11c836447e344cacc6acf27fb43ddad6412dfc0c4bc6ad8d7fc"
+    },
+    {
+      "path": "audio/sequences.csv",
+      "equal": true,
+      "sha256": "2df6196c16ad12cf8f41c5498e88c5ddc57acc34c9c60449a4c7e3c22eab6236"
+    },
+    {
+      "path": "audio/sound_sets.csv",
+      "equal": true,
+      "sha256": "4c8196d1e218642d6362926d8804f596c75232d7aaf1b2709b88cc0912d9273e"
+    },
+    {
+      "path": "audio/summary.json",
+      "equal": true,
+      "sha256": "9bb0e29320b19cc33fc0f36f481058b5cf3037a20a556ca23c014071b40076ac"
+    },
+    {
+      "path": "disc/DISC_REPORT.md",
+      "equal": true,
+      "sha256": "961fb1aff11fec89c944f00ee75e64d6e1531f3769fd6267ffe3625f154ce92e"
+    },
+    {
+      "path": "disc/areas.csv",
+      "equal": true,
+      "sha256": "cc781be0f9ae38c7610d608759aa3ac09b15b18f220fac4eea4841106f3c7460"
+    },
+    {
+      "path": "disc/areas.json",
+      "equal": true,
+      "sha256": "9110b4934407038cf0d2778e6494051e1a3de3cc18265de5a45e34969bd95fc5"
+    },
+    {
+      "path": "disc/disc.json",
+      "equal": true,
+      "sha256": "4bf091f541ed7af6e5b8d5befbac6680749fc2e8b0b608b984daac96b7b877e4"
+    },
+    {
+      "path": "disc/files.csv",
+      "equal": true,
+      "sha256": "10376ecf3d4a3f4a769045abe6a9bf0a55f3fdda22f53a8b10bd8e43d475a927"
+    },
+    {
+      "path": "disc/files.json",
+      "equal": true,
+      "sha256": "ffde9220b69d75f106582724400d0988cebbf716cc73e84906edb29e1d2c700f"
+    },
+    {
+      "path": "memory_budget.csv",
+      "equal": true,
+      "sha256": "44689132748c9006c5cfee6165a696e0f7360f02d4648e2e80a862ec3c0ed437"
+    },
+    {
+      "path": "resource_pressure.csv",
+      "equal": true,
+      "sha256": "dedc57ebac3beb865761eae0c3034f957534f6296262d64bafceb9cebb951940"
+    },
+    {
+      "path": "resource_pressure.json",
+      "equal": true,
+      "sha256": "41de79389906a908fa655373c8a3f2082c489465b57e6cbd084378c6eab743b0"
+    },
+    {
+      "path": "resources/RESOURCE_REPORT.md",
+      "equal": true,
+      "sha256": "8b89c8449123233088f583aed672e0462c12b0dcbb266e922a91453039384598"
+    },
+    {
+      "path": "resources/areas.csv",
+      "equal": true,
+      "sha256": "7435785b3174d8d390879a9b3d58cbb93d39e0bed102f9b707325eb629b921dd"
+    },
+    {
+      "path": "resources/areas.json",
+      "equal": true,
+      "sha256": "e5d428b1da20a6434f0e0e3078c053a7c01f6bf2fe469bdbc2645132116702de"
+    },
+    {
+      "path": "resources/assets.csv",
+      "equal": true,
+      "sha256": "39cd2f9da1f8a602fc87a96788b5f2ba23cc103c95bc4db39912dd35aa978c19"
+    },
+    {
+      "path": "resources/assets.json",
+      "equal": true,
+      "sha256": "bd3ac7089557b4890d852c1f0af6b8679e32a2f28be13844185ab738d8ed3110"
+    },
+    {
+      "path": "resources/errors.csv",
+      "equal": true,
+      "sha256": "179f69f0d7e8ad2a45c2042adbaba5f197a41984483ebf737da581f5afa219c7"
+    },
+    {
+      "path": "resources/errors.json",
+      "equal": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "resources/load_groups.csv",
+      "equal": true,
+      "sha256": "ba2fa3f444b2a28356018f7b70676f7fe17f9f14810fc23568e960d500a29fb6"
+    },
+    {
+      "path": "resources/load_groups.json",
+      "equal": true,
+      "sha256": "15311cfe2caa5b252f38ad7ef8841a2dc470eb368f5a8ba47d0507c307f1f7cf"
+    },
+    {
+      "path": "resources/resource_blocks.csv",
+      "equal": true,
+      "sha256": "cdc3b8a422d4bfa6db4337e9d99bd5f6ebbed38249304f83c4dbd589a4ad727e"
+    },
+    {
+      "path": "resources/resource_blocks.json",
+      "equal": true,
+      "sha256": "18530a51aa0bacbcc6b2b675122491a256d47c2eefd1bc5701ebee166787acd0"
+    },
+    {
+      "path": "resources/summary.json",
+      "equal": true,
+      "sha256": "248080285b9e7e33dcdcbae4bae97a2f312434631eea000857b15287e81c9427"
+    },
+    {
+      "path": "sources.csv",
+      "equal": true,
+      "sha256": "fd95a2daea3a976a7536752893d9efc03b7c99abc482bf788b0e3a43ef06d5fa"
+    },
+    {
+      "path": "sources.json",
+      "equal": true,
+      "sha256": "d24f2503e2ccca083622fb2cc10bd1192abb6f037b94508b6cd5f011f4bac5e5"
+    },
+    {
+      "path": "streams/channels.csv",
+      "equal": true,
+      "sha256": "bdc9990eddc826e6f04078b6f3f07aa207b3bdc7587acd0b450ebfd6622dcf16"
+    },
+    {
+      "path": "streams/streams.csv",
+      "equal": true,
+      "sha256": "79928275af413b8571da0c2f295c4a7619fec3b0179bb1c3ce84d5278cf72ad3"
+    },
+    {
+      "path": "streams/streams.json",
+      "equal": true,
+      "sha256": "4946e3cd6d4b6272ef227a951d02ec69987be2fbc2fdc4c91804bbc5f1b8c145"
+    },
+    {
+      "path": "streams/summary.json",
+      "equal": true,
+      "sha256": "66120823a375b34d4de6ceecce547680666ac111441c5ce5eb6b8f9601a5794f"
+    },
+    {
+      "path": "transitions/TRANSITION_REPORT.md",
+      "equal": true,
+      "sha256": "4f7e945c9a2e712cd88510707ee5f1df66412d844aac21e3f4220d4ac6751ec8"
+    },
+    {
+      "path": "transitions/coverage.json",
+      "equal": true,
+      "sha256": "ff5857666fd3b767ea80182262d755caa29415e9e3043565d5c1101c8d4d6485"
+    },
+    {
+      "path": "transitions/entries.csv",
+      "equal": true,
+      "sha256": "2f2979299aabf6bf0e56241075922ea7c643fdcaa3a81e6ab79c646e540ae2f6"
+    },
+    {
+      "path": "transitions/entries.json",
+      "equal": true,
+      "sha256": "a3ce429b2cf818308720035a0978d2b8f5a90290b31ca5cd493f96e1dc2116e8"
+    },
+    {
+      "path": "transitions/neighbors.csv",
+      "equal": true,
+      "sha256": "4f8ac4ab4b4975d967e552cc48a6a8757b9aa46295d39f6aefaa3d9bca97f404"
+    },
+    {
+      "path": "transitions/neighbors.json",
+      "equal": true,
+      "sha256": "0e3c6190c2aee6d595f4fc001255974b5ca557a38b3fc534f885fc65b2bad07b"
+    },
+    {
+      "path": "transitions/summary.json",
+      "equal": true,
+      "sha256": "937a5e7d102d9bf7a152228ffcd2c6584b42fb95685d0bb3ea337dfe7ddb1fa7"
+    }
+  ],
+  "limitations": [
+    "Compares deterministic metadata tools against the current reports, not a second disc dump.",
+    "No runtime, source matching build, target hardware, or audio/video decode validation."
+  ]
+}

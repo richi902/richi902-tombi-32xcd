@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "evidence_date": "2026-12-10",
+  "wvd_files": 52,
+  "seq_files": 36,
+  "parsed_banks": 83,
+  "sample_occurrences": 835,
+  "nonempty_sample_occurrences": 835,
+  "unique_nonempty_sample_hashes": 353,
+  "file_bytes": 7431895,
+  "allocated_adpcm_bytes_occurrence_sum": 6858768,
+  "pcm16_mono_capacity_bytes_occurrence_sum": 24005688,
+  "pcm8_mono_capacity_bytes_occurrence_sum": 12002844,
+  "max_bank": {
+    "path": "SND_INI.WVD",
+    "version": 7,
+    "bank_id": 0,
+    "declared_vab_bytes": 209760,
+    "header_bytes": 4128,
+    "body_bytes": 205632,
+    "declared_programs": 3,
+    "active_program_records": 3,
+    "declared_tones": 40,
+    "declared_samples": 38,
+    "nonempty_samples": 38,
+    "allocated_adpcm_bytes": 205632,
+    "unassigned_body_bytes": 0,
+    "pcm16_mono_capacity_bytes": 719712,
+    "pcm8_mono_capacity_bytes": 359856,
+    "bank": 0,
+    "header_file_offset": 291436,
+    "body_file_offset": 28
+  },
+  "min_seq_ppqn": 480,
+  "max_seq_ppqn": 480,
+  "error_count": 0,
+  "errors": [],
+  "limitations": [
+    "ADPCM and audio waveforms are not decoded or exported.",
+    "Capacity = allocated 16-byte blocks * 28 mono samples; end/loop flags can shorten playback.",
+    "Original sample rate and pitch, song durations, peak voice counts and active soundbank sets remain unknown.",
+    "Occurrence sums include repeated banks/samples; they are not concurrent runtime memory.",
+    "SEQ header parsing does not validate MIDI event streams or determine total tempo/duration."
+  ],
+  "area_mapping_status": "teilweise gemessen",
+  "area_mapping_unresolved": [
+    {
+      "area": "AREA11",
+      "selector": 4,
+      "reason": "load group exists beyond independently bounded sound selector span; not assumed to be a playable section"
+    },
+    {
+      "area": "AREA15",
+      "reason": "no independent language-0 area loader; selector reachability unknown"
+    },
+    {
+      "area": "AREA17",
+      "selector": 8,
+      "reason": "load group exists beyond independently bounded sound selector span; not assumed to be a playable section"
+    },
+    {
+      "area": "AREA17",
+      "selector": 9,
+      "reason": "load group exists beyond independently bounded sound selector span; not assumed to be a playable section"
+    },
+    {
+      "area": "AREA17",
+      "selector": 10,
+      "reason": "load group exists beyond independently bounded sound selector span; not assumed to be a playable section"
+    }
+  ]
+}

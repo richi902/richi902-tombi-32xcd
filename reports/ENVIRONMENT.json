@@ -1,0 +1,26 @@
+{
+  "status": "gemessen",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "tools": {
+    "python3": "/opt/homebrew/bin/python3",
+    "git": "/usr/bin/git",
+    "make": "/usr/bin/make",
+    "clang": "/usr/bin/clang",
+    "cmake": "/opt/homebrew/bin/cmake",
+    "mips-linux-gnu-gcc": null,
+    "mipsel-linux-gnu-gcc": null,
+    "sh-elf-gcc": null,
+    "m68k-elf-gcc": "/opt/homebrew/bin/m68k-elf-gcc",
+    "wasm2c": null,
+    "wasm-opt": null,
+    "sdl2-config": "/opt/homebrew/bin/sdl2-config",
+    "docker": null,
+    "ghidra": null,
+    "objdump": "/usr/bin/objdump"
+  },
+  "limitations": [
+    "PATH lookup only; binaries outside PATH and local SDK installations not exhaustively searched.",
+    "No toolchain installation or game execution performed."
+  ]
+}

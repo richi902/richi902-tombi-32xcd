@@ -1,0 +1,946 @@
+[
+  {
+    "area": "AREA00",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 3,
+    "section": 0,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA00",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 1,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA00",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 3,
+    "section": 2,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA00",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 3,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA00",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 4,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA00",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 5,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA01",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 0,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA01",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 3,
+    "section": 1,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA01",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 3,
+    "section": 2,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA01",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 4,
+    "section": 3,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA01",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 4,
+    "section": 4,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA02",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 0,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA02",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 1,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA02",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 1,
+    "section": 2,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA02",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 5,
+    "section": 3,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA02",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 1,
+    "section": 4,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA02",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 3,
+    "section": 5,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA03",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 3,
+    "section": 0,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA03",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 4,
+    "section": 1,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA03",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 3,
+    "section": 2,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA03",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 3,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA03",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 3,
+    "section": 4,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA03",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 4,
+    "section": 5,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA04",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 12,
+    "section": 0,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA04",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 6,
+    "section": 1,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA04",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 12,
+    "section": 2,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA04",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 6,
+    "section": 3,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA04",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 1,
+    "section": 4,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA04",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 1,
+    "section": 5,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA04",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 1,
+    "section": 6,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA04",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 1,
+    "section": 7,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA04",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 1,
+    "section": 8,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA04",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 1,
+    "section": 9,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA04",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 1,
+    "section": 10,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA04",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 11,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA04",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 1,
+    "section": 12,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA04",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 13,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA04",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 14,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA04",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 1,
+    "section": 15,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA04",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 1,
+    "section": 16,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA04",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 1,
+    "section": 17,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA04",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 1,
+    "section": 18,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA04",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 1,
+    "section": 19,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA05",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 3,
+    "section": 0,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA05",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 1,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA05",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 3,
+    "section": 2,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA05",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 3,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA06",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 1,
+    "section": 0,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA06",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 1,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA06",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 1,
+    "section": 2,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA07",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 0,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA07",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 3,
+    "section": 1,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA07",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 3,
+    "section": 2,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA07",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 4,
+    "section": 3,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA07",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 4,
+    "section": 4,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA08",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 0,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA08",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 1,
+    "section": 1,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA08",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 2,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA08",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 1,
+    "section": 3,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA09",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 4,
+    "section": 0,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA09",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 3,
+    "section": 1,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA09",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 2,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA09",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 3,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA09",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 4,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA09",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 5,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA09",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 6,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA10",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 0,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA10",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 3,
+    "section": 1,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA10",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 3,
+    "section": 2,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA10",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 4,
+    "section": 3,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA10",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 4,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA10",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 3,
+    "section": 5,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA10",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 3,
+    "section": 6,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA10",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 4,
+    "section": 7,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA10",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 8,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA11",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 0,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA11",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 1,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA11",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 1,
+    "section": 2,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA11",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 3,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA11",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 1,
+    "section": 4,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA12",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 12,
+    "section": 0,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA12",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 6,
+    "section": 1,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA12",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 12,
+    "section": 2,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA12",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 6,
+    "section": 3,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA12",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 1,
+    "section": 4,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA12",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 1,
+    "section": 5,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA12",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 1,
+    "section": 6,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA12",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 1,
+    "section": 7,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA12",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 1,
+    "section": 8,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA12",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 1,
+    "section": 9,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA12",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 1,
+    "section": 10,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA12",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 11,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA12",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 1,
+    "section": 12,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA12",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 13,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA12",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 14,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA12",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 1,
+    "section": 15,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA12",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 1,
+    "section": 16,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA12",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 1,
+    "section": 17,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA12",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 1,
+    "section": 18,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA12",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 1,
+    "section": 19,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA13",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 1,
+    "section": 0,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA13",
+    "reason": "No bounded camera destination table; separate handler required",
+    "section": 1,
+    "status": "unbekannt"
+  },
+  {
+    "area": "AREA14",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 0,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA14",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 1,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA14",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 2,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA14",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 3,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA14",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 4,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA14",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 5,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA14",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 6,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA14",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 7,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA15",
+    "reason": "No standalone area loader; event-resource area",
+    "sections": 0,
+    "status": "unbekannt",
+    "validated_sections": 0
+  },
+  {
+    "area": "AREA16",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 3,
+    "section": 0,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA16",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 1,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA16",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 2,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA16",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 1,
+    "section": 3,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA16",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 4,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA16",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 5,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA16",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 1,
+    "section": 6,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA17",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 0,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA17",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 1,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA17",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 4,
+    "section": 2,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA17",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 1,
+    "section": 3,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA17",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 1,
+    "section": 4,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA17",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 1,
+    "section": 5,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA17",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 6,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA17",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 4,
+    "section": 7,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA17",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 1,
+    "section": 8,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA17",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 1,
+    "section": 9,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA17",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 1,
+    "section": 10,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA18",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 0,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA18",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 4,
+    "section": 1,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA18",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 1,
+    "section": 2,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA19",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 0,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA19",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 2,
+    "section": 1,
+    "status": "gemessen"
+  },
+  {
+    "area": "AREA19",
+    "boundary_method": "next distinct section start or start of containing pointer table",
+    "entries": 1,
+    "section": 2,
+    "status": "gemessen"
+  }
+]

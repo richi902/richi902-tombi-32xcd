@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "references": [
+    {
+      "name": "Tombi-Decomp",
+      "url": "https://github.com/afsenovilla/Tombi-Decomp",
+      "status": "gemessen",
+      "commit": "354570dd193441a81a77d1f9b83fe32743942b02",
+      "commit_date": "2026-12-10T15:39:30Z",
+      "tracked_files": 12703,
+      "c_files": 11671,
+      "submodules": 0,
+      "license_note": "MIT; third-party notices apply",
+      "license_files": [
+        "LICENSE",
+        "THIRD_PARTY_NOTICES.md",
+        "port2/third_party/libchdr/LICENSE.txt",
+        "port2/third_party/libchdr/deps/lzma-26.02/LICENSE"
+      ],
+      "case_collisions": [
+        [
+          "src/Rand.c",
+          "src/rand.c"
+        ]
+      ],
+      "dirty": true,
+      "limitation": "Source inventory only; no independent matching build or full-game playthrough"
+    },
+    {
+      "name": "psx_tomba",
+      "url": "https://github.com/hansbonini/psx_tomba",
+      "status": "gemessen",
+      "commit": "a95a0de582e6fa2410ada43e1b6218f7b5870d12",
+      "commit_date": "2026-11-23T16:56:49-03:00",
+      "tracked_files": 794,
+      "c_files": 290,
+      "submodules": 6,
+      "license_note": "README claims MIT; no tracked LICENSE/COPYING found",
+      "license_files": [],
+      "case_collisions": [],
+      "dirty": false,
+      "limitation": "Source inventory only; no independent matching build or full-game playthrough"
+    },
+    {
+      "name": "TombaRecomp",
+      "url": "https://github.com/mstan/TombaRecomp",
+      "status": "gemessen",
+      "commit": "f9b9ba25271726b8e4de8d6a9f04e5b334568f53",
+      "commit_date": "2026-12-09T11:28:26-08:00",
+      "tracked_files": 440,
+      "c_files": 42,
+      "submodules": 2,
+      "license_note": "PolyForm Noncommercial 1.0.0; submodules separate",
+      "license_files": [
+        "LICENSE",
+        "docs/launcher-theme-handoff/current-assets/fonts/NOTICE.md",
+        "examples/hd-texture-pack/mods/texture-packs/SCUS-94236/LICENSE",
+        "handoff/upstream-bugs-2026-10-21/LICENSE.framework"
+      ],
+      "case_collisions": [],
+      "dirty": false,
+      "limitation": "Source inventory only; no independent matching build or full-game playthrough"
+    }
+  ]
+}

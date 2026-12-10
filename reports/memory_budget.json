@@ -1,0 +1,623 @@
+{
+  "schema_version": 1,
+  "units": "bytes",
+  "status": "planning_only_not_measured_area_requirements",
+  "notes": [
+    "Representative and stress scenarios are illustrative allocation ceilings, not measured average/worst game areas.",
+    "CD-only stress deliberately oversubscribes SDRAM by 24 KiB and Program RAM by 48 KiB to expose code-residency sensitivity.",
+    "No transfer buffer aliases unless explicitly stated; split Word RAM ownership must be respected.",
+    "Backup RAM is persistent storage, not available general-purpose runtime RAM."
+  ],
+  "budgets": [
+    {
+      "architecture": "hybrid",
+      "scenario": "representative_estimate",
+      "region": "sdram",
+      "capacity_bytes": 262144,
+      "allocations_bytes": {
+        "hot_code": 49152,
+        "stacks": 8192,
+        "heap": 8192,
+        "simulation_snapshot": 8192,
+        "geometry": 32768,
+        "textures": 49152,
+        "animation": 24576,
+        "render_lists": 16384,
+        "transfer": 8192,
+        "decompression": 8192,
+        "reserve": 49152
+      },
+      "evidence": "geschaetzt"
+    },
+    {
+      "architecture": "hybrid",
+      "scenario": "representative_estimate",
+      "region": "md_work_ram",
+      "capacity_bytes": 65536,
+      "allocations_bytes": {
+        "code": 16384,
+        "stacks": 4096,
+        "input_and_io": 4096,
+        "mailboxes": 2048,
+        "scene_snapshot": 8192,
+        "vdp_queue": 4096,
+        "save_staging": 4096,
+        "heap": 4096,
+        "reserve": 18432
+      },
+      "evidence": "geschaetzt"
+    },
+    {
+      "architecture": "hybrid",
+      "scenario": "representative_estimate",
+      "region": "md_vram",
+      "capacity_bytes": 65536,
+      "allocations_bytes": {
+        "background_tiles": 40960,
+        "maps": 8192,
+        "sprite_tiles": 4096,
+        "hud_tiles": 4096,
+        "reserve": 8192
+      },
+      "evidence": "geschaetzt"
+    },
+    {
+      "architecture": "hybrid",
+      "scenario": "representative_estimate",
+      "region": "cd_program_ram",
+      "capacity_bytes": 524288,
+      "allocations_bytes": {
+        "sub_code": 49152,
+        "stacks": 8192,
+        "heap": 8192,
+        "game_state": 24576,
+        "collision": 49152,
+        "events": 16384,
+        "ai": 16384,
+        "cold_area_data": 98304,
+        "cd_read_queue": 32768,
+        "decompression": 65536,
+        "audio_staging": 32768,
+        "bios_and_vectors_reservation": 16384,
+        "save_staging": 8192,
+        "reserve": 98304
+      },
+      "evidence": "geschaetzt"
+    },
+    {
+      "architecture": "hybrid",
+      "scenario": "representative_estimate",
+      "region": "cd_word_ram",
+      "capacity_bytes": 262144,
+      "allocations_bytes": {
+        "bank0_payload": 65536,
+        "bank0_control": 4096,
+        "bank0_reserve": 61440,
+        "bank1_payload": 65536,
+        "bank1_control": 4096,
+        "bank1_reserve": 61440
+      },
+      "evidence": "geschaetzt"
+    },
+    {
+      "architecture": "hybrid",
+      "scenario": "representative_estimate",
+      "region": "cd_pcm_ram",
+      "capacity_bytes": 65536,
+      "allocations_bytes": {
+        "resident_effects": 40960,
+        "speech_stream_buffers": 16384,
+        "reserve": 8192
+      },
+      "evidence": "geschaetzt"
+    },
+    {
+      "architecture": "hybrid",
+      "scenario": "representative_estimate",
+      "region": "z80_ram",
+      "capacity_bytes": 8192,
+      "allocations_bytes": {
+        "code": 4096,
+        "stacks_and_state": 1024,
+        "command_queue": 1024,
+        "reserve": 2048
+      },
+      "evidence": "geschaetzt"
+    },
+    {
+      "architecture": "hybrid",
+      "scenario": "representative_estimate",
+      "region": "cartridge_rom",
+      "capacity_bytes": 4194304,
+      "allocations_bytes": {
+        "bootstrap_68k_z80": 65536,
+        "sh2_cold_code": 524288,
+        "static_tables": 262144,
+        "common_textures": 1048576,
+        "common_animation": 524288,
+        "menu_fonts_languages": 655360,
+        "codec_tables": 65536,
+        "manifest": 65536,
+        "reserve": 983040
+      },
+      "evidence": "geschaetzt"
+    },
+    {
+      "architecture": "hybrid",
+      "scenario": "representative_estimate",
+      "region": "framebuffer_bank0",
+      "capacity_bytes": 131072,
+      "allocations_bytes": {
+        "line_table": 512,
+        "pixels_320x224_8bpp": 71680,
+        "unused_reserved": 58880
+      },
+      "evidence": "berechnet"
+    },
+    {
+      "architecture": "hybrid",
+      "scenario": "representative_estimate",
+      "region": "framebuffer_bank1",
+      "capacity_bytes": 131072,
+      "allocations_bytes": {
+        "line_table": 512,
+        "pixels_320x224_8bpp": 71680,
+        "unused_reserved": 58880
+      },
+      "evidence": "berechnet"
+    },
+    {
+      "architecture": "hybrid",
+      "scenario": "stress_estimate",
+      "region": "sdram",
+      "capacity_bytes": 262144,
+      "allocations_bytes": {
+        "hot_code": 57344,
+        "stacks": 8192,
+        "heap": 8192,
+        "simulation_snapshot": 8192,
+        "geometry": 40960,
+        "textures": 57344,
+        "animation": 24576,
+        "render_lists": 16384,
+        "transfer": 12288,
+        "decompression": 8192,
+        "reserve": 20480
+      },
+      "evidence": "geschaetzt"
+    },
+    {
+      "architecture": "hybrid",
+      "scenario": "stress_estimate",
+      "region": "md_work_ram",
+      "capacity_bytes": 65536,
+      "allocations_bytes": {
+        "code": 20480,
+        "stacks": 4096,
+        "input_and_io": 4096,
+        "mailboxes": 2048,
+        "scene_snapshot": 12288,
+        "vdp_queue": 4096,
+        "save_staging": 4096,
+        "heap": 4096,
+        "reserve": 10240
+      },
+      "evidence": "geschaetzt"
+    },
+    {
+      "architecture": "hybrid",
+      "scenario": "stress_estimate",
+      "region": "md_vram",
+      "capacity_bytes": 65536,
+      "allocations_bytes": {
+        "background_tiles": 45056,
+        "maps": 8192,
+        "sprite_tiles": 4096,
+        "hud_tiles": 4096,
+        "reserve": 4096
+      },
+      "evidence": "geschaetzt"
+    },
+    {
+      "architecture": "hybrid",
+      "scenario": "stress_estimate",
+      "region": "cd_program_ram",
+      "capacity_bytes": 524288,
+      "allocations_bytes": {
+        "sub_code": 65536,
+        "stacks": 8192,
+        "heap": 8192,
+        "game_state": 32768,
+        "collision": 65536,
+        "events": 24576,
+        "ai": 24576,
+        "cold_area_data": 98304,
+        "cd_read_queue": 32768,
+        "decompression": 65536,
+        "audio_staging": 49152,
+        "bios_and_vectors_reservation": 16384,
+        "save_staging": 8192,
+        "reserve": 24576
+      },
+      "evidence": "geschaetzt"
+    },
+    {
+      "architecture": "hybrid",
+      "scenario": "stress_estimate",
+      "region": "cd_word_ram",
+      "capacity_bytes": 262144,
+      "allocations_bytes": {
+        "bank0_payload": 114688,
+        "bank0_control": 4096,
+        "bank0_reserve": 12288,
+        "bank1_payload": 114688,
+        "bank1_control": 4096,
+        "bank1_reserve": 12288
+      },
+      "evidence": "geschaetzt"
+    },
+    {
+      "architecture": "hybrid",
+      "scenario": "stress_estimate",
+      "region": "cd_pcm_ram",
+      "capacity_bytes": 65536,
+      "allocations_bytes": {
+        "resident_effects": 49152,
+        "speech_stream_buffers": 12288,
+        "reserve": 4096
+      },
+      "evidence": "geschaetzt"
+    },
+    {
+      "architecture": "hybrid",
+      "scenario": "stress_estimate",
+      "region": "z80_ram",
+      "capacity_bytes": 8192,
+      "allocations_bytes": {
+        "code": 4096,
+        "stacks_and_state": 1024,
+        "command_queue": 1024,
+        "reserve": 2048
+      },
+      "evidence": "geschaetzt"
+    },
+    {
+      "architecture": "hybrid",
+      "scenario": "stress_estimate",
+      "region": "cartridge_rom",
+      "capacity_bytes": 4194304,
+      "allocations_bytes": {
+        "bootstrap_68k_z80": 65536,
+        "sh2_cold_code": 524288,
+        "static_tables": 262144,
+        "common_textures": 1048576,
+        "common_animation": 524288,
+        "menu_fonts_languages": 655360,
+        "codec_tables": 65536,
+        "manifest": 65536,
+        "reserve": 983040
+      },
+      "evidence": "geschaetzt"
+    },
+    {
+      "architecture": "hybrid",
+      "scenario": "stress_estimate",
+      "region": "framebuffer_bank0",
+      "capacity_bytes": 131072,
+      "allocations_bytes": {
+        "line_table": 512,
+        "pixels_320x224_8bpp": 71680,
+        "unused_reserved": 58880
+      },
+      "evidence": "berechnet"
+    },
+    {
+      "architecture": "hybrid",
+      "scenario": "stress_estimate",
+      "region": "framebuffer_bank1",
+      "capacity_bytes": 131072,
+      "allocations_bytes": {
+        "line_table": 512,
+        "pixels_320x224_8bpp": 71680,
+        "unused_reserved": 58880
+      },
+      "evidence": "berechnet"
+    },
+    {
+      "architecture": "cd_only",
+      "scenario": "representative_estimate",
+      "region": "sdram",
+      "capacity_bytes": 262144,
+      "allocations_bytes": {
+        "hot_code": 65536,
+        "stacks": 8192,
+        "heap": 8192,
+        "simulation_snapshot": 8192,
+        "geometry": 32768,
+        "textures": 49152,
+        "animation": 24576,
+        "render_lists": 16384,
+        "transfer": 8192,
+        "decompression": 8192,
+        "reserve": 32768
+      },
+      "evidence": "geschaetzt"
+    },
+    {
+      "architecture": "cd_only",
+      "scenario": "representative_estimate",
+      "region": "md_work_ram",
+      "capacity_bytes": 65536,
+      "allocations_bytes": {
+        "code": 16384,
+        "stacks": 4096,
+        "input_and_io": 4096,
+        "mailboxes": 2048,
+        "scene_snapshot": 8192,
+        "vdp_queue": 4096,
+        "save_staging": 4096,
+        "heap": 4096,
+        "reserve": 18432
+      },
+      "evidence": "geschaetzt"
+    },
+    {
+      "architecture": "cd_only",
+      "scenario": "representative_estimate",
+      "region": "md_vram",
+      "capacity_bytes": 65536,
+      "allocations_bytes": {
+        "background_tiles": 40960,
+        "maps": 8192,
+        "sprite_tiles": 4096,
+        "hud_tiles": 4096,
+        "reserve": 8192
+      },
+      "evidence": "geschaetzt"
+    },
+    {
+      "architecture": "cd_only",
+      "scenario": "representative_estimate",
+      "region": "cd_program_ram",
+      "capacity_bytes": 524288,
+      "allocations_bytes": {
+        "sub_code": 65536,
+        "stacks": 8192,
+        "heap": 8192,
+        "game_state": 24576,
+        "collision": 49152,
+        "events": 16384,
+        "ai": 16384,
+        "cold_area_data": 98304,
+        "cd_read_queue": 32768,
+        "decompression": 65536,
+        "audio_staging": 32768,
+        "bios_and_vectors_reservation": 16384,
+        "save_staging": 8192,
+        "reserve": 49152,
+        "cold_sh2_overlay_store": 32768
+      },
+      "evidence": "geschaetzt"
+    },
+    {
+      "architecture": "cd_only",
+      "scenario": "representative_estimate",
+      "region": "cd_word_ram",
+      "capacity_bytes": 262144,
+      "allocations_bytes": {
+        "bank0_payload": 65536,
+        "bank0_control": 4096,
+        "bank0_reserve": 61440,
+        "bank1_payload": 65536,
+        "bank1_control": 4096,
+        "bank1_reserve": 61440
+      },
+      "evidence": "geschaetzt"
+    },
+    {
+      "architecture": "cd_only",
+      "scenario": "representative_estimate",
+      "region": "cd_pcm_ram",
+      "capacity_bytes": 65536,
+      "allocations_bytes": {
+        "resident_effects": 40960,
+        "speech_stream_buffers": 16384,
+        "reserve": 8192
+      },
+      "evidence": "geschaetzt"
+    },
+    {
+      "architecture": "cd_only",
+      "scenario": "representative_estimate",
+      "region": "z80_ram",
+      "capacity_bytes": 8192,
+      "allocations_bytes": {
+        "code": 4096,
+        "stacks_and_state": 1024,
+        "command_queue": 1024,
+        "reserve": 2048
+      },
+      "evidence": "geschaetzt"
+    },
+    {
+      "architecture": "cd_only",
+      "scenario": "representative_estimate",
+      "region": "cartridge_rom",
+      "capacity_bytes": 0,
+      "allocations_bytes": {},
+      "evidence": "geschaetzt"
+    },
+    {
+      "architecture": "cd_only",
+      "scenario": "representative_estimate",
+      "region": "framebuffer_bank0",
+      "capacity_bytes": 131072,
+      "allocations_bytes": {
+        "line_table": 512,
+        "pixels_320x224_8bpp": 71680,
+        "unused_reserved": 58880
+      },
+      "evidence": "berechnet"
+    },
+    {
+      "architecture": "cd_only",
+      "scenario": "representative_estimate",
+      "region": "framebuffer_bank1",
+      "capacity_bytes": 131072,
+      "allocations_bytes": {
+        "line_table": 512,
+        "pixels_320x224_8bpp": 71680,
+        "unused_reserved": 58880
+      },
+      "evidence": "berechnet"
+    },
+    {
+      "architecture": "cd_only",
+      "scenario": "stress_estimate",
+      "region": "sdram",
+      "capacity_bytes": 262144,
+      "allocations_bytes": {
+        "hot_code": 81920,
+        "stacks": 8192,
+        "heap": 8192,
+        "simulation_snapshot": 8192,
+        "geometry": 40960,
+        "textures": 57344,
+        "animation": 24576,
+        "render_lists": 16384,
+        "transfer": 12288,
+        "decompression": 8192,
+        "reserve": 20480
+      },
+      "evidence": "geschaetzt"
+    },
+    {
+      "architecture": "cd_only",
+      "scenario": "stress_estimate",
+      "region": "md_work_ram",
+      "capacity_bytes": 65536,
+      "allocations_bytes": {
+        "code": 20480,
+        "stacks": 4096,
+        "input_and_io": 4096,
+        "mailboxes": 2048,
+        "scene_snapshot": 12288,
+        "vdp_queue": 4096,
+        "save_staging": 4096,
+        "heap": 4096,
+        "reserve": 10240
+      },
+      "evidence": "geschaetzt"
+    },
+    {
+      "architecture": "cd_only",
+      "scenario": "stress_estimate",
+      "region": "md_vram",
+      "capacity_bytes": 65536,
+      "allocations_bytes": {
+        "background_tiles": 45056,
+        "maps": 8192,
+        "sprite_tiles": 4096,
+        "hud_tiles": 4096,
+        "reserve": 4096
+      },
+      "evidence": "geschaetzt"
+    },
+    {
+      "architecture": "cd_only",
+      "scenario": "stress_estimate",
+      "region": "cd_program_ram",
+      "capacity_bytes": 524288,
+      "allocations_bytes": {
+        "sub_code": 81920,
+        "stacks": 8192,
+        "heap": 8192,
+        "game_state": 32768,
+        "collision": 65536,
+        "events": 24576,
+        "ai": 24576,
+        "cold_area_data": 98304,
+        "cd_read_queue": 32768,
+        "decompression": 65536,
+        "audio_staging": 49152,
+        "bios_and_vectors_reservation": 16384,
+        "save_staging": 8192,
+        "reserve": 24576,
+        "cold_sh2_overlay_store": 32768
+      },
+      "evidence": "geschaetzt"
+    },
+    {
+      "architecture": "cd_only",
+      "scenario": "stress_estimate",
+      "region": "cd_word_ram",
+      "capacity_bytes": 262144,
+      "allocations_bytes": {
+        "bank0_payload": 114688,
+        "bank0_control": 4096,
+        "bank0_reserve": 12288,
+        "bank1_payload": 114688,
+        "bank1_control": 4096,
+        "bank1_reserve": 12288
+      },
+      "evidence": "geschaetzt"
+    },
+    {
+      "architecture": "cd_only",
+      "scenario": "stress_estimate",
+      "region": "cd_pcm_ram",
+      "capacity_bytes": 65536,
+      "allocations_bytes": {
+        "resident_effects": 49152,
+        "speech_stream_buffers": 12288,
+        "reserve": 4096
+      },
+      "evidence": "geschaetzt"
+    },
+    {
+      "architecture": "cd_only",
+      "scenario": "stress_estimate",
+      "region": "z80_ram",
+      "capacity_bytes": 8192,
+      "allocations_bytes": {
+        "code": 4096,
+        "stacks_and_state": 1024,
+        "command_queue": 1024,
+        "reserve": 2048
+      },
+      "evidence": "geschaetzt"
+    },
+    {
+      "architecture": "cd_only",
+      "scenario": "stress_estimate",
+      "region": "cartridge_rom",
+      "capacity_bytes": 0,
+      "allocations_bytes": {},
+      "evidence": "geschaetzt"
+    },
+    {
+      "architecture": "cd_only",
+      "scenario": "stress_estimate",
+      "region": "framebuffer_bank0",
+      "capacity_bytes": 131072,
+      "allocations_bytes": {
+        "line_table": 512,
+        "pixels_320x224_8bpp": 71680,
+        "unused_reserved": 58880
+      },
+      "evidence": "berechnet"
+    },
+    {
+      "architecture": "cd_only",
+      "scenario": "stress_estimate",
+      "region": "framebuffer_bank1",
+      "capacity_bytes": 131072,
+      "allocations_bytes": {
+        "line_table": 512,
+        "pixels_320x224_8bpp": 71680,
+        "unused_reserved": 58880
+      },
+      "evidence": "berechnet"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "areas": 20,
+  "coverage_gaps": [
+    {
+      "area": "AREA13",
+      "reason": "No bounded camera destination table; separate handler required",
+      "section": 1,
+      "status": "unbekannt"
+    },
+    {
+      "area": "AREA15",
+      "reason": "No standalone area loader; event-resource area",
+      "sections": 0,
+      "status": "unbekannt",
+      "validated_sections": 0
+    }
+  ],
+  "entries": 322,
+  "entry_type_counts": {
+    "0": 33,
+    "1": 33,
+    "2": 238,
+    "3": 18
+  },
+  "handler_source": "https://github.com/afsenovilla/Tombi-Decomp/blob/354570dd193441a81a77d1f9b83fe32743942b02/src/cameraEventScrollHandler.c",
+  "limitations": [
+    "Exact Rev0 MAIN0 hash and handler words bound table address 0x80079534; no Rev1 address reuse.",
+    "Table bounds inferred from adjacent distinct starts/pointer-array boundary; no sentinel or dynamic trace.",
+    "All destinations are candidates, not a proof of reachable area adjacency or event conditions.",
+    "AREA13 section1 has no bounded table; AREA15 has no standalone loader.",
+    "Topdown doors, scripted travel and special overlay handlers are not fully enumerated."
+  ],
+  "out_of_static_loader_range": [
+    {
+      "address": "0x800794bc",
+      "area": "AREA18",
+      "bounds_status": "berechnet",
+      "destination_area": "AREA01",
+      "destination_in_static_loader_range": false,
+      "destination_section": 5,
+      "destination_spawn": 2,
+      "entry": 0,
+      "fields_status": "gemessen",
+      "reachability": "unbekannt",
+      "section": 0,
+      "source_image": "EXE/MAIN0.EXE",
+      "type": 2,
+      "x": 0,
+      "y": 0
+    }
+  ],
+  "source": "https://github.com/afsenovilla/Tombi-Decomp/blob/354570dd193441a81a77d1f9b83fe32743942b02/port/tools/exits.py"
+}

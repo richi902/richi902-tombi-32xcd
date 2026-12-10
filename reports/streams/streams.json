@@ -1,0 +1,2012 @@
+[
+  {
+    "channels": [
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 0,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 17,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 1,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 4078,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 4078,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": 1179360,
+        "audio_sectors": 585,
+        "bits_per_sample": 4,
+        "channel": 1,
+        "channels": 2,
+        "coding_hex": "01",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": 37800,
+        "sectors": 585,
+        "video_sectors": 0
+      }
+    ],
+    "decoded_audio_duration_seconds": null,
+    "form2_sector_count": 585,
+    "path": "MOVIE/100_B.STR",
+    "raw_bytes": 11007360,
+    "raw_sector_count": 4680,
+    "raw_sha256": "a148ec4bff1eb4d0efb213fa8900eb2e65c48873b7b494210567f891790d5ac3",
+    "status": "gemessen",
+    "str_dimensions_candidates": [
+      {
+        "height": 224,
+        "sectors": 4078,
+        "width": 320
+      }
+    ],
+    "str_frame_number_candidates": 466
+  },
+  {
+    "channels": [
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 0,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 17,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 1,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 4078,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 4078,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": 1179360,
+        "audio_sectors": 585,
+        "bits_per_sample": 4,
+        "channel": 1,
+        "channels": 2,
+        "coding_hex": "01",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": 37800,
+        "sectors": 585,
+        "video_sectors": 0
+      }
+    ],
+    "decoded_audio_duration_seconds": null,
+    "form2_sector_count": 585,
+    "path": "MOVIE/100_D.STR",
+    "raw_bytes": 11007360,
+    "raw_sector_count": 4680,
+    "raw_sha256": "a80ab39c8c1fb96ce8a1c1cc629ae160fdcf42a2e4e2403a5008dd90807c2d36",
+    "status": "gemessen",
+    "str_dimensions_candidates": [
+      {
+        "height": 224,
+        "sectors": 4078,
+        "width": 320
+      }
+    ],
+    "str_frame_number_candidates": 466
+  },
+  {
+    "channels": [
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 0,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 17,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 1,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 4078,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 4078,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": 1179360,
+        "audio_sectors": 585,
+        "bits_per_sample": 4,
+        "channel": 1,
+        "channels": 2,
+        "coding_hex": "01",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": 37800,
+        "sectors": 585,
+        "video_sectors": 0
+      }
+    ],
+    "decoded_audio_duration_seconds": null,
+    "form2_sector_count": 585,
+    "path": "MOVIE/100_F.STR",
+    "raw_bytes": 11007360,
+    "raw_sector_count": 4680,
+    "raw_sha256": "04aab4f54559ea23fe334e8740e611d92e11dc87025891fea1430a1b86726c53",
+    "status": "gemessen",
+    "str_dimensions_candidates": [
+      {
+        "height": 224,
+        "sectors": 4078,
+        "width": 320
+      }
+    ],
+    "str_frame_number_candidates": 466
+  },
+  {
+    "channels": [
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 0,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 17,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 1,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 4078,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 4078,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": 1179360,
+        "audio_sectors": 585,
+        "bits_per_sample": 4,
+        "channel": 1,
+        "channels": 2,
+        "coding_hex": "01",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": 37800,
+        "sectors": 585,
+        "video_sectors": 0
+      }
+    ],
+    "decoded_audio_duration_seconds": null,
+    "form2_sector_count": 585,
+    "path": "MOVIE/100_G.STR",
+    "raw_bytes": 11007360,
+    "raw_sector_count": 4680,
+    "raw_sha256": "eca9690508ff18ac3cbf2f3ed3bf95b09a7d43f199b4863762fec949d18050cf",
+    "status": "gemessen",
+    "str_dimensions_candidates": [
+      {
+        "height": 224,
+        "sectors": 4078,
+        "width": 320
+      }
+    ],
+    "str_frame_number_candidates": 466
+  },
+  {
+    "channels": [
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 0,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 17,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 1,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 4078,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 4078,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": 1179360,
+        "audio_sectors": 585,
+        "bits_per_sample": 4,
+        "channel": 1,
+        "channels": 2,
+        "coding_hex": "01",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": 37800,
+        "sectors": 585,
+        "video_sectors": 0
+      }
+    ],
+    "decoded_audio_duration_seconds": null,
+    "form2_sector_count": 585,
+    "path": "MOVIE/100_H.STR",
+    "raw_bytes": 11007360,
+    "raw_sector_count": 4680,
+    "raw_sha256": "e09bf82ed01bbbf00ad73030e5a1896efc7586e47814d879b5a3cb1a9f392bfa",
+    "status": "gemessen",
+    "str_dimensions_candidates": [
+      {
+        "height": 224,
+        "sectors": 4078,
+        "width": 320
+      }
+    ],
+    "str_frame_number_candidates": 466
+  },
+  {
+    "channels": [
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 0,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 17,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 1,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 4078,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 4078,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": 1179360,
+        "audio_sectors": 585,
+        "bits_per_sample": 4,
+        "channel": 1,
+        "channels": 2,
+        "coding_hex": "01",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": 37800,
+        "sectors": 585,
+        "video_sectors": 0
+      }
+    ],
+    "decoded_audio_duration_seconds": null,
+    "form2_sector_count": 585,
+    "path": "MOVIE/100_I.STR",
+    "raw_bytes": 11007360,
+    "raw_sector_count": 4680,
+    "raw_sha256": "1ef4bed9e815b8d0ac14e34b568ff3e5b89348e328ce68ba3fb3b9ab411d702e",
+    "status": "gemessen",
+    "str_dimensions_candidates": [
+      {
+        "height": 224,
+        "sectors": 4078,
+        "width": 320
+      }
+    ],
+    "str_frame_number_candidates": 466
+  },
+  {
+    "channels": [
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 0,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 17,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 1,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 4078,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 4078,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": 1179360,
+        "audio_sectors": 585,
+        "bits_per_sample": 4,
+        "channel": 1,
+        "channels": 2,
+        "coding_hex": "01",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": 37800,
+        "sectors": 585,
+        "video_sectors": 0
+      }
+    ],
+    "decoded_audio_duration_seconds": null,
+    "form2_sector_count": 585,
+    "path": "MOVIE/100_P.STR",
+    "raw_bytes": 11007360,
+    "raw_sector_count": 4680,
+    "raw_sha256": "ea6fbc25893735929a260aab93edb57131aa3b4dce37dd0a3c93aafcc22f328f",
+    "status": "gemessen",
+    "str_dimensions_candidates": [
+      {
+        "height": 224,
+        "sectors": 4078,
+        "width": 320
+      }
+    ],
+    "str_frame_number_candidates": 466
+  },
+  {
+    "channels": [
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 0,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 17,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 1,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 4078,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 4078,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": 1179360,
+        "audio_sectors": 585,
+        "bits_per_sample": 4,
+        "channel": 1,
+        "channels": 2,
+        "coding_hex": "01",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": 37800,
+        "sectors": 585,
+        "video_sectors": 0
+      }
+    ],
+    "decoded_audio_duration_seconds": null,
+    "form2_sector_count": 585,
+    "path": "MOVIE/100_S.STR",
+    "raw_bytes": 11007360,
+    "raw_sector_count": 4680,
+    "raw_sha256": "7dd64bcb7e85c9b5b39aa325e0b216aebad9f624b775beeb3a48fbff64020db9",
+    "status": "gemessen",
+    "str_dimensions_candidates": [
+      {
+        "height": 224,
+        "sectors": 4078,
+        "width": 320
+      }
+    ],
+    "str_frame_number_candidates": 466
+  },
+  {
+    "channels": [
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 0,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 17,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 1,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 4078,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 4078,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": 1179360,
+        "audio_sectors": 585,
+        "bits_per_sample": 4,
+        "channel": 1,
+        "channels": 2,
+        "coding_hex": "01",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": 37800,
+        "sectors": 585,
+        "video_sectors": 0
+      }
+    ],
+    "decoded_audio_duration_seconds": null,
+    "form2_sector_count": 585,
+    "path": "MOVIE/100_W.STR",
+    "raw_bytes": 11007360,
+    "raw_sector_count": 4680,
+    "raw_sha256": "ed146c783b8dd981576e30a460b93598cd150ef6b1f72c9c4a4a5f7a11ad96e8",
+    "status": "gemessen",
+    "str_dimensions_candidates": [
+      {
+        "height": 224,
+        "sectors": 4078,
+        "width": 320
+      }
+    ],
+    "str_frame_number_candidates": 466
+  },
+  {
+    "channels": [
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 0,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 7,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 1,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 2030,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 2030,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": 586656,
+        "audio_sectors": 291,
+        "bits_per_sample": 4,
+        "channel": 1,
+        "channels": 2,
+        "coding_hex": "01",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": 37800,
+        "sectors": 291,
+        "video_sectors": 0
+      }
+    ],
+    "decoded_audio_duration_seconds": null,
+    "form2_sector_count": 291,
+    "path": "MOVIE/ARASHI.STR",
+    "raw_bytes": 5475456,
+    "raw_sector_count": 2328,
+    "raw_sha256": "e6ace3b1bd8ee93c6c70e03efbc8daa6a74add67bc5db74931895be2f76a6bfe",
+    "status": "gemessen",
+    "str_dimensions_candidates": [
+      {
+        "height": 224,
+        "sectors": 2030,
+        "width": 320
+      }
+    ],
+    "str_frame_number_candidates": 232
+  },
+  {
+    "channels": [
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 0,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 7,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 1,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 2030,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 2030,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": 586656,
+        "audio_sectors": 291,
+        "bits_per_sample": 4,
+        "channel": 1,
+        "channels": 2,
+        "coding_hex": "01",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": 37800,
+        "sectors": 291,
+        "video_sectors": 0
+      }
+    ],
+    "decoded_audio_duration_seconds": null,
+    "form2_sector_count": 291,
+    "path": "MOVIE/BAKKASU.STR",
+    "raw_bytes": 5475456,
+    "raw_sector_count": 2328,
+    "raw_sha256": "940b5c2652630a2772a2fb4538543438156f37d871b1df26f4ecb4edfb7f04fa",
+    "status": "gemessen",
+    "str_dimensions_candidates": [
+      {
+        "height": 224,
+        "sectors": 2030,
+        "width": 320
+      }
+    ],
+    "str_frame_number_candidates": 232
+  },
+  {
+    "channels": [
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 0,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 10,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 1,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 3203,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 3203,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": 925344,
+        "audio_sectors": 459,
+        "bits_per_sample": 4,
+        "channel": 1,
+        "channels": 2,
+        "coding_hex": "01",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": 37800,
+        "sectors": 459,
+        "video_sectors": 0
+      }
+    ],
+    "decoded_audio_duration_seconds": null,
+    "form2_sector_count": 459,
+    "path": "MOVIE/BOY.STR",
+    "raw_bytes": 8636544,
+    "raw_sector_count": 3672,
+    "raw_sha256": "28cee17621f796d2ac39de097f6d033f9b3eb0eb8ab30671f058162899dd3551",
+    "status": "gemessen",
+    "str_dimensions_candidates": [
+      {
+        "height": 224,
+        "sectors": 3203,
+        "width": 320
+      }
+    ],
+    "str_frame_number_candidates": 366
+  },
+  {
+    "channels": [
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 0,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 1,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 1,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 1987,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 1987,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": 572544,
+        "audio_sectors": 284,
+        "bits_per_sample": 4,
+        "channel": 1,
+        "channels": 2,
+        "coding_hex": "01",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": 37800,
+        "sectors": 284,
+        "video_sectors": 0
+      }
+    ],
+    "decoded_audio_duration_seconds": null,
+    "form2_sector_count": 284,
+    "path": "MOVIE/BUNMEI.STR",
+    "raw_bytes": 5343744,
+    "raw_sector_count": 2272,
+    "raw_sha256": "140e7770100abe7ecf8b080065e480703b29d2ca24f44239120e24174d7d3889",
+    "status": "gemessen",
+    "str_dimensions_candidates": [
+      {
+        "height": 224,
+        "sectors": 1987,
+        "width": 320
+      }
+    ],
+    "str_frame_number_candidates": 227
+  },
+  {
+    "channels": [
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 0,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 47,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 1,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 1374,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 1374,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": 409248,
+        "audio_sectors": 203,
+        "bits_per_sample": 4,
+        "channel": 1,
+        "channels": 2,
+        "coding_hex": "01",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": 37800,
+        "sectors": 203,
+        "video_sectors": 0
+      }
+    ],
+    "decoded_audio_duration_seconds": null,
+    "form2_sector_count": 203,
+    "path": "MOVIE/BUNMEI2.STR",
+    "raw_bytes": 3819648,
+    "raw_sector_count": 1624,
+    "raw_sha256": "239145383aeec2b65cc843d3f672ce8673c1633b398cca3c60e8753e1a73d33c",
+    "status": "gemessen",
+    "str_dimensions_candidates": [
+      {
+        "height": 224,
+        "sectors": 1374,
+        "width": 320
+      }
+    ],
+    "str_frame_number_candidates": 157
+  },
+  {
+    "channels": [
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 0,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 3,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 1,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 8313,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 8313,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": 2395008,
+        "audio_sectors": 1188,
+        "bits_per_sample": 4,
+        "channel": 1,
+        "channels": 2,
+        "coding_hex": "01",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": 37800,
+        "sectors": 1188,
+        "video_sectors": 0
+      }
+    ],
+    "decoded_audio_duration_seconds": null,
+    "form2_sector_count": 1188,
+    "path": "MOVIE/END_EU.STR",
+    "raw_bytes": 22353408,
+    "raw_sector_count": 9504,
+    "raw_sha256": "cd9ac4ab77053dc51e8d7d1c2381ebe867aa5cabc07fa9b788068467b524e714",
+    "status": "gemessen",
+    "str_dimensions_candidates": [
+      {
+        "height": 224,
+        "sectors": 8313,
+        "width": 320
+      }
+    ],
+    "str_frame_number_candidates": 950
+  },
+  {
+    "channels": [
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 0,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 1,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 1,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 2022,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 2022,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": 582624,
+        "audio_sectors": 289,
+        "bits_per_sample": 4,
+        "channel": 1,
+        "channels": 2,
+        "coding_hex": "01",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": 37800,
+        "sectors": 289,
+        "video_sectors": 0
+      }
+    ],
+    "decoded_audio_duration_seconds": null,
+    "form2_sector_count": 289,
+    "path": "MOVIE/HANA.STR",
+    "raw_bytes": 5437824,
+    "raw_sector_count": 2312,
+    "raw_sha256": "d9df97c25593b9b71fba63f4dc5af2f3b22e090b0cf003ac78756520ab23f265",
+    "status": "gemessen",
+    "str_dimensions_candidates": [
+      {
+        "height": 224,
+        "sectors": 2022,
+        "width": 320
+      }
+    ],
+    "str_frame_number_candidates": 231
+  },
+  {
+    "channels": [
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 0,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 10,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 1,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 2013,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 2013,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": 582624,
+        "audio_sectors": 289,
+        "bits_per_sample": 4,
+        "channel": 1,
+        "channels": 2,
+        "coding_hex": "01",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": 37800,
+        "sectors": 289,
+        "video_sectors": 0
+      }
+    ],
+    "decoded_audio_duration_seconds": null,
+    "form2_sector_count": 289,
+    "path": "MOVIE/HONOO2.STR",
+    "raw_bytes": 5437824,
+    "raw_sector_count": 2312,
+    "raw_sha256": "6e9881c7126da9afd5f3a978c2948515e0eb7270a025cded7abf87fde0b75b6d",
+    "status": "gemessen",
+    "str_dimensions_candidates": [
+      {
+        "height": 224,
+        "sectors": 2013,
+        "width": 320
+      }
+    ],
+    "str_frame_number_candidates": 230
+  },
+  {
+    "channels": [
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 0,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 7,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 1,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 2030,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 2030,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": 586656,
+        "audio_sectors": 291,
+        "bits_per_sample": 4,
+        "channel": 1,
+        "channels": 2,
+        "coding_hex": "01",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": 37800,
+        "sectors": 291,
+        "video_sectors": 0
+      }
+    ],
+    "decoded_audio_duration_seconds": null,
+    "form2_sector_count": 291,
+    "path": "MOVIE/JUNGLE.STR",
+    "raw_bytes": 5475456,
+    "raw_sector_count": 2328,
+    "raw_sha256": "38a0e68960690bd36f305c649fb09025d3a5329327ea9d23cc65d25a0381dde2",
+    "status": "gemessen",
+    "str_dimensions_candidates": [
+      {
+        "height": 224,
+        "sectors": 2030,
+        "width": 320
+      }
+    ],
+    "str_frame_number_candidates": 232
+  },
+  {
+    "channels": [
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 0,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 7,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 1,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 2030,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 2030,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": 586656,
+        "audio_sectors": 291,
+        "bits_per_sample": 4,
+        "channel": 1,
+        "channels": 2,
+        "coding_hex": "01",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": 37800,
+        "sectors": 291,
+        "video_sectors": 0
+      }
+    ],
+    "decoded_audio_duration_seconds": null,
+    "form2_sector_count": 291,
+    "path": "MOVIE/KARAKURI.STR",
+    "raw_bytes": 5475456,
+    "raw_sector_count": 2328,
+    "raw_sha256": "e485cfbfed38582b2a9f6279da2a46521bce077b6d848dc2f9147bf4b1fababf",
+    "status": "gemessen",
+    "str_dimensions_candidates": [
+      {
+        "height": 224,
+        "sectors": 2030,
+        "width": 320
+      }
+    ],
+    "str_frame_number_candidates": 232
+  },
+  {
+    "channels": [
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 0,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 3,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 1,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 998,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 998,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": 288288,
+        "audio_sectors": 143,
+        "bits_per_sample": 4,
+        "channel": 1,
+        "channels": 2,
+        "coding_hex": "01",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": 37800,
+        "sectors": 143,
+        "video_sectors": 0
+      }
+    ],
+    "decoded_audio_duration_seconds": null,
+    "form2_sector_count": 143,
+    "path": "MOVIE/LOGO.STR",
+    "raw_bytes": 2690688,
+    "raw_sector_count": 1144,
+    "raw_sha256": "30264c8e8e8db49178aaf937728e71088dbd5358edb4ceb403dbcab2bf4f2e24",
+    "status": "gemessen",
+    "str_dimensions_candidates": [
+      {
+        "height": 224,
+        "sectors": 998,
+        "width": 320
+      }
+    ],
+    "str_frame_number_candidates": 114
+  },
+  {
+    "channels": [
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 0,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 7,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 1,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 2765,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 2765,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": 798336,
+        "audio_sectors": 396,
+        "bits_per_sample": 4,
+        "channel": 1,
+        "channels": 2,
+        "coding_hex": "01",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": 37800,
+        "sectors": 396,
+        "video_sectors": 0
+      }
+    ],
+    "decoded_audio_duration_seconds": null,
+    "form2_sector_count": 396,
+    "path": "MOVIE/MABUTA.STR",
+    "raw_bytes": 7451136,
+    "raw_sector_count": 3168,
+    "raw_sha256": "eba0c37dd028ff25013a4fd83cc2c5187b28b30c14c419bc4dbc63d09b3531c0",
+    "status": "gemessen",
+    "str_dimensions_candidates": [
+      {
+        "height": 224,
+        "sectors": 2765,
+        "width": 320
+      }
+    ],
+    "str_frame_number_candidates": 316
+  },
+  {
+    "channels": [
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 0,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 7,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 1,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 2030,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 2030,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": 586656,
+        "audio_sectors": 291,
+        "bits_per_sample": 4,
+        "channel": 1,
+        "channels": 2,
+        "coding_hex": "01",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": 37800,
+        "sectors": 291,
+        "video_sectors": 0
+      }
+    ],
+    "decoded_audio_duration_seconds": null,
+    "form2_sector_count": 291,
+    "path": "MOVIE/MANTION.STR",
+    "raw_bytes": 5475456,
+    "raw_sector_count": 2328,
+    "raw_sha256": "34316c5abac0aa143e5e73db9cbf7e225bf51fbdb8d550a70da8c910c851cae2",
+    "status": "gemessen",
+    "str_dimensions_candidates": [
+      {
+        "height": 224,
+        "sectors": 2030,
+        "width": 320
+      }
+    ],
+    "str_frame_number_candidates": 232
+  },
+  {
+    "channels": [
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 0,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 3,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 1,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 963,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 963,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": 278208,
+        "audio_sectors": 138,
+        "bits_per_sample": 4,
+        "channel": 1,
+        "channels": 2,
+        "coding_hex": "01",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": 37800,
+        "sectors": 138,
+        "video_sectors": 0
+      }
+    ],
+    "decoded_audio_duration_seconds": null,
+    "form2_sector_count": 138,
+    "path": "MOVIE/MCC.STR",
+    "raw_bytes": 2596608,
+    "raw_sector_count": 1104,
+    "raw_sha256": "61460ab7dc81a925a48b6e13f344ba553120cc19949599a67d5a8939c129003e",
+    "status": "gemessen",
+    "str_dimensions_candidates": [
+      {
+        "height": 224,
+        "sectors": 963,
+        "width": 320
+      }
+    ],
+    "str_frame_number_candidates": 110
+  },
+  {
+    "channels": [
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 0,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 1,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 1,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 1987,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 1987,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": 572544,
+        "audio_sectors": 284,
+        "bits_per_sample": 4,
+        "channel": 1,
+        "channels": 2,
+        "coding_hex": "01",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": 37800,
+        "sectors": 284,
+        "video_sectors": 0
+      }
+    ],
+    "decoded_audio_duration_seconds": null,
+    "form2_sector_count": 284,
+    "path": "MOVIE/MILLION.STR",
+    "raw_bytes": 5343744,
+    "raw_sector_count": 2272,
+    "raw_sha256": "bedaccaf21db6d9eae2088848b5b35f585c23c7a5a6962c613f7aa42ae1de756",
+    "status": "gemessen",
+    "str_dimensions_candidates": [
+      {
+        "height": 224,
+        "sectors": 1987,
+        "width": 320
+      }
+    ],
+    "str_frame_number_candidates": 227
+  },
+  {
+    "channels": [
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 0,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 7,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 1,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 2765,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 2765,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": 798336,
+        "audio_sectors": 396,
+        "bits_per_sample": 4,
+        "channel": 1,
+        "channels": 2,
+        "coding_hex": "01",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": 37800,
+        "sectors": 396,
+        "video_sectors": 0
+      }
+    ],
+    "decoded_audio_duration_seconds": null,
+    "form2_sector_count": 396,
+    "path": "MOVIE/MIST.STR",
+    "raw_bytes": 7451136,
+    "raw_sector_count": 3168,
+    "raw_sha256": "36a7ed909e0d02bf1f06f6a4ebc7d8a1873e4e6f0ce6231ae0101842a262c73b",
+    "status": "gemessen",
+    "str_dimensions_candidates": [
+      {
+        "height": 224,
+        "sectors": 2765,
+        "width": 320
+      }
+    ],
+    "str_frame_number_candidates": 316
+  },
+  {
+    "channels": [
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 0,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 8,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 1,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 1357,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 1357,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": 393120,
+        "audio_sectors": 195,
+        "bits_per_sample": 4,
+        "channel": 1,
+        "channels": 2,
+        "coding_hex": "01",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": 37800,
+        "sectors": 195,
+        "video_sectors": 0
+      }
+    ],
+    "decoded_audio_duration_seconds": null,
+    "form2_sector_count": 195,
+    "path": "MOVIE/NOZOITE1.STR",
+    "raw_bytes": 3669120,
+    "raw_sector_count": 1560,
+    "raw_sha256": "5f7fc4db066dad7efb7aebcf744cec29179b31257c0dff96b1f522f63e766e11",
+    "status": "gemessen",
+    "str_dimensions_candidates": [
+      {
+        "height": 224,
+        "sectors": 1357,
+        "width": 320
+      }
+    ],
+    "str_frame_number_candidates": 155
+  },
+  {
+    "channels": [
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 0,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 24,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 1,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 1593,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 1593,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": 465696,
+        "audio_sectors": 231,
+        "bits_per_sample": 4,
+        "channel": 1,
+        "channels": 2,
+        "coding_hex": "01",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": 37800,
+        "sectors": 231,
+        "video_sectors": 0
+      }
+    ],
+    "decoded_audio_duration_seconds": null,
+    "form2_sector_count": 231,
+    "path": "MOVIE/NOZOITE2.STR",
+    "raw_bytes": 4346496,
+    "raw_sector_count": 1848,
+    "raw_sha256": "ec1788094ba137e1f53ccf67ae9afe91ca2dc665db76e6299a1efa472e4bc633",
+    "status": "gemessen",
+    "str_dimensions_candidates": [
+      {
+        "height": 224,
+        "sectors": 1593,
+        "width": 320
+      }
+    ],
+    "str_frame_number_candidates": 182
+  },
+  {
+    "channels": [
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 0,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 1,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 1,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 12382,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 12382,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": 3566304,
+        "audio_sectors": 1769,
+        "bits_per_sample": 4,
+        "channel": 1,
+        "channels": 2,
+        "coding_hex": "01",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": 37800,
+        "sectors": 1769,
+        "video_sectors": 0
+      }
+    ],
+    "decoded_audio_duration_seconds": null,
+    "form2_sector_count": 1769,
+    "path": "MOVIE/OP_INST.STR",
+    "raw_bytes": 33285504,
+    "raw_sector_count": 14152,
+    "raw_sha256": "4202f0d423ec7bb764a4d28945a01074022eaf81241dcd5a9cd428f79b03eb04",
+    "status": "gemessen",
+    "str_dimensions_candidates": [
+      {
+        "height": 224,
+        "sectors": 12382,
+        "width": 320
+      }
+    ],
+    "str_frame_number_candidates": 1415
+  },
+  {
+    "channels": [
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 0,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 33,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 1,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 1584,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 1584,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": 465696,
+        "audio_sectors": 231,
+        "bits_per_sample": 4,
+        "channel": 1,
+        "channels": 2,
+        "coding_hex": "01",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": 37800,
+        "sectors": 231,
+        "video_sectors": 0
+      }
+    ],
+    "decoded_audio_duration_seconds": null,
+    "form2_sector_count": 231,
+    "path": "MOVIE/SORA1.STR",
+    "raw_bytes": 4346496,
+    "raw_sector_count": 1848,
+    "raw_sha256": "91894bdfecec017950a32ee881d70b743915e97bba319593a7ef36a087efa57f",
+    "status": "gemessen",
+    "str_dimensions_candidates": [
+      {
+        "height": 224,
+        "sectors": 1584,
+        "width": 320
+      }
+    ],
+    "str_frame_number_candidates": 181
+  },
+  {
+    "channels": [
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 0,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 12,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": null,
+        "audio_sectors": 0,
+        "bits_per_sample": null,
+        "channel": 1,
+        "channels": null,
+        "coding_hex": "00",
+        "coding_valid": true,
+        "data_sectors": 1584,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": null,
+        "sectors": 1584,
+        "video_sectors": 0
+      },
+      {
+        "audio_sampleframe_capacity": 459648,
+        "audio_sectors": 228,
+        "bits_per_sample": 4,
+        "channel": 1,
+        "channels": 2,
+        "coding_hex": "01",
+        "coding_valid": true,
+        "data_sectors": 0,
+        "duration_seconds": null,
+        "duration_status": "unbekannt",
+        "file_id": 1,
+        "sample_rate_hz": 37800,
+        "sectors": 228,
+        "video_sectors": 0
+      }
+    ],
+    "decoded_audio_duration_seconds": null,
+    "form2_sector_count": 228,
+    "path": "MOVIE/SORA2.STR",
+    "raw_bytes": 4290048,
+    "raw_sector_count": 1824,
+    "raw_sha256": "4abf2062eaa51ab59db29b0f5dbf972cd8d00a11955fed0e4354cfc225c2d393",
+    "status": "gemessen",
+    "str_dimensions_candidates": [
+      {
+        "height": 224,
+        "sectors": 1584,
+        "width": 320
+      }
+    ],
+    "str_frame_number_candidates": 181
+  }
+]

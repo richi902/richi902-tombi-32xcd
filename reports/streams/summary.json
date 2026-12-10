@@ -1,0 +1,11 @@
+{
+  "files": 30,
+  "form2_sectors": 13443,
+  "limitations": [
+    "XA coding interpreted from subheaders, ADPCM not decoded.",
+    "STR chunk headers are candidates; frames not reassembled/MDEC decoded.",
+    "Frame counts are unique header IDs within each file; no gameplay visibility claim.",
+    "No exact duration inferred from disc extent or interleaved sector count."
+  ],
+  "raw_sectors": 107544
+}

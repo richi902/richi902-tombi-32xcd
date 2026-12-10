@@ -1,0 +1,3684 @@
+{
+  "status": "teilweise gemessen",
+  "main0_sha1": "118459cef9b3747f57b13a498c475ffb8ab512ec",
+  "cd_table_file_offset": 451036,
+  "sound_set_pointer_table": 2147994784,
+  "area_selector_pointer_table": 2147972920,
+  "sound_sets": [
+    {
+      "sound_set": 0,
+      "pointer_address": 2147991864,
+      "resources": [
+        {
+          "path": "SOUND/SND_INI.WVD",
+          "file_id": 224,
+          "slot": 15,
+          "family": "WVD",
+          "load_bytes": 304844
+        }
+      ],
+      "wvd": [
+        "SOUND/SND_INI.WVD"
+      ],
+      "seq": []
+    },
+    {
+      "sound_set": 1,
+      "pointer_address": 2147991904,
+      "resources": [
+        {
+          "path": "SOUND/SND_LOGO.WVD",
+          "file_id": 225,
+          "slot": 3,
+          "family": "WVD",
+          "load_bytes": 153644
+        }
+      ],
+      "wvd": [
+        "SOUND/SND_LOGO.WVD"
+      ],
+      "seq": []
+    },
+    {
+      "sound_set": 2,
+      "pointer_address": 2147991944,
+      "resources": [
+        {
+          "path": "SOUND/SND_TTL.WVD",
+          "file_id": 226,
+          "slot": 3,
+          "family": "WVD",
+          "load_bytes": 47036
+        },
+        {
+          "path": "SOUND/S_TITLE.SEQ",
+          "file_id": 227,
+          "slot": 0,
+          "family": "SEQ",
+          "load_bytes": 1441
+        }
+      ],
+      "wvd": [
+        "SOUND/SND_TTL.WVD"
+      ],
+      "seq": [
+        "SOUND/S_TITLE.SEQ"
+      ]
+    },
+    {
+      "sound_set": 3,
+      "pointer_address": 2147992004,
+      "resources": [
+        {
+          "path": "SOUND/SND_SYS.WVD",
+          "file_id": 228,
+          "slot": 3,
+          "family": "WVD",
+          "load_bytes": 64460
+        },
+        {
+          "path": "SOUND/S_SYS00.SEQ",
+          "file_id": 229,
+          "slot": 0,
+          "family": "SEQ",
+          "load_bytes": 3600
+        }
+      ],
+      "wvd": [
+        "SOUND/SND_SYS.WVD"
+      ],
+      "seq": [
+        "SOUND/S_SYS00.SEQ"
+      ]
+    },
+    {
+      "sound_set": 4,
+      "pointer_address": 2147992064,
+      "resources": [
+        {
+          "path": "SOUND/SND0000.WVD",
+          "file_id": 230,
+          "slot": 3,
+          "family": "WVD",
+          "load_bytes": 193892
+        },
+        {
+          "path": "SOUND/S_AR000.SEQ",
+          "file_id": 231,
+          "slot": 0,
+          "family": "SEQ",
+          "load_bytes": 9328
+        }
+      ],
+      "wvd": [
+        "SOUND/SND0000.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR000.SEQ"
+      ]
+    },
+    {
+      "sound_set": 5,
+      "pointer_address": 2147992124,
+      "resources": [
+        {
+          "path": "SOUND/SND0003.WVD",
+          "file_id": 232,
+          "slot": 3,
+          "family": "WVD",
+          "load_bytes": 123796
+        },
+        {
+          "path": "SOUND/S_AR003.SEQ",
+          "file_id": 233,
+          "slot": 0,
+          "family": "SEQ",
+          "load_bytes": 3353
+        }
+      ],
+      "wvd": [
+        "SOUND/SND0003.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR003.SEQ"
+      ]
+    },
+    {
+      "sound_set": 6,
+      "pointer_address": 2147992184,
+      "resources": [
+        {
+          "path": "SOUND/SND001_.WVD",
+          "file_id": 234,
+          "slot": 3,
+          "family": "WVD",
+          "load_bytes": 128892
+        },
+        {
+          "path": "SOUND/S_AR010.SEQ",
+          "file_id": 235,
+          "slot": 0,
+          "family": "SEQ",
+          "load_bytes": 4150
+        }
+      ],
+      "wvd": [
+        "SOUND/SND001_.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR010.SEQ"
+      ]
+    },
+    {
+      "sound_set": 7,
+      "pointer_address": 2147992244,
+      "resources": [
+        {
+          "path": "SOUND/SND0020.WVD",
+          "file_id": 236,
+          "slot": 3,
+          "family": "WVD",
+          "load_bytes": 92564
+        },
+        {
+          "path": "SOUND/S_AR020.SEQ",
+          "file_id": 237,
+          "slot": 0,
+          "family": "SEQ",
+          "load_bytes": 3990
+        }
+      ],
+      "wvd": [
+        "SOUND/SND0020.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR020.SEQ"
+      ]
+    },
+    {
+      "sound_set": 8,
+      "pointer_address": 2147992304,
+      "resources": [
+        {
+          "path": "SOUND/SND0023.WVD",
+          "file_id": 238,
+          "slot": 3,
+          "family": "WVD",
+          "load_bytes": 89604
+        },
+        {
+          "path": "SOUND/S_AR023.SEQ",
+          "file_id": 239,
+          "slot": 0,
+          "family": "SEQ",
+          "load_bytes": 3271
+        }
+      ],
+      "wvd": [
+        "SOUND/SND0023.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR023.SEQ"
+      ]
+    },
+    {
+      "sound_set": 9,
+      "pointer_address": 2147992364,
+      "resources": [
+        {
+          "path": "SOUND/SND0030.WVD",
+          "file_id": 240,
+          "slot": 3,
+          "family": "WVD",
+          "load_bytes": 203172
+        },
+        {
+          "path": "SOUND/S_AR030.SEQ",
+          "file_id": 241,
+          "slot": 0,
+          "family": "SEQ",
+          "load_bytes": 8912
+        }
+      ],
+      "wvd": [
+        "SOUND/SND0030.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR030.SEQ"
+      ]
+    },
+    {
+      "sound_set": 10,
+      "pointer_address": 2147992424,
+      "resources": [
+        {
+          "path": "SOUND/SND0030X.WVD",
+          "file_id": 242,
+          "slot": 3,
+          "family": "WVD",
+          "load_bytes": 142580
+        },
+        {
+          "path": "SOUND/S_AR030X.SEQ",
+          "file_id": 243,
+          "slot": 0,
+          "family": "SEQ",
+          "load_bytes": 4557
+        }
+      ],
+      "wvd": [
+        "SOUND/SND0030X.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR030X.SEQ"
+      ]
+    },
+    {
+      "sound_set": 11,
+      "pointer_address": 2147992484,
+      "resources": [
+        {
+          "path": "SOUND/SND0032.WVD",
+          "file_id": 244,
+          "slot": 3,
+          "family": "WVD",
+          "load_bytes": 150020
+        },
+        {
+          "path": "SOUND/S_AR032.SEQ",
+          "file_id": 245,
+          "slot": 0,
+          "family": "SEQ",
+          "load_bytes": 2047
+        }
+      ],
+      "wvd": [
+        "SOUND/SND0032.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR032.SEQ"
+      ]
+    },
+    {
+      "sound_set": 12,
+      "pointer_address": 2147992544,
+      "resources": [
+        {
+          "path": "SOUND/SND0032X.WVD",
+          "file_id": 246,
+          "slot": 3,
+          "family": "WVD",
+          "load_bytes": 124580
+        },
+        {
+          "path": "SOUND/S_AR032X.SEQ",
+          "file_id": 247,
+          "slot": 0,
+          "family": "SEQ",
+          "load_bytes": 2982
+        }
+      ],
+      "wvd": [
+        "SOUND/SND0032X.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR032X.SEQ"
+      ]
+    },
+    {
+      "sound_set": 13,
+      "pointer_address": 2147992604,
+      "resources": [
+        {
+          "path": "SOUND/SND0040.WVD",
+          "file_id": 248,
+          "slot": 3,
+          "family": "WVD",
+          "load_bytes": 188100
+        },
+        {
+          "path": "SOUND/S_AR040.SEQ",
+          "file_id": 249,
+          "slot": 0,
+          "family": "SEQ",
+          "load_bytes": 5680
+        }
+      ],
+      "wvd": [
+        "SOUND/SND0040.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR040.SEQ"
+      ]
+    },
+    {
+      "sound_set": 14,
+      "pointer_address": 2147992664,
+      "resources": [
+        {
+          "path": "SOUND/SND0044.WVD",
+          "file_id": 250,
+          "slot": 3,
+          "family": "WVD",
+          "load_bytes": 193796
+        },
+        {
+          "path": "SOUND/S_AR044.SEQ",
+          "file_id": 251,
+          "slot": 0,
+          "family": "SEQ",
+          "load_bytes": 3844
+        }
+      ],
+      "wvd": [
+        "SOUND/SND0044.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR044.SEQ"
+      ]
+    },
+    {
+      "sound_set": 15,
+      "pointer_address": 2147992724,
+      "resources": [
+        {
+          "path": "SOUND/SND0050.WVD",
+          "file_id": 252,
+          "slot": 3,
+          "family": "WVD",
+          "load_bytes": 102796
+        },
+        {
+          "path": "SOUND/S_AR050.SEQ",
+          "file_id": 253,
+          "slot": 0,
+          "family": "SEQ",
+          "load_bytes": 2819
+        }
+      ],
+      "wvd": [
+        "SOUND/SND0050.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR050.SEQ"
+      ]
+    },
+    {
+      "sound_set": 16,
+      "pointer_address": 2147992784,
+      "resources": [
+        {
+          "path": "SOUND/SND0060.WVD",
+          "file_id": 254,
+          "slot": 3,
+          "family": "WVD",
+          "load_bytes": 175012
+        },
+        {
+          "path": "SOUND/S_AR060.SEQ",
+          "file_id": 255,
+          "slot": 0,
+          "family": "SEQ",
+          "load_bytes": 10241
+        }
+      ],
+      "wvd": [
+        "SOUND/SND0060.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR060.SEQ"
+      ]
+    },
+    {
+      "sound_set": 17,
+      "pointer_address": 2147992844,
+      "resources": [
+        {
+          "path": "SOUND/SND0062.WVD",
+          "file_id": 256,
+          "slot": 3,
+          "family": "WVD",
+          "load_bytes": 96908
+        },
+        {
+          "path": "SOUND/S_AR062.SEQ",
+          "file_id": 257,
+          "slot": 0,
+          "family": "SEQ",
+          "load_bytes": 2708
+        }
+      ],
+      "wvd": [
+        "SOUND/SND0062.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR062.SEQ"
+      ]
+    },
+    {
+      "sound_set": 18,
+      "pointer_address": 2147992904,
+      "resources": [
+        {
+          "path": "SOUND/SND001_X.WVD",
+          "file_id": 258,
+          "slot": 3,
+          "family": "WVD",
+          "load_bytes": 85724
+        },
+        {
+          "path": "SOUND/S_AR010X.SEQ",
+          "file_id": 259,
+          "slot": 0,
+          "family": "SEQ",
+          "load_bytes": 6469
+        }
+      ],
+      "wvd": [
+        "SOUND/SND001_X.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR010X.SEQ"
+      ]
+    },
+    {
+      "sound_set": 19,
+      "pointer_address": 2147992964,
+      "resources": [
+        {
+          "path": "SOUND/SND0080.WVD",
+          "file_id": 260,
+          "slot": 3,
+          "family": "WVD",
+          "load_bytes": 155748
+        },
+        {
+          "path": "SOUND/S_AR080.SEQ",
+          "file_id": 261,
+          "slot": 0,
+          "family": "SEQ",
+          "load_bytes": 1839
+        }
+      ],
+      "wvd": [
+        "SOUND/SND0080.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR080.SEQ"
+      ]
+    },
+    {
+      "sound_set": 20,
+      "pointer_address": 2147993024,
+      "resources": [
+        {
+          "path": "SOUND/SND0090.WVD",
+          "file_id": 262,
+          "slot": 3,
+          "family": "WVD",
+          "load_bytes": 190692
+        },
+        {
+          "path": "SOUND/S_AR090.SEQ",
+          "file_id": 263,
+          "slot": 0,
+          "family": "SEQ",
+          "load_bytes": 6635
+        }
+      ],
+      "wvd": [
+        "SOUND/SND0090.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR090.SEQ"
+      ]
+    },
+    {
+      "sound_set": 21,
+      "pointer_address": 2147993084,
+      "resources": [
+        {
+          "path": "SOUND/SND0091.WVD",
+          "file_id": 264,
+          "slot": 3,
+          "family": "WVD",
+          "load_bytes": 95932
+        },
+        {
+          "path": "SOUND/S_AR091.SEQ",
+          "file_id": 265,
+          "slot": 0,
+          "family": "SEQ",
+          "load_bytes": 4702
+        }
+      ],
+      "wvd": [
+        "SOUND/SND0091.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR091.SEQ"
+      ]
+    },
+    {
+      "sound_set": 22,
+      "pointer_address": 2147993144,
+      "resources": [
+        {
+          "path": "SOUND/SND0096.WVD",
+          "file_id": 266,
+          "slot": 3,
+          "family": "WVD",
+          "load_bytes": 85260
+        },
+        {
+          "path": "SOUND/S_AR096.SEQ",
+          "file_id": 267,
+          "slot": 0,
+          "family": "SEQ",
+          "load_bytes": 2123
+        }
+      ],
+      "wvd": [
+        "SOUND/SND0096.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR096.SEQ"
+      ]
+    },
+    {
+      "sound_set": 23,
+      "pointer_address": 2147993204,
+      "resources": [
+        {
+          "path": "SOUND/SND010_.WVD",
+          "file_id": 268,
+          "slot": 3,
+          "family": "WVD",
+          "load_bytes": 115292
+        },
+        {
+          "path": "SOUND/S_AR100.SEQ",
+          "file_id": 269,
+          "slot": 0,
+          "family": "SEQ",
+          "load_bytes": 8033
+        }
+      ],
+      "wvd": [
+        "SOUND/SND010_.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR100.SEQ"
+      ]
+    },
+    {
+      "sound_set": 24,
+      "pointer_address": 2147993264,
+      "resources": [
+        {
+          "path": "SOUND/SND0103.WVD",
+          "file_id": 270,
+          "slot": 3,
+          "family": "WVD",
+          "load_bytes": 174580
+        },
+        {
+          "path": "SOUND/S_AR103.SEQ",
+          "file_id": 271,
+          "slot": 0,
+          "family": "SEQ",
+          "load_bytes": 2207
+        }
+      ],
+      "wvd": [
+        "SOUND/SND0103.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR103.SEQ"
+      ]
+    },
+    {
+      "sound_set": 25,
+      "pointer_address": 2147993324,
+      "resources": [
+        {
+          "path": "SOUND/SND010_X.WVD",
+          "file_id": 272,
+          "slot": 3,
+          "family": "WVD",
+          "load_bytes": 88124
+        },
+        {
+          "path": "SOUND/S_AR100X.SEQ",
+          "file_id": 273,
+          "slot": 0,
+          "family": "SEQ",
+          "load_bytes": 9806
+        }
+      ],
+      "wvd": [
+        "SOUND/SND010_X.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR100X.SEQ"
+      ]
+    },
+    {
+      "sound_set": 26,
+      "pointer_address": 2147993384,
+      "resources": [
+        {
+          "path": "SOUND/SND0103X.WVD",
+          "file_id": 274,
+          "slot": 3,
+          "family": "WVD",
+          "load_bytes": 226052
+        },
+        {
+          "path": "SOUND/S_AR103X.SEQ",
+          "file_id": 275,
+          "slot": 0,
+          "family": "SEQ",
+          "load_bytes": 3477
+        }
+      ],
+      "wvd": [
+        "SOUND/SND0103X.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR103X.SEQ"
+      ]
+    },
+    {
+      "sound_set": 27,
+      "pointer_address": 2147993444,
+      "resources": [
+        {
+          "path": "SOUND/SND0110.WVD",
+          "file_id": 276,
+          "slot": 3,
+          "family": "WVD",
+          "load_bytes": 71500
+        },
+        {
+          "path": "SOUND/S_AR110.SEQ",
+          "file_id": 277,
+          "slot": 0,
+          "family": "SEQ",
+          "load_bytes": 8488
+        }
+      ],
+      "wvd": [
+        "SOUND/SND0110.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR110.SEQ"
+      ]
+    },
+    {
+      "sound_set": 28,
+      "pointer_address": 2147993504,
+      "resources": [
+        {
+          "path": "SOUND/SND004_X.WVD",
+          "file_id": 278,
+          "slot": 3,
+          "family": "WVD",
+          "load_bytes": 98396
+        },
+        {
+          "path": "SOUND/S_AR040X.SEQ",
+          "file_id": 279,
+          "slot": 0,
+          "family": "SEQ",
+          "load_bytes": 6907
+        }
+      ],
+      "wvd": [
+        "SOUND/SND004_X.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR040X.SEQ"
+      ]
+    },
+    {
+      "sound_set": 29,
+      "pointer_address": 2147993564,
+      "resources": [
+        {
+          "path": "SOUND/SND0130.WVD",
+          "file_id": 280,
+          "slot": 3,
+          "family": "WVD",
+          "load_bytes": 130868
+        },
+        {
+          "path": "SOUND/S_AR130.SEQ",
+          "file_id": 281,
+          "slot": 0,
+          "family": "SEQ",
+          "load_bytes": 5030
+        }
+      ],
+      "wvd": [
+        "SOUND/SND0130.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR130.SEQ"
+      ]
+    },
+    {
+      "sound_set": 30,
+      "pointer_address": 2147993624,
+      "resources": [
+        {
+          "path": "SOUND/SND_END.WVD",
+          "file_id": 282,
+          "slot": 3,
+          "family": "WVD",
+          "load_bytes": 74796
+        },
+        {
+          "path": "SOUND/S_END.SEQ",
+          "file_id": 283,
+          "slot": 0,
+          "family": "SEQ",
+          "load_bytes": 6107
+        }
+      ],
+      "wvd": [
+        "SOUND/SND_END.WVD"
+      ],
+      "seq": [
+        "SOUND/S_END.SEQ"
+      ]
+    },
+    {
+      "sound_set": 31,
+      "pointer_address": 2147993684,
+      "resources": [
+        {
+          "path": "SOUND/SND0140.WVD",
+          "file_id": 284,
+          "slot": 3,
+          "family": "WVD",
+          "load_bytes": 199444
+        },
+        {
+          "path": "SOUND/S_AR140.SEQ",
+          "file_id": 285,
+          "slot": 0,
+          "family": "SEQ",
+          "load_bytes": 7127
+        }
+      ],
+      "wvd": [
+        "SOUND/SND0140.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR140.SEQ"
+      ]
+    },
+    {
+      "sound_set": 32,
+      "pointer_address": 2147993744,
+      "resources": [
+        {
+          "path": "SOUND/SND0141.WVD",
+          "file_id": 286,
+          "slot": 3,
+          "family": "WVD",
+          "load_bytes": 182772
+        },
+        {
+          "path": "SOUND/S_AR140.SEQ",
+          "file_id": 285,
+          "slot": 0,
+          "family": "SEQ",
+          "load_bytes": 7127
+        }
+      ],
+      "wvd": [
+        "SOUND/SND0141.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR140.SEQ"
+      ]
+    },
+    {
+      "sound_set": 33,
+      "pointer_address": 2147993804,
+      "resources": [
+        {
+          "path": "SOUND/SND0142.WVD",
+          "file_id": 287,
+          "slot": 3,
+          "family": "WVD",
+          "load_bytes": 196628
+        },
+        {
+          "path": "SOUND/S_AR140.SEQ",
+          "file_id": 285,
+          "slot": 0,
+          "family": "SEQ",
+          "load_bytes": 7127
+        }
+      ],
+      "wvd": [
+        "SOUND/SND0142.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR140.SEQ"
+      ]
+    },
+    {
+      "sound_set": 34,
+      "pointer_address": 2147993864,
+      "resources": [
+        {
+          "path": "SOUND/SND0143.WVD",
+          "file_id": 288,
+          "slot": 3,
+          "family": "WVD",
+          "load_bytes": 180180
+        },
+        {
+          "path": "SOUND/S_AR140.SEQ",
+          "file_id": 285,
+          "slot": 0,
+          "family": "SEQ",
+          "load_bytes": 7127
+        }
+      ],
+      "wvd": [
+        "SOUND/SND0143.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR140.SEQ"
+      ]
+    },
+    {
+      "sound_set": 35,
+      "pointer_address": 2147993924,
+      "resources": [
+        {
+          "path": "SOUND/SND0144.WVD",
+          "file_id": 289,
+          "slot": 3,
+          "family": "WVD",
+          "load_bytes": 169684
+        },
+        {
+          "path": "SOUND/S_AR140.SEQ",
+          "file_id": 285,
+          "slot": 0,
+          "family": "SEQ",
+          "load_bytes": 7127
+        }
+      ],
+      "wvd": [
+        "SOUND/SND0144.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR140.SEQ"
+      ]
+    },
+    {
+      "sound_set": 36,
+      "pointer_address": 2147993984,
+      "resources": [
+        {
+          "path": "SOUND/SND0145.WVD",
+          "file_id": 290,
+          "slot": 3,
+          "family": "WVD",
+          "load_bytes": 174036
+        },
+        {
+          "path": "SOUND/S_AR140.SEQ",
+          "file_id": 285,
+          "slot": 0,
+          "family": "SEQ",
+          "load_bytes": 7127
+        }
+      ],
+      "wvd": [
+        "SOUND/SND0145.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR140.SEQ"
+      ]
+    },
+    {
+      "sound_set": 37,
+      "pointer_address": 2147994044,
+      "resources": [
+        {
+          "path": "SOUND/SND0146.WVD",
+          "file_id": 291,
+          "slot": 3,
+          "family": "WVD",
+          "load_bytes": 217316
+        },
+        {
+          "path": "SOUND/S_AR140.SEQ",
+          "file_id": 285,
+          "slot": 0,
+          "family": "SEQ",
+          "load_bytes": 7127
+        }
+      ],
+      "wvd": [
+        "SOUND/SND0146.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR140.SEQ"
+      ]
+    },
+    {
+      "sound_set": 38,
+      "pointer_address": 2147994104,
+      "resources": [
+        {
+          "path": "SOUND/SND0147.WVD",
+          "file_id": 292,
+          "slot": 3,
+          "family": "WVD",
+          "load_bytes": 222020
+        },
+        {
+          "path": "SOUND/S_AR147.SEQ",
+          "file_id": 293,
+          "slot": 0,
+          "family": "SEQ",
+          "load_bytes": 13471
+        }
+      ],
+      "wvd": [
+        "SOUND/SND0147.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR147.SEQ"
+      ]
+    },
+    {
+      "sound_set": 39,
+      "pointer_address": 2147994164,
+      "resources": [
+        {
+          "path": "SOUND/SND0160.WVD",
+          "file_id": 294,
+          "slot": 3,
+          "family": "WVD",
+          "load_bytes": 186564
+        },
+        {
+          "path": "SOUND/S_AR160.SEQ",
+          "file_id": 295,
+          "slot": 0,
+          "family": "SEQ",
+          "load_bytes": 4223
+        }
+      ],
+      "wvd": [
+        "SOUND/SND0160.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR160.SEQ"
+      ]
+    },
+    {
+      "sound_set": 40,
+      "pointer_address": 2147994224,
+      "resources": [
+        {
+          "path": "SOUND/SND0170.WVD",
+          "file_id": 296,
+          "slot": 3,
+          "family": "WVD",
+          "load_bytes": 216372
+        },
+        {
+          "path": "SOUND/S_AR170.SEQ",
+          "file_id": 297,
+          "slot": 0,
+          "family": "SEQ",
+          "load_bytes": 6462
+        }
+      ],
+      "wvd": [
+        "SOUND/SND0170.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR170.SEQ"
+      ]
+    },
+    {
+      "sound_set": 41,
+      "pointer_address": 2147994284,
+      "resources": [
+        {
+          "path": "SOUND/SND0181.WVD",
+          "file_id": 298,
+          "slot": 3,
+          "family": "WVD",
+          "load_bytes": 208260
+        },
+        {
+          "path": "SOUND/S_AR181.SEQ",
+          "file_id": 299,
+          "slot": 0,
+          "family": "SEQ",
+          "load_bytes": 8879
+        }
+      ],
+      "wvd": [
+        "SOUND/SND0181.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR181.SEQ"
+      ]
+    },
+    {
+      "sound_set": 42,
+      "pointer_address": 2147994344,
+      "resources": [
+        {
+          "path": "SOUND/SND0182.WVD",
+          "file_id": 300,
+          "slot": 3,
+          "family": "WVD",
+          "load_bytes": 192708
+        },
+        {
+          "path": "SOUND/S_AR1802.SEQ",
+          "file_id": 301,
+          "slot": 0,
+          "family": "SEQ",
+          "load_bytes": 2784
+        }
+      ],
+      "wvd": [
+        "SOUND/SND0182.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR1802.SEQ"
+      ]
+    },
+    {
+      "sound_set": 43,
+      "pointer_address": 2147994404,
+      "resources": [
+        {
+          "path": "SOUND/SND0192.WVD",
+          "file_id": 302,
+          "slot": 3,
+          "family": "WVD",
+          "load_bytes": 73876
+        },
+        {
+          "path": "SOUND/S_AR192.SEQ",
+          "file_id": 303,
+          "slot": 0,
+          "family": "SEQ",
+          "load_bytes": 1171
+        }
+      ],
+      "wvd": [
+        "SOUND/SND0192.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR192.SEQ"
+      ]
+    },
+    {
+      "sound_set": 44,
+      "pointer_address": 2147994464,
+      "resources": [
+        {
+          "path": "SOUND/SND0010.WVD",
+          "file_id": 304,
+          "slot": 4,
+          "family": "WVD",
+          "load_bytes": 51068
+        }
+      ],
+      "wvd": [
+        "SOUND/SND0010.WVD"
+      ],
+      "seq": []
+    },
+    {
+      "sound_set": 45,
+      "pointer_address": 2147994504,
+      "resources": [
+        {
+          "path": "SOUND/SND0012.WVD",
+          "file_id": 305,
+          "slot": 4,
+          "family": "WVD",
+          "load_bytes": 85452
+        }
+      ],
+      "wvd": [
+        "SOUND/SND0012.WVD"
+      ],
+      "seq": []
+    },
+    {
+      "sound_set": 46,
+      "pointer_address": 2147994544,
+      "resources": [
+        {
+          "path": "SOUND/SND0013.WVD",
+          "file_id": 306,
+          "slot": 4,
+          "family": "WVD",
+          "load_bytes": 58124
+        }
+      ],
+      "wvd": [
+        "SOUND/SND0013.WVD"
+      ],
+      "seq": []
+    },
+    {
+      "sound_set": 47,
+      "pointer_address": 2147994584,
+      "resources": [
+        {
+          "path": "SOUND/SND0014.WVD",
+          "file_id": 307,
+          "slot": 4,
+          "family": "WVD",
+          "load_bytes": 13292
+        }
+      ],
+      "wvd": [
+        "SOUND/SND0014.WVD"
+      ],
+      "seq": []
+    },
+    {
+      "sound_set": 48,
+      "pointer_address": 2147994624,
+      "resources": [
+        {
+          "path": "SOUND/SND0100.WVD",
+          "file_id": 308,
+          "slot": 4,
+          "family": "WVD",
+          "load_bytes": 110380
+        }
+      ],
+      "wvd": [
+        "SOUND/SND0100.WVD"
+      ],
+      "seq": []
+    },
+    {
+      "sound_set": 49,
+      "pointer_address": 2147994664,
+      "resources": [
+        {
+          "path": "SOUND/SND0101.WVD",
+          "file_id": 309,
+          "slot": 4,
+          "family": "WVD",
+          "load_bytes": 107228
+        }
+      ],
+      "wvd": [
+        "SOUND/SND0101.WVD"
+      ],
+      "seq": []
+    },
+    {
+      "sound_set": 50,
+      "pointer_address": 2147994704,
+      "resources": [
+        {
+          "path": "SOUND/SND0040X.WVD",
+          "file_id": 310,
+          "slot": 4,
+          "family": "WVD",
+          "load_bytes": 106332
+        }
+      ],
+      "wvd": [
+        "SOUND/SND0040X.WVD"
+      ],
+      "seq": []
+    },
+    {
+      "sound_set": 51,
+      "pointer_address": 2147994744,
+      "resources": [
+        {
+          "path": "SOUND/SND0044X.WVD",
+          "file_id": 311,
+          "slot": 4,
+          "family": "WVD",
+          "load_bytes": 122636
+        }
+      ],
+      "wvd": [
+        "SOUND/SND0044X.WVD"
+      ],
+      "seq": []
+    }
+  ],
+  "area_dependencies": [
+    {
+      "area": "AREA00",
+      "selector_index": 0,
+      "base_sound_set": 4,
+      "candidate_sound_sets": [
+        4
+      ],
+      "wvd": [
+        "SOUND/SND0000.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR000.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA00",
+      "selector_index": 1,
+      "base_sound_set": 4,
+      "candidate_sound_sets": [
+        4
+      ],
+      "wvd": [
+        "SOUND/SND0000.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR000.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA00",
+      "selector_index": 2,
+      "base_sound_set": 4,
+      "candidate_sound_sets": [
+        4
+      ],
+      "wvd": [
+        "SOUND/SND0000.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR000.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA00",
+      "selector_index": 3,
+      "base_sound_set": 5,
+      "candidate_sound_sets": [
+        5
+      ],
+      "wvd": [
+        "SOUND/SND0003.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR003.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA00",
+      "selector_index": 4,
+      "base_sound_set": 4,
+      "candidate_sound_sets": [
+        4
+      ],
+      "wvd": [
+        "SOUND/SND0000.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR000.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA00",
+      "selector_index": 5,
+      "base_sound_set": 4,
+      "candidate_sound_sets": [
+        4
+      ],
+      "wvd": [
+        "SOUND/SND0000.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR000.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA01",
+      "selector_index": 0,
+      "base_sound_set": 6,
+      "candidate_sound_sets": [
+        6,
+        44
+      ],
+      "wvd": [
+        "SOUND/SND0010.WVD",
+        "SOUND/SND001_.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR010.SEQ"
+      ],
+      "conditions": [
+        "supplementary effect set; may replace slot 4"
+      ],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA01",
+      "selector_index": 1,
+      "base_sound_set": 6,
+      "candidate_sound_sets": [
+        6,
+        44
+      ],
+      "wvd": [
+        "SOUND/SND0010.WVD",
+        "SOUND/SND001_.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR010.SEQ"
+      ],
+      "conditions": [
+        "supplementary effect set; may replace slot 4"
+      ],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA01",
+      "selector_index": 2,
+      "base_sound_set": 6,
+      "candidate_sound_sets": [
+        6,
+        45
+      ],
+      "wvd": [
+        "SOUND/SND0012.WVD",
+        "SOUND/SND001_.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR010.SEQ"
+      ],
+      "conditions": [
+        "supplementary effect set; may replace slot 4"
+      ],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA01",
+      "selector_index": 3,
+      "base_sound_set": 6,
+      "candidate_sound_sets": [
+        6,
+        46
+      ],
+      "wvd": [
+        "SOUND/SND0013.WVD",
+        "SOUND/SND001_.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR010.SEQ"
+      ],
+      "conditions": [
+        "supplementary effect set; may replace slot 4"
+      ],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA01",
+      "selector_index": 4,
+      "base_sound_set": 6,
+      "candidate_sound_sets": [
+        6,
+        47
+      ],
+      "wvd": [
+        "SOUND/SND0014.WVD",
+        "SOUND/SND001_.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR010.SEQ"
+      ],
+      "conditions": [
+        "supplementary effect set; may replace slot 4"
+      ],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA02",
+      "selector_index": 0,
+      "base_sound_set": 7,
+      "candidate_sound_sets": [
+        7
+      ],
+      "wvd": [
+        "SOUND/SND0020.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR020.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA02",
+      "selector_index": 1,
+      "base_sound_set": 7,
+      "candidate_sound_sets": [
+        7
+      ],
+      "wvd": [
+        "SOUND/SND0020.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR020.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA02",
+      "selector_index": 2,
+      "base_sound_set": 7,
+      "candidate_sound_sets": [
+        7
+      ],
+      "wvd": [
+        "SOUND/SND0020.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR020.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA02",
+      "selector_index": 3,
+      "base_sound_set": 8,
+      "candidate_sound_sets": [
+        8
+      ],
+      "wvd": [
+        "SOUND/SND0023.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR023.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA02",
+      "selector_index": 4,
+      "base_sound_set": 5,
+      "candidate_sound_sets": [
+        5
+      ],
+      "wvd": [
+        "SOUND/SND0003.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR003.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA02",
+      "selector_index": 5,
+      "base_sound_set": 8,
+      "candidate_sound_sets": [
+        8
+      ],
+      "wvd": [
+        "SOUND/SND0023.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR023.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA03",
+      "selector_index": 0,
+      "base_sound_set": 9,
+      "candidate_sound_sets": [
+        9,
+        10
+      ],
+      "wvd": [
+        "SOUND/SND0030.WVD",
+        "SOUND/SND0030X.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR030.SEQ",
+        "SOUND/S_AR030X.SEQ"
+      ],
+      "conditions": [
+        "base 9 can become 10 via saved area flag"
+      ],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA03",
+      "selector_index": 1,
+      "base_sound_set": 9,
+      "candidate_sound_sets": [
+        9,
+        10
+      ],
+      "wvd": [
+        "SOUND/SND0030.WVD",
+        "SOUND/SND0030X.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR030.SEQ",
+        "SOUND/S_AR030X.SEQ"
+      ],
+      "conditions": [
+        "base 9 can become 10 via saved area flag"
+      ],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA03",
+      "selector_index": 2,
+      "base_sound_set": 11,
+      "candidate_sound_sets": [
+        11,
+        12
+      ],
+      "wvd": [
+        "SOUND/SND0032.WVD",
+        "SOUND/SND0032X.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR032.SEQ",
+        "SOUND/S_AR032X.SEQ"
+      ],
+      "conditions": [
+        "base 11 can become 12 via saved area flag"
+      ],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA03",
+      "selector_index": 3,
+      "base_sound_set": 9,
+      "candidate_sound_sets": [
+        9,
+        10
+      ],
+      "wvd": [
+        "SOUND/SND0030.WVD",
+        "SOUND/SND0030X.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR030.SEQ",
+        "SOUND/S_AR030X.SEQ"
+      ],
+      "conditions": [
+        "base 9 can become 10 via saved area flag"
+      ],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA03",
+      "selector_index": 4,
+      "base_sound_set": 10,
+      "candidate_sound_sets": [
+        10
+      ],
+      "wvd": [
+        "SOUND/SND0030X.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR030X.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA03",
+      "selector_index": 5,
+      "base_sound_set": 10,
+      "candidate_sound_sets": [
+        10
+      ],
+      "wvd": [
+        "SOUND/SND0030X.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR030X.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA04",
+      "selector_index": 0,
+      "base_sound_set": 13,
+      "candidate_sound_sets": [
+        13
+      ],
+      "wvd": [
+        "SOUND/SND0040.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR040.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA04",
+      "selector_index": 1,
+      "base_sound_set": 13,
+      "candidate_sound_sets": [
+        13
+      ],
+      "wvd": [
+        "SOUND/SND0040.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR040.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA04",
+      "selector_index": 2,
+      "base_sound_set": 13,
+      "candidate_sound_sets": [
+        13
+      ],
+      "wvd": [
+        "SOUND/SND0040.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR040.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA04",
+      "selector_index": 3,
+      "base_sound_set": 13,
+      "candidate_sound_sets": [
+        13
+      ],
+      "wvd": [
+        "SOUND/SND0040.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR040.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA04",
+      "selector_index": 4,
+      "base_sound_set": 14,
+      "candidate_sound_sets": [
+        14
+      ],
+      "wvd": [
+        "SOUND/SND0044.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR044.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA04",
+      "selector_index": 5,
+      "base_sound_set": 14,
+      "candidate_sound_sets": [
+        14
+      ],
+      "wvd": [
+        "SOUND/SND0044.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR044.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA04",
+      "selector_index": 6,
+      "base_sound_set": 14,
+      "candidate_sound_sets": [
+        14
+      ],
+      "wvd": [
+        "SOUND/SND0044.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR044.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA04",
+      "selector_index": 7,
+      "base_sound_set": 14,
+      "candidate_sound_sets": [
+        14
+      ],
+      "wvd": [
+        "SOUND/SND0044.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR044.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA04",
+      "selector_index": 8,
+      "base_sound_set": 14,
+      "candidate_sound_sets": [
+        14
+      ],
+      "wvd": [
+        "SOUND/SND0044.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR044.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA04",
+      "selector_index": 9,
+      "base_sound_set": 14,
+      "candidate_sound_sets": [
+        14
+      ],
+      "wvd": [
+        "SOUND/SND0044.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR044.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA04",
+      "selector_index": 10,
+      "base_sound_set": 14,
+      "candidate_sound_sets": [
+        14
+      ],
+      "wvd": [
+        "SOUND/SND0044.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR044.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA04",
+      "selector_index": 11,
+      "base_sound_set": 14,
+      "candidate_sound_sets": [
+        14
+      ],
+      "wvd": [
+        "SOUND/SND0044.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR044.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA04",
+      "selector_index": 12,
+      "base_sound_set": 14,
+      "candidate_sound_sets": [
+        14
+      ],
+      "wvd": [
+        "SOUND/SND0044.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR044.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA04",
+      "selector_index": 13,
+      "base_sound_set": 14,
+      "candidate_sound_sets": [
+        14
+      ],
+      "wvd": [
+        "SOUND/SND0044.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR044.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA04",
+      "selector_index": 14,
+      "base_sound_set": 14,
+      "candidate_sound_sets": [
+        14
+      ],
+      "wvd": [
+        "SOUND/SND0044.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR044.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA04",
+      "selector_index": 15,
+      "base_sound_set": 5,
+      "candidate_sound_sets": [
+        5
+      ],
+      "wvd": [
+        "SOUND/SND0003.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR003.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA04",
+      "selector_index": 16,
+      "base_sound_set": 14,
+      "candidate_sound_sets": [
+        14
+      ],
+      "wvd": [
+        "SOUND/SND0044.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR044.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA04",
+      "selector_index": 17,
+      "base_sound_set": 14,
+      "candidate_sound_sets": [
+        14
+      ],
+      "wvd": [
+        "SOUND/SND0044.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR044.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA04",
+      "selector_index": 18,
+      "base_sound_set": 14,
+      "candidate_sound_sets": [
+        14
+      ],
+      "wvd": [
+        "SOUND/SND0044.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR044.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA04",
+      "selector_index": 19,
+      "base_sound_set": 14,
+      "candidate_sound_sets": [
+        14
+      ],
+      "wvd": [
+        "SOUND/SND0044.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR044.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA05",
+      "selector_index": 0,
+      "base_sound_set": 15,
+      "candidate_sound_sets": [
+        15
+      ],
+      "wvd": [
+        "SOUND/SND0050.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR050.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA05",
+      "selector_index": 1,
+      "base_sound_set": 15,
+      "candidate_sound_sets": [
+        15
+      ],
+      "wvd": [
+        "SOUND/SND0050.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR050.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA05",
+      "selector_index": 2,
+      "base_sound_set": 15,
+      "candidate_sound_sets": [
+        15
+      ],
+      "wvd": [
+        "SOUND/SND0050.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR050.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA05",
+      "selector_index": 3,
+      "base_sound_set": 15,
+      "candidate_sound_sets": [
+        15
+      ],
+      "wvd": [
+        "SOUND/SND0050.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR050.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA06",
+      "selector_index": 0,
+      "base_sound_set": 16,
+      "candidate_sound_sets": [
+        16
+      ],
+      "wvd": [
+        "SOUND/SND0060.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR060.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA06",
+      "selector_index": 1,
+      "base_sound_set": 17,
+      "candidate_sound_sets": [
+        17
+      ],
+      "wvd": [
+        "SOUND/SND0062.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR062.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA06",
+      "selector_index": 2,
+      "base_sound_set": 17,
+      "candidate_sound_sets": [
+        17
+      ],
+      "wvd": [
+        "SOUND/SND0062.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR062.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA07",
+      "selector_index": 0,
+      "base_sound_set": 18,
+      "candidate_sound_sets": [
+        18,
+        44
+      ],
+      "wvd": [
+        "SOUND/SND0010.WVD",
+        "SOUND/SND001_X.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR010X.SEQ"
+      ],
+      "conditions": [
+        "supplementary effect set; may replace slot 4"
+      ],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA07",
+      "selector_index": 1,
+      "base_sound_set": 18,
+      "candidate_sound_sets": [
+        18,
+        44
+      ],
+      "wvd": [
+        "SOUND/SND0010.WVD",
+        "SOUND/SND001_X.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR010X.SEQ"
+      ],
+      "conditions": [
+        "supplementary effect set; may replace slot 4"
+      ],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA07",
+      "selector_index": 2,
+      "base_sound_set": 18,
+      "candidate_sound_sets": [
+        18,
+        45
+      ],
+      "wvd": [
+        "SOUND/SND0012.WVD",
+        "SOUND/SND001_X.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR010X.SEQ"
+      ],
+      "conditions": [
+        "supplementary effect set; may replace slot 4"
+      ],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA07",
+      "selector_index": 3,
+      "base_sound_set": 18,
+      "candidate_sound_sets": [
+        18,
+        46
+      ],
+      "wvd": [
+        "SOUND/SND0013.WVD",
+        "SOUND/SND001_X.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR010X.SEQ"
+      ],
+      "conditions": [
+        "supplementary effect set; may replace slot 4"
+      ],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA07",
+      "selector_index": 4,
+      "base_sound_set": 18,
+      "candidate_sound_sets": [
+        18,
+        47
+      ],
+      "wvd": [
+        "SOUND/SND0014.WVD",
+        "SOUND/SND001_X.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR010X.SEQ"
+      ],
+      "conditions": [
+        "supplementary effect set; may replace slot 4"
+      ],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA08",
+      "selector_index": 0,
+      "base_sound_set": 19,
+      "candidate_sound_sets": [
+        19
+      ],
+      "wvd": [
+        "SOUND/SND0080.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR080.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA08",
+      "selector_index": 1,
+      "base_sound_set": 19,
+      "candidate_sound_sets": [
+        19
+      ],
+      "wvd": [
+        "SOUND/SND0080.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR080.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA08",
+      "selector_index": 2,
+      "base_sound_set": 19,
+      "candidate_sound_sets": [
+        19
+      ],
+      "wvd": [
+        "SOUND/SND0080.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR080.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA08",
+      "selector_index": 3,
+      "base_sound_set": 19,
+      "candidate_sound_sets": [
+        19
+      ],
+      "wvd": [
+        "SOUND/SND0080.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR080.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA09",
+      "selector_index": 0,
+      "base_sound_set": 20,
+      "candidate_sound_sets": [
+        20
+      ],
+      "wvd": [
+        "SOUND/SND0090.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR090.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA09",
+      "selector_index": 1,
+      "base_sound_set": 21,
+      "candidate_sound_sets": [
+        21
+      ],
+      "wvd": [
+        "SOUND/SND0091.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR091.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA09",
+      "selector_index": 2,
+      "base_sound_set": 21,
+      "candidate_sound_sets": [
+        21
+      ],
+      "wvd": [
+        "SOUND/SND0091.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR091.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA09",
+      "selector_index": 3,
+      "base_sound_set": 21,
+      "candidate_sound_sets": [
+        21
+      ],
+      "wvd": [
+        "SOUND/SND0091.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR091.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA09",
+      "selector_index": 4,
+      "base_sound_set": 21,
+      "candidate_sound_sets": [
+        21
+      ],
+      "wvd": [
+        "SOUND/SND0091.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR091.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA09",
+      "selector_index": 5,
+      "base_sound_set": 21,
+      "candidate_sound_sets": [
+        21
+      ],
+      "wvd": [
+        "SOUND/SND0091.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR091.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA09",
+      "selector_index": 6,
+      "base_sound_set": 22,
+      "candidate_sound_sets": [
+        22
+      ],
+      "wvd": [
+        "SOUND/SND0096.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR096.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA10",
+      "selector_index": 0,
+      "base_sound_set": 23,
+      "candidate_sound_sets": [
+        23,
+        48
+      ],
+      "wvd": [
+        "SOUND/SND0100.WVD",
+        "SOUND/SND010_.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR100.SEQ"
+      ],
+      "conditions": [
+        "supplementary effect set; may replace slot 4"
+      ],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA10",
+      "selector_index": 1,
+      "base_sound_set": 23,
+      "candidate_sound_sets": [
+        23,
+        49
+      ],
+      "wvd": [
+        "SOUND/SND0101.WVD",
+        "SOUND/SND010_.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR100.SEQ"
+      ],
+      "conditions": [
+        "supplementary effect set; may replace slot 4"
+      ],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA10",
+      "selector_index": 2,
+      "base_sound_set": 23,
+      "candidate_sound_sets": [
+        23,
+        48
+      ],
+      "wvd": [
+        "SOUND/SND0100.WVD",
+        "SOUND/SND010_.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR100.SEQ"
+      ],
+      "conditions": [
+        "supplementary effect set; may replace slot 4"
+      ],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA10",
+      "selector_index": 3,
+      "base_sound_set": 24,
+      "candidate_sound_sets": [
+        24
+      ],
+      "wvd": [
+        "SOUND/SND0103.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR103.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA10",
+      "selector_index": 4,
+      "base_sound_set": 25,
+      "candidate_sound_sets": [
+        25,
+        48
+      ],
+      "wvd": [
+        "SOUND/SND0100.WVD",
+        "SOUND/SND010_X.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR100X.SEQ"
+      ],
+      "conditions": [
+        "supplementary effect set; may replace slot 4"
+      ],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA10",
+      "selector_index": 5,
+      "base_sound_set": 25,
+      "candidate_sound_sets": [
+        25,
+        49
+      ],
+      "wvd": [
+        "SOUND/SND0101.WVD",
+        "SOUND/SND010_X.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR100X.SEQ"
+      ],
+      "conditions": [
+        "supplementary effect set; may replace slot 4"
+      ],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA10",
+      "selector_index": 6,
+      "base_sound_set": 25,
+      "candidate_sound_sets": [
+        25,
+        48
+      ],
+      "wvd": [
+        "SOUND/SND0100.WVD",
+        "SOUND/SND010_X.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR100X.SEQ"
+      ],
+      "conditions": [
+        "supplementary effect set; may replace slot 4"
+      ],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA10",
+      "selector_index": 7,
+      "base_sound_set": 26,
+      "candidate_sound_sets": [
+        26
+      ],
+      "wvd": [
+        "SOUND/SND0103X.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR103X.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA10",
+      "selector_index": 8,
+      "base_sound_set": 5,
+      "candidate_sound_sets": [
+        5,
+        48
+      ],
+      "wvd": [
+        "SOUND/SND0003.WVD",
+        "SOUND/SND0100.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR003.SEQ"
+      ],
+      "conditions": [
+        "supplementary effect set; may replace slot 4"
+      ],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA11",
+      "selector_index": 0,
+      "base_sound_set": 27,
+      "candidate_sound_sets": [
+        27
+      ],
+      "wvd": [
+        "SOUND/SND0110.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR110.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA11",
+      "selector_index": 1,
+      "base_sound_set": 27,
+      "candidate_sound_sets": [
+        27
+      ],
+      "wvd": [
+        "SOUND/SND0110.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR110.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA11",
+      "selector_index": 2,
+      "base_sound_set": 27,
+      "candidate_sound_sets": [
+        27
+      ],
+      "wvd": [
+        "SOUND/SND0110.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR110.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA11",
+      "selector_index": 3,
+      "base_sound_set": 27,
+      "candidate_sound_sets": [
+        27
+      ],
+      "wvd": [
+        "SOUND/SND0110.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR110.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA12",
+      "selector_index": 0,
+      "base_sound_set": 28,
+      "candidate_sound_sets": [
+        28,
+        50
+      ],
+      "wvd": [
+        "SOUND/SND0040X.WVD",
+        "SOUND/SND004_X.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR040X.SEQ"
+      ],
+      "conditions": [
+        "supplementary effect set; may replace slot 4"
+      ],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA12",
+      "selector_index": 1,
+      "base_sound_set": 28,
+      "candidate_sound_sets": [
+        28,
+        50
+      ],
+      "wvd": [
+        "SOUND/SND0040X.WVD",
+        "SOUND/SND004_X.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR040X.SEQ"
+      ],
+      "conditions": [
+        "supplementary effect set; may replace slot 4"
+      ],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA12",
+      "selector_index": 2,
+      "base_sound_set": 28,
+      "candidate_sound_sets": [
+        28,
+        50
+      ],
+      "wvd": [
+        "SOUND/SND0040X.WVD",
+        "SOUND/SND004_X.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR040X.SEQ"
+      ],
+      "conditions": [
+        "supplementary effect set; may replace slot 4"
+      ],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA12",
+      "selector_index": 3,
+      "base_sound_set": 28,
+      "candidate_sound_sets": [
+        28,
+        50
+      ],
+      "wvd": [
+        "SOUND/SND0040X.WVD",
+        "SOUND/SND004_X.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR040X.SEQ"
+      ],
+      "conditions": [
+        "supplementary effect set; may replace slot 4"
+      ],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA12",
+      "selector_index": 4,
+      "base_sound_set": 28,
+      "candidate_sound_sets": [
+        28,
+        51
+      ],
+      "wvd": [
+        "SOUND/SND0044X.WVD",
+        "SOUND/SND004_X.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR040X.SEQ"
+      ],
+      "conditions": [
+        "supplementary effect set; may replace slot 4"
+      ],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA12",
+      "selector_index": 5,
+      "base_sound_set": 28,
+      "candidate_sound_sets": [
+        28,
+        51
+      ],
+      "wvd": [
+        "SOUND/SND0044X.WVD",
+        "SOUND/SND004_X.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR040X.SEQ"
+      ],
+      "conditions": [
+        "supplementary effect set; may replace slot 4"
+      ],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA12",
+      "selector_index": 6,
+      "base_sound_set": 28,
+      "candidate_sound_sets": [
+        28,
+        51
+      ],
+      "wvd": [
+        "SOUND/SND0044X.WVD",
+        "SOUND/SND004_X.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR040X.SEQ"
+      ],
+      "conditions": [
+        "supplementary effect set; may replace slot 4"
+      ],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA12",
+      "selector_index": 7,
+      "base_sound_set": 28,
+      "candidate_sound_sets": [
+        28,
+        51
+      ],
+      "wvd": [
+        "SOUND/SND0044X.WVD",
+        "SOUND/SND004_X.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR040X.SEQ"
+      ],
+      "conditions": [
+        "supplementary effect set; may replace slot 4"
+      ],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA12",
+      "selector_index": 8,
+      "base_sound_set": 28,
+      "candidate_sound_sets": [
+        28,
+        51
+      ],
+      "wvd": [
+        "SOUND/SND0044X.WVD",
+        "SOUND/SND004_X.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR040X.SEQ"
+      ],
+      "conditions": [
+        "supplementary effect set; may replace slot 4"
+      ],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA12",
+      "selector_index": 9,
+      "base_sound_set": 28,
+      "candidate_sound_sets": [
+        28,
+        51
+      ],
+      "wvd": [
+        "SOUND/SND0044X.WVD",
+        "SOUND/SND004_X.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR040X.SEQ"
+      ],
+      "conditions": [
+        "supplementary effect set; may replace slot 4"
+      ],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA12",
+      "selector_index": 10,
+      "base_sound_set": 28,
+      "candidate_sound_sets": [
+        28,
+        51
+      ],
+      "wvd": [
+        "SOUND/SND0044X.WVD",
+        "SOUND/SND004_X.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR040X.SEQ"
+      ],
+      "conditions": [
+        "supplementary effect set; may replace slot 4"
+      ],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA12",
+      "selector_index": 11,
+      "base_sound_set": 28,
+      "candidate_sound_sets": [
+        28,
+        51
+      ],
+      "wvd": [
+        "SOUND/SND0044X.WVD",
+        "SOUND/SND004_X.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR040X.SEQ"
+      ],
+      "conditions": [
+        "supplementary effect set; may replace slot 4"
+      ],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA12",
+      "selector_index": 12,
+      "base_sound_set": 28,
+      "candidate_sound_sets": [
+        28,
+        51
+      ],
+      "wvd": [
+        "SOUND/SND0044X.WVD",
+        "SOUND/SND004_X.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR040X.SEQ"
+      ],
+      "conditions": [
+        "supplementary effect set; may replace slot 4"
+      ],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA12",
+      "selector_index": 13,
+      "base_sound_set": 28,
+      "candidate_sound_sets": [
+        28,
+        51
+      ],
+      "wvd": [
+        "SOUND/SND0044X.WVD",
+        "SOUND/SND004_X.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR040X.SEQ"
+      ],
+      "conditions": [
+        "supplementary effect set; may replace slot 4"
+      ],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA12",
+      "selector_index": 14,
+      "base_sound_set": 28,
+      "candidate_sound_sets": [
+        28,
+        51
+      ],
+      "wvd": [
+        "SOUND/SND0044X.WVD",
+        "SOUND/SND004_X.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR040X.SEQ"
+      ],
+      "conditions": [
+        "supplementary effect set; may replace slot 4"
+      ],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA12",
+      "selector_index": 15,
+      "base_sound_set": 5,
+      "candidate_sound_sets": [
+        5,
+        51
+      ],
+      "wvd": [
+        "SOUND/SND0003.WVD",
+        "SOUND/SND0044X.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR003.SEQ"
+      ],
+      "conditions": [
+        "supplementary effect set; may replace slot 4"
+      ],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA12",
+      "selector_index": 16,
+      "base_sound_set": 28,
+      "candidate_sound_sets": [
+        28,
+        51
+      ],
+      "wvd": [
+        "SOUND/SND0044X.WVD",
+        "SOUND/SND004_X.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR040X.SEQ"
+      ],
+      "conditions": [
+        "supplementary effect set; may replace slot 4"
+      ],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA12",
+      "selector_index": 17,
+      "base_sound_set": 28,
+      "candidate_sound_sets": [
+        28,
+        51
+      ],
+      "wvd": [
+        "SOUND/SND0044X.WVD",
+        "SOUND/SND004_X.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR040X.SEQ"
+      ],
+      "conditions": [
+        "supplementary effect set; may replace slot 4"
+      ],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA12",
+      "selector_index": 18,
+      "base_sound_set": 28,
+      "candidate_sound_sets": [
+        28,
+        51
+      ],
+      "wvd": [
+        "SOUND/SND0044X.WVD",
+        "SOUND/SND004_X.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR040X.SEQ"
+      ],
+      "conditions": [
+        "supplementary effect set; may replace slot 4"
+      ],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA12",
+      "selector_index": 19,
+      "base_sound_set": 28,
+      "candidate_sound_sets": [
+        28,
+        51
+      ],
+      "wvd": [
+        "SOUND/SND0044X.WVD",
+        "SOUND/SND004_X.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR040X.SEQ"
+      ],
+      "conditions": [
+        "supplementary effect set; may replace slot 4"
+      ],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA13",
+      "selector_index": 0,
+      "base_sound_set": 29,
+      "candidate_sound_sets": [
+        29
+      ],
+      "wvd": [
+        "SOUND/SND0130.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR130.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA13",
+      "selector_index": 1,
+      "base_sound_set": 30,
+      "candidate_sound_sets": [
+        30
+      ],
+      "wvd": [
+        "SOUND/SND_END.WVD"
+      ],
+      "seq": [
+        "SOUND/S_END.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA14",
+      "selector_index": 0,
+      "base_sound_set": 31,
+      "candidate_sound_sets": [
+        31
+      ],
+      "wvd": [
+        "SOUND/SND0140.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR140.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA14",
+      "selector_index": 1,
+      "base_sound_set": 32,
+      "candidate_sound_sets": [
+        32
+      ],
+      "wvd": [
+        "SOUND/SND0141.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR140.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA14",
+      "selector_index": 2,
+      "base_sound_set": 33,
+      "candidate_sound_sets": [
+        33
+      ],
+      "wvd": [
+        "SOUND/SND0142.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR140.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA14",
+      "selector_index": 3,
+      "base_sound_set": 34,
+      "candidate_sound_sets": [
+        34
+      ],
+      "wvd": [
+        "SOUND/SND0143.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR140.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA14",
+      "selector_index": 4,
+      "base_sound_set": 35,
+      "candidate_sound_sets": [
+        35
+      ],
+      "wvd": [
+        "SOUND/SND0144.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR140.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA14",
+      "selector_index": 5,
+      "base_sound_set": 36,
+      "candidate_sound_sets": [
+        36
+      ],
+      "wvd": [
+        "SOUND/SND0145.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR140.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA14",
+      "selector_index": 6,
+      "base_sound_set": 37,
+      "candidate_sound_sets": [
+        37
+      ],
+      "wvd": [
+        "SOUND/SND0146.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR140.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA14",
+      "selector_index": 7,
+      "base_sound_set": 38,
+      "candidate_sound_sets": [
+        38
+      ],
+      "wvd": [
+        "SOUND/SND0147.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR147.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA16",
+      "selector_index": 0,
+      "base_sound_set": 39,
+      "candidate_sound_sets": [
+        39
+      ],
+      "wvd": [
+        "SOUND/SND0160.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR160.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA16",
+      "selector_index": 1,
+      "base_sound_set": 39,
+      "candidate_sound_sets": [
+        39
+      ],
+      "wvd": [
+        "SOUND/SND0160.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR160.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA16",
+      "selector_index": 2,
+      "base_sound_set": 39,
+      "candidate_sound_sets": [
+        39
+      ],
+      "wvd": [
+        "SOUND/SND0160.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR160.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA16",
+      "selector_index": 3,
+      "base_sound_set": 39,
+      "candidate_sound_sets": [
+        39
+      ],
+      "wvd": [
+        "SOUND/SND0160.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR160.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA16",
+      "selector_index": 4,
+      "base_sound_set": 39,
+      "candidate_sound_sets": [
+        39
+      ],
+      "wvd": [
+        "SOUND/SND0160.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR160.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA16",
+      "selector_index": 5,
+      "base_sound_set": 39,
+      "candidate_sound_sets": [
+        39
+      ],
+      "wvd": [
+        "SOUND/SND0160.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR160.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA16",
+      "selector_index": 6,
+      "base_sound_set": 39,
+      "candidate_sound_sets": [
+        39
+      ],
+      "wvd": [
+        "SOUND/SND0160.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR160.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA17",
+      "selector_index": 0,
+      "base_sound_set": 40,
+      "candidate_sound_sets": [
+        40
+      ],
+      "wvd": [
+        "SOUND/SND0170.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR170.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA17",
+      "selector_index": 1,
+      "base_sound_set": 40,
+      "candidate_sound_sets": [
+        40
+      ],
+      "wvd": [
+        "SOUND/SND0170.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR170.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA17",
+      "selector_index": 2,
+      "base_sound_set": 40,
+      "candidate_sound_sets": [
+        40
+      ],
+      "wvd": [
+        "SOUND/SND0170.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR170.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA17",
+      "selector_index": 3,
+      "base_sound_set": 40,
+      "candidate_sound_sets": [
+        40
+      ],
+      "wvd": [
+        "SOUND/SND0170.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR170.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA17",
+      "selector_index": 4,
+      "base_sound_set": 40,
+      "candidate_sound_sets": [
+        40
+      ],
+      "wvd": [
+        "SOUND/SND0170.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR170.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA17",
+      "selector_index": 5,
+      "base_sound_set": 40,
+      "candidate_sound_sets": [
+        40
+      ],
+      "wvd": [
+        "SOUND/SND0170.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR170.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA17",
+      "selector_index": 6,
+      "base_sound_set": 40,
+      "candidate_sound_sets": [
+        40
+      ],
+      "wvd": [
+        "SOUND/SND0170.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR170.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA17",
+      "selector_index": 7,
+      "base_sound_set": 40,
+      "candidate_sound_sets": [
+        40
+      ],
+      "wvd": [
+        "SOUND/SND0170.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR170.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA18",
+      "selector_index": 0,
+      "base_sound_set": 41,
+      "candidate_sound_sets": [
+        41
+      ],
+      "wvd": [
+        "SOUND/SND0181.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR181.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA18",
+      "selector_index": 1,
+      "base_sound_set": 41,
+      "candidate_sound_sets": [
+        41
+      ],
+      "wvd": [
+        "SOUND/SND0181.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR181.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA18",
+      "selector_index": 2,
+      "base_sound_set": 42,
+      "candidate_sound_sets": [
+        42
+      ],
+      "wvd": [
+        "SOUND/SND0182.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR1802.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA19",
+      "selector_index": 0,
+      "base_sound_set": 43,
+      "candidate_sound_sets": [
+        43
+      ],
+      "wvd": [
+        "SOUND/SND0192.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR192.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA19",
+      "selector_index": 1,
+      "base_sound_set": 43,
+      "candidate_sound_sets": [
+        43
+      ],
+      "wvd": [
+        "SOUND/SND0192.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR192.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    },
+    {
+      "area": "AREA19",
+      "selector_index": 2,
+      "base_sound_set": 7,
+      "candidate_sound_sets": [
+        7
+      ],
+      "wvd": [
+        "SOUND/SND0020.WVD"
+      ],
+      "seq": [
+        "SOUND/S_AR020.SEQ"
+      ],
+      "conditions": [],
+      "status": "statisch gemessen; Kandidaten",
+      "simultaneous_resident_bytes": null
+    }
+  ],
+  "unresolved": [
+    {
+      "area": "AREA11",
+      "selector": 4,
+      "reason": "load group exists beyond independently bounded sound selector span; not assumed to be a playable section"
+    },
+    {
+      "area": "AREA15",
+      "reason": "no independent language-0 area loader; selector reachability unknown"
+    },
+    {
+      "area": "AREA17",
+      "selector": 8,
+      "reason": "load group exists beyond independently bounded sound selector span; not assumed to be a playable section"
+    },
+    {
+      "area": "AREA17",
+      "selector": 9,
+      "reason": "load group exists beyond independently bounded sound selector span; not assumed to be a playable section"
+    },
+    {
+      "area": "AREA17",
+      "selector": 10,
+      "reason": "load group exists beyond independently bounded sound selector span; not assumed to be a playable section"
+    }
+  ],
+  "limitations": [
+    "Reachability and current saved-game flags are not executed; rows are static loading candidates.",
+    "AREA15 is a shared event-script directory without an independent area loader.",
+    "AREA11 and AREA17 trailing load groups exceed the bounded sound selector tables and remain unmapped.",
+    "BGM continuation, cutscenes, jingles and script-triggered replacement sets may change active audio.",
+    "Candidate sets must not be added as if all were simultaneously resident."
+  ]
+}

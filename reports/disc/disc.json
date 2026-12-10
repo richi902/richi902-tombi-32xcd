@@ -1,0 +1,71 @@
+{
+  "carriers": [
+    {
+      "md5": "c788e2b67c102762fdc1352e6a2a97b3",
+      "path": "TOMBI.CUE",
+      "sha1": "e617dd1d594fa4b5e75d3d6c4d34f0e3e9598798",
+      "sha256": "129df14f23e5b8fab517ff8c384a194a2245487f83c4f5d5ab09258d335ae576",
+      "size_bytes": 71
+    },
+    {
+      "md5": "8c0ba3cb5f773e4a6c1a5af0fd942b3d",
+      "path": "TOMBI.BIN",
+      "sha1": "48833672d22ddbafe8c3e904dd3aa013a280e1ee",
+      "sha256": "d920efaf4ab79418c6c6907e94ecea2fa0ad12d64e2b4050f94dda077e1f5f45",
+      "size_bytes": 492306528
+    }
+  ],
+  "catalogue_raw_sha1_match": true,
+  "catalogue_source": "https://titlescreen.org/release/ryd9ngrq/tombi",
+  "catalogue_source_kind": "secondary Redump-derived catalogue; Redump primary unavailable",
+  "disc_id": "SCES_013.30",
+  "disc_id_status": "gemessen",
+  "file_count": 2287,
+  "form2_file_count": 30,
+  "identity_sources": [
+    "https://github.com/afsenovilla/Tombi-Decomp/blob/354570dd193441a81a77d1f9b83fe32743942b02/docs/REV0.md",
+    "https://github.com/afsenovilla/Tombi-Decomp/blob/354570dd193441a81a77d1f9b83fe32743942b02/docs/DECOMP.md",
+    "https://github.com/hansbonini/psx_tomba/blob/a95a0de582e6fa2410ada43e1b6218f7b5870d12/config/sces_013.30/main0.yaml"
+  ],
+  "input_kind": "cue",
+  "languages": [
+    "English",
+    "French",
+    "German",
+    "Italian",
+    "Dutch"
+  ],
+  "languages_status": "berechnet",
+  "limitations": [
+    "No ECC/EDC verification; catalogue hash comparison is not a physical-disc authenticity proof.",
+    "Revision and languages require external serial/hash mapping and resource validation.",
+    "No runtime residency inferred from file sizes.",
+    "ISO view of Mode2 Form2 excludes 276 payload bytes per sector; preserve raw companions.",
+    "No compression inferred from filename or entropy."
+  ],
+  "region": "PAL Europe",
+  "region_status": "berechnet",
+  "revision": "Rev 0",
+  "revision_status": "berechnet",
+  "schema_version": 1,
+  "system_cnf": "BOOT = cdrom:\\SCES_013.30;1\r\nTCB = 4\r\nEVENT = 10\r\nSTACK = 80200000\r\n",
+  "total_iso_file_bytes": 426091607,
+  "tracks": [
+    {
+      "file": "TOMBI.BIN",
+      "index00": null,
+      "index01": 0,
+      "mode": "MODE2/2352",
+      "number": 1,
+      "pregap_sectors": 0,
+      "sector_size": 2352,
+      "sectors": 209314
+    }
+  ],
+  "volume": {
+    "creation_raw": "1998073110020000$",
+    "system_id": "PLAYSTATION",
+    "volume_blocks": 209314,
+    "volume_id": ""
+  }
+}

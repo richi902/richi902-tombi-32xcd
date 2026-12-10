@@ -1,0 +1,2 @@
+# Preserve exact CSV bytes for the reproducibility and provenance reports.
+*.csv -text whitespace=cr-at-eol

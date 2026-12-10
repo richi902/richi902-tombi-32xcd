@@ -1,0 +1,345 @@
+{
+  "schema_version": 1,
+  "python": "3.15.2 (main, Oct 25 2026, 16:57:51) [Clang 21.0.0 (clang-2100.3.34.2)]",
+  "platform": "Darwin",
+  "machine": "arm64",
+  "disc_identity_report": "reports/disc/disc.json",
+  "source_snapshots_report": "reports/sources.json",
+  "tool_and_config_inputs": [
+    {
+      "path": "tools/analyze_audio.py",
+      "sha256": "3450560c70c4f3c1babc1708a94130bf29fc7beb54faecda505d97ca40f8253a"
+    },
+    {
+      "path": "tools/analyze_disc.py",
+      "sha256": "68ca48bee8698f7ae61c35fcbdd81b5ed45429ed22e15e7049bf33f40370e364"
+    },
+    {
+      "path": "tools/analyze_resources.py",
+      "sha256": "f74405db5e17a26fa9c6b1c7b18f4b581c49b18a4d8002c96fc340ba4a505892"
+    },
+    {
+      "path": "tools/analyze_streams.py",
+      "sha256": "5a5bfc63d3811a669a801387ed27bc33360d7f86dc1e50e9a332d067c26eecf4"
+    },
+    {
+      "path": "tools/analyze_transitions.py",
+      "sha256": "45be23cf2be0ef790bbcccdc80eec8fa3aea3fc3e99582366ff3dd648d186613"
+    },
+    {
+      "path": "tools/audit_sources.py",
+      "sha256": "32266f2b17bf83bf9944efded6a2252d83feecc6b2be6c6debac46597fbd001c"
+    },
+    {
+      "path": "tools/check_memory_budget.py",
+      "sha256": "9d1f40d28381ad7d9bbc21071c5cecdc9a75f04e15ad516876a1f5f4aa2567c4"
+    },
+    {
+      "path": "tools/check_repository.py",
+      "sha256": "3a1f107258a0978aa91d208bf17b0902d2faa4d63ef3f1b6fbbd71147569bcf5"
+    },
+    {
+      "path": "tools/summarize_resource_pressure.py",
+      "sha256": "45f7412fcc449956c36090bb3f3716cf777325ca648faab98d76c3347028dbac"
+    },
+    {
+      "path": "tools/verify_reproducibility.py",
+      "sha256": "f2841524b91203fbaad824cc15822b471fad49388d48d1fb413582e4c0b8a967"
+    },
+    {
+      "path": "tools/write_provenance.py",
+      "sha256": "4171dc70b569e572f102beed05d770e79fdd009d28bbe95bc32beb25f906a97a"
+    },
+    {
+      "path": "tests/test_audio.py",
+      "sha256": "a4383bbda9e3414dfdd191bca1aa54129940c61b66f328684608da9113504c72"
+    },
+    {
+      "path": "tests/test_disc.py",
+      "sha256": "65155f2dd9df806a2b8e9ad9cf7d787cbe680a88bc0616f5d379382ce52fffa2"
+    },
+    {
+      "path": "tests/test_memory_budget.py",
+      "sha256": "5c6b5121f4e8417c045c10036719a164ad8c04acb7d2a57505721b42b09616a2"
+    },
+    {
+      "path": "tests/test_resource_pressure.py",
+      "sha256": "a45483d7b2f2be5ce96fc03844f27d202e7e48c6250b4602f36524341ce5fb3a"
+    },
+    {
+      "path": "tests/test_resources.py",
+      "sha256": "386000be8e353af1b143d737214234fdef7f03a9de05616646381255e4ec2bdf"
+    },
+    {
+      "path": "tests/test_streams.py",
+      "sha256": "525f781be2a4f7158c4f6d628fb9d14566dd0da8080c03a9ca51b01337be9331"
+    },
+    {
+      "path": "tests/test_transitions.py",
+      "sha256": "ff6b96bf8cc38a84d4d2adee6b83c44e0847f64e5ae7b80a018268f90c311c5b"
+    },
+    {
+      "path": "config/disc_identities.json",
+      "sha256": "4073cc94ed602e72b8c9054aa91b38ea55b9adc910ba1ffc44c62e6690b40c28"
+    },
+    {
+      "path": "Makefile",
+      "sha256": "22b28a84c0d6a2a3bc3e9337e36d328028eeb5a78818a5ecc3eb71838db3c881"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "ac6daae9c2a22a9d217d3734b431e038c19b08dc6a5b9d307adc7b05fe0e76b5"
+    },
+    {
+      "path": ".gitattributes",
+      "sha256": "17c369e5d237b306c87dc219c0a9d2c1eb035025c78bbe8907ddc6577d72efe6"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "reports/ENVIRONMENT.json",
+      "bytes": 790,
+      "sha256": "d132f74ea733e2a97aab0adaada88ec639f131b9b7ed0aceec34b60ca819123f"
+    },
+    {
+      "path": "reports/PHASE_0_REPORT.md",
+      "bytes": 12472,
+      "sha256": "d550a52d1e2e594a607ef499c9be347c36a5494595c9f760f9af912f44afee3c"
+    },
+    {
+      "path": "reports/REPOSITORY_SAFETY.json",
+      "bytes": 543,
+      "sha256": "6a3701a88530b70afc9f26dcd86d386c6a54439b093ae239a73dc5519da4b162"
+    },
+    {
+      "path": "reports/REPRODUCIBILITY.json",
+      "bytes": 9963,
+      "sha256": "dc3962a352acb939101365d67bd89b14437024bf7d798dbfa62f7bc4c988ec8c"
+    },
+    {
+      "path": "reports/VALIDATION.md",
+      "bytes": 4092,
+      "sha256": "d5e1706dfb6783f36596e0592aef80d17bc33db73d7a55584aaee7a217d997fd"
+    },
+    {
+      "path": "reports/audio/area_dependencies.csv",
+      "bytes": 17006,
+      "sha256": "57b70c38207edd2f07d7d14b9e5debed1576f8cde07dff2f3206d79aa31b37b2"
+    },
+    {
+      "path": "reports/audio/area_dependencies.json",
+      "bytes": 78958,
+      "sha256": "ab983cc44de6f9b861f6674f64ac4858dec3715f6d3fbc1c69b8a97292bdcf2a"
+    },
+    {
+      "path": "reports/audio/banks.csv",
+      "bytes": 7043,
+      "sha256": "010e7c7e9f5d03bde975390576f375d0a1db016f60bfae8413d1c79e90631c7a"
+    },
+    {
+      "path": "reports/audio/files.csv",
+      "bytes": 8738,
+      "sha256": "bae29175947a01415616bc6e2378837c2262bc87af40d00a17c35fd0939f6422"
+    },
+    {
+      "path": "reports/audio/samples.csv",
+      "bytes": 102931,
+      "sha256": "1a4aa82847feb11c836447e344cacc6acf27fb43ddad6412dfc0c4bc6ad8d7fc"
+    },
+    {
+      "path": "reports/audio/sequences.csv",
+      "bytes": 5249,
+      "sha256": "2df6196c16ad12cf8f41c5498e88c5ddc57acc34c9c60449a4c7e3c22eab6236"
+    },
+    {
+      "path": "reports/audio/sound_sets.csv",
+      "bytes": 13809,
+      "sha256": "4c8196d1e218642d6362926d8804f596c75232d7aaf1b2709b88cc0912d9273e"
+    },
+    {
+      "path": "reports/audio/summary.json",
+      "bytes": 2457,
+      "sha256": "9bb0e29320b19cc33fc0f36f481058b5cf3037a20a556ca23c014071b40076ac"
+    },
+    {
+      "path": "reports/disc/DISC_REPORT.md",
+      "bytes": 1355,
+      "sha256": "961fb1aff11fec89c944f00ee75e64d6e1531f3769fd6267ffe3625f154ce92e"
+    },
+    {
+      "path": "reports/disc/areas.csv",
+      "bytes": 1222,
+      "sha256": "cc781be0f9ae38c7610d608759aa3ac09b15b18f220fac4eea4841106f3c7460"
+    },
+    {
+      "path": "reports/disc/areas.json",
+      "bytes": 7103,
+      "sha256": "9110b4934407038cf0d2778e6494051e1a3de3cc18265de5a45e34969bd95fc5"
+    },
+    {
+      "path": "reports/disc/disc.json",
+      "bytes": 2431,
+      "sha256": "4bf091f541ed7af6e5b8d5befbac6680749fc2e8b0b608b984daac96b7b877e4"
+    },
+    {
+      "path": "reports/disc/files.csv",
+      "bytes": 385524,
+      "sha256": "10376ecf3d4a3f4a769045abe6a9bf0a55f3fdda22f53a8b10bd8e43d475a927"
+    },
+    {
+      "path": "reports/disc/files.json",
+      "bytes": 1084134,
+      "sha256": "ffde9220b69d75f106582724400d0988cebbf716cc73e84906edb29e1d2c700f"
+    },
+    {
+      "path": "reports/memory_budget.csv",
+      "bytes": 3327,
+      "sha256": "44689132748c9006c5cfee6165a696e0f7360f02d4648e2e80a862ec3c0ed437"
+    },
+    {
+      "path": "reports/memory_budget.json",
+      "bytes": 16704,
+      "sha256": "44e627a9d6212d8d5c3f247a3937fc123e17ac7576c45dfa2e1d2aa41e47d512"
+    },
+    {
+      "path": "reports/resource_pressure.csv",
+      "bytes": 1886,
+      "sha256": "dedc57ebac3beb865761eae0c3034f957534f6296262d64bafceb9cebb951940"
+    },
+    {
+      "path": "reports/resource_pressure.json",
+      "bytes": 4958,
+      "sha256": "41de79389906a908fa655373c8a3f2082c489465b57e6cbd084378c6eab743b0"
+    },
+    {
+      "path": "reports/resources/RESOURCE_REPORT.md",
+      "bytes": 2775,
+      "sha256": "8b89c8449123233088f583aed672e0462c12b0dcbb266e922a91453039384598"
+    },
+    {
+      "path": "reports/resources/areas.csv",
+      "bytes": 28186,
+      "sha256": "7435785b3174d8d390879a9b3d58cbb93d39e0bed102f9b707325eb629b921dd"
+    },
+    {
+      "path": "reports/resources/areas.json",
+      "bytes": 48505,
+      "sha256": "e5d428b1da20a6434f0e0e3078c053a7c01f6bf2fe469bdbc2645132116702de"
+    },
+    {
+      "path": "reports/resources/assets.csv",
+      "bytes": 415645,
+      "sha256": "39cd2f9da1f8a602fc87a96788b5f2ba23cc103c95bc4db39912dd35aa978c19"
+    },
+    {
+      "path": "reports/resources/assets.json",
+      "bytes": 936063,
+      "sha256": "bd3ac7089557b4890d852c1f0af6b8679e32a2f28be13844185ab738d8ed3110"
+    },
+    {
+      "path": "reports/resources/errors.csv",
+      "bytes": 53,
+      "sha256": "179f69f0d7e8ad2a45c2042adbaba5f197a41984483ebf737da581f5afa219c7"
+    },
+    {
+      "path": "reports/resources/errors.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "reports/resources/load_groups.csv",
+      "bytes": 907558,
+      "sha256": "ba2fa3f444b2a28356018f7b70676f7fe17f9f14810fc23568e960d500a29fb6"
+    },
+    {
+      "path": "reports/resources/load_groups.json",
+      "bytes": 2091453,
+      "sha256": "15311cfe2caa5b252f38ad7ef8841a2dc470eb368f5a8ba47d0507c307f1f7cf"
+    },
+    {
+      "path": "reports/resources/resource_blocks.csv",
+      "bytes": 2454908,
+      "sha256": "cdc3b8a422d4bfa6db4337e9d99bd5f6ebbed38249304f83c4dbd589a4ad727e"
+    },
+    {
+      "path": "reports/resources/resource_blocks.json",
+      "bytes": 7613732,
+      "sha256": "18530a51aa0bacbcc6b2b675122491a256d47c2eefd1bc5701ebee166787acd0"
+    },
+    {
+      "path": "reports/resources/summary.json",
+      "bytes": 1929,
+      "sha256": "248080285b9e7e33dcdcbae4bae97a2f312434631eea000857b15287e81c9427"
+    },
+    {
+      "path": "reports/sources.csv",
+      "bytes": 898,
+      "sha256": "fd95a2daea3a976a7536752893d9efc03b7c99abc482bf788b0e3a43ef06d5fa"
+    },
+    {
+      "path": "reports/sources.json",
+      "bytes": 2188,
+      "sha256": "d24f2503e2ccca083622fb2cc10bd1192abb6f037b94508b6cd5f011f4bac5e5"
+    },
+    {
+      "path": "reports/streams/channels.csv",
+      "bytes": 5647,
+      "sha256": "bdc9990eddc826e6f04078b6f3f07aa207b3bdc7587acd0b450ebfd6622dcf16"
+    },
+    {
+      "path": "reports/streams/streams.csv",
+      "bytes": 3552,
+      "sha256": "79928275af413b8571da0c2f295c4a7619fec3b0179bb1c3ce84d5278cf72ad3"
+    },
+    {
+      "path": "reports/streams/streams.json",
+      "bytes": 53343,
+      "sha256": "4946e3cd6d4b6272ef227a951d02ec69987be2fbc2fdc4c91804bbc5f1b8c145"
+    },
+    {
+      "path": "reports/streams/summary.json",
+      "bytes": 405,
+      "sha256": "66120823a375b34d4de6ceecce547680666ac111441c5ce5eb6b8f9601a5794f"
+    },
+    {
+      "path": "reports/transitions/TRANSITION_REPORT.md",
+      "bytes": 1362,
+      "sha256": "4f7e945c9a2e712cd88510707ee5f1df66412d844aac21e3f4220d4ac6751ec8"
+    },
+    {
+      "path": "reports/transitions/coverage.json",
+      "bytes": 24691,
+      "sha256": "ff5857666fd3b767ea80182262d755caa29415e9e3043565d5c1101c8d4d6485"
+    },
+    {
+      "path": "reports/transitions/entries.csv",
+      "bytes": 29325,
+      "sha256": "2f2979299aabf6bf0e56241075922ea7c643fdcaa3a81e6ab79c646e540ae2f6"
+    },
+    {
+      "path": "reports/transitions/entries.json",
+      "bytes": 132509,
+      "sha256": "a3ce429b2cf818308720035a0978d2b8f5a90290b31ca5cd493f96e1dc2116e8"
+    },
+    {
+      "path": "reports/transitions/neighbors.csv",
+      "bytes": 988,
+      "sha256": "4f8ac4ab4b4975d967e552cc48a6a8757b9aa46295d39f6aefaa3d9bca97f404"
+    },
+    {
+      "path": "reports/transitions/neighbors.json",
+      "bytes": 3415,
+      "sha256": "0e3c6190c2aee6d595f4fc001255974b5ca557a38b3fc534f885fc65b2bad07b"
+    },
+    {
+      "path": "reports/transitions/summary.json",
+      "bytes": 1754,
+      "sha256": "937a5e7d102d9bf7a152228ffcd2c6584b42fb95685d0bb3ea337dfe7ddb1fa7"
+    }
+  ],
+  "limitations": [
+    "Binds metadata outputs to this checkout and input identities, not runtime/hardware behavior.",
+    "Originals, extracted bytes and reference source trees are intentionally not embedded.",
+    "No network upload or staging is performed."
+  ]
+}

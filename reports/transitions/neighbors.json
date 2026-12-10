@@ -1,0 +1,207 @@
+[
+  {
+    "area": "AREA00",
+    "complete": false,
+    "destination_candidates": [
+      "AREA01",
+      "AREA02",
+      "AREA06",
+      "AREA10",
+      "AREA18"
+    ],
+    "status": "berechnet"
+  },
+  {
+    "area": "AREA01",
+    "complete": false,
+    "destination_candidates": [
+      "AREA00",
+      "AREA02",
+      "AREA04",
+      "AREA09",
+      "AREA13"
+    ],
+    "status": "berechnet"
+  },
+  {
+    "area": "AREA02",
+    "complete": false,
+    "destination_candidates": [
+      "AREA00",
+      "AREA01",
+      "AREA04",
+      "AREA14"
+    ],
+    "status": "berechnet"
+  },
+  {
+    "area": "AREA03",
+    "complete": false,
+    "destination_candidates": [
+      "AREA05",
+      "AREA09",
+      "AREA19"
+    ],
+    "status": "berechnet"
+  },
+  {
+    "area": "AREA04",
+    "complete": false,
+    "destination_candidates": [
+      "AREA02",
+      "AREA05",
+      "AREA08",
+      "AREA09"
+    ],
+    "status": "berechnet"
+  },
+  {
+    "area": "AREA05",
+    "complete": false,
+    "destination_candidates": [
+      "AREA03",
+      "AREA04"
+    ],
+    "status": "berechnet"
+  },
+  {
+    "area": "AREA06",
+    "complete": false,
+    "destination_candidates": [
+      "AREA10"
+    ],
+    "status": "berechnet"
+  },
+  {
+    "area": "AREA07",
+    "complete": false,
+    "destination_candidates": [
+      "AREA00",
+      "AREA01",
+      "AREA02",
+      "AREA04",
+      "AREA09",
+      "AREA13"
+    ],
+    "status": "berechnet"
+  },
+  {
+    "area": "AREA08",
+    "complete": false,
+    "destination_candidates": [
+      "AREA04"
+    ],
+    "status": "berechnet"
+  },
+  {
+    "area": "AREA09",
+    "complete": false,
+    "destination_candidates": [
+      "AREA00",
+      "AREA01",
+      "AREA03",
+      "AREA04"
+    ],
+    "status": "berechnet"
+  },
+  {
+    "area": "AREA10",
+    "complete": false,
+    "destination_candidates": [
+      "AREA00",
+      "AREA18"
+    ],
+    "status": "berechnet"
+  },
+  {
+    "area": "AREA11",
+    "complete": false,
+    "destination_candidates": [
+      "AREA18"
+    ],
+    "status": "berechnet"
+  },
+  {
+    "area": "AREA12",
+    "complete": false,
+    "destination_candidates": [
+      "AREA02",
+      "AREA04",
+      "AREA05",
+      "AREA08",
+      "AREA09"
+    ],
+    "status": "berechnet"
+  },
+  {
+    "area": "AREA13",
+    "complete": false,
+    "destination_candidates": [
+      "AREA01"
+    ],
+    "status": "berechnet"
+  },
+  {
+    "area": "AREA14",
+    "complete": false,
+    "destination_candidates": [
+      "AREA00",
+      "AREA01",
+      "AREA02",
+      "AREA03",
+      "AREA04",
+      "AREA09",
+      "AREA10",
+      "AREA13",
+      "AREA16"
+    ],
+    "status": "berechnet"
+  },
+  {
+    "area": "AREA15",
+    "complete": false,
+    "destination_candidates": [],
+    "status": "unbekannt"
+  },
+  {
+    "area": "AREA16",
+    "complete": false,
+    "destination_candidates": [
+      "AREA11",
+      "AREA18"
+    ],
+    "status": "berechnet"
+  },
+  {
+    "area": "AREA17",
+    "complete": false,
+    "destination_candidates": [
+      "AREA18"
+    ],
+    "status": "berechnet"
+  },
+  {
+    "area": "AREA18",
+    "complete": false,
+    "destination_candidates": [
+      "AREA00",
+      "AREA01",
+      "AREA03",
+      "AREA10",
+      "AREA11",
+      "AREA16",
+      "AREA17"
+    ],
+    "status": "berechnet"
+  },
+  {
+    "area": "AREA19",
+    "complete": false,
+    "destination_candidates": [
+      "AREA01",
+      "AREA02",
+      "AREA03"
+    ],
+    "status": "berechnet"
+  }
+]

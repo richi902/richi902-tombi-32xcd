@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "scope": "19 independent loading areas, 134 sections expected for this disc; language index 0 only; SYSTEM and group0 excluded from section-only statistics",
+  "status": "static_resource_pressure_not_runtime",
+  "sources": [
+    {
+      "path": "reports/resources/load_groups.csv",
+      "sha256": "ba2fa3f444b2a28356018f7b70676f7fe17f9f14810fc23568e960d500a29fb6"
+    },
+    {
+      "path": "reports/resources/areas.csv",
+      "sha256": "7435785b3174d8d390879a9b3d58cbb93d39e0bed102f9b707325eb629b921dd"
+    }
+  ],
+  "metrics": [
+    {
+      "population": "section_only_language0",
+      "metric": "compressed_source_bytes",
+      "n": 134,
+      "mean": 287688.8805970149,
+      "median": 238946.5,
+      "maximum": 1018397,
+      "maximum_sections": [
+        {
+          "area": "AREA05",
+          "group": 1
+        },
+        {
+          "area": "AREA05",
+          "group": 3
+        }
+      ],
+      "evidence": "berechnet aus gemessenen Ladegruppen"
+    },
+    {
+      "population": "section_only_language0",
+      "metric": "expanded_source_bytes",
+      "n": 134,
+      "mean": 416114.552238806,
+      "median": 406232.0,
+      "maximum": 1218500,
+      "maximum_sections": [
+        {
+          "area": "AREA05",
+          "group": 1
+        },
+        {
+          "area": "AREA05",
+          "group": 3
+        }
+      ],
+      "evidence": "berechnet aus gemessenen Ladegruppen"
+    },
+    {
+      "population": "section_only_language0",
+      "metric": "resource_slice_bytes",
+      "n": 134,
+      "mean": 176590.25373134328,
+      "median": 101040.0,
+      "maximum": 743364,
+      "maximum_sections": [
+        {
+          "area": "AREA05",
+          "group": 1
+        },
+        {
+          "area": "AREA05",
+          "group": 3
+        }
+      ],
+      "evidence": "berechnet aus gemessenen Ladegruppen"
+    },
+    {
+      "population": "section_only_language0",
+      "metric": "vram_upload_bytes",
+      "n": 134,
+      "mean": 239524.2985074627,
+      "median": 212992.0,
+      "maximum": 638976,
+      "maximum_sections": [
+        {
+          "area": "AREA09",
+          "group": 2
+        }
+      ],
+      "evidence": "berechnet aus gemessenen Ladegruppen"
+    },
+    {
+      "population": "section_only_language0",
+      "metric": "polygons",
+      "n": 134,
+      "mean": 1252.2761194029852,
+      "median": 305.0,
+      "maximum": 6910,
+      "maximum_sections": [
+        {
+          "area": "AREA06",
+          "group": 1
+        }
+      ],
+      "evidence": "berechnet aus gemessenen Ladegruppen"
+    },
+    {
+      "population": "section_only_language0",
+      "metric": "vertex_corners",
+      "n": 134,
+      "mean": 4756.223880597015,
+      "median": 1116.0,
+      "maximum": 25046,
+      "maximum_sections": [
+        {
+          "area": "AREA06",
+          "group": 1
+        }
+      ],
+      "evidence": "berechnet aus gemessenen Ladegruppen"
+    },
+    {
+      "population": "section_only_language0",
+      "metric": "unique_coordinates_per_wmd_block_sum",
+      "n": 134,
+      "mean": 1255.089552238806,
+      "median": 244.5,
+      "maximum": 6112,
+      "maximum_sections": [
+        {
+          "area": "AREA09",
+          "group": 1
+        }
+      ],
+      "evidence": "berechnet aus gemessenen Ladegruppen"
+    },
+    {
+      "population": "section_only_language0",
+      "metric": "geometry_bytes",
+      "n": 134,
+      "mean": 60957.880597014926,
+      "median": 13834.0,
+      "maximum": 327132,
+      "maximum_sections": [
+        {
+          "area": "AREA06",
+          "group": 1
+        }
+      ],
+      "evidence": "berechnet aus gemessenen Ladegruppen"
+    },
+    {
+      "population": "base_plus_section_language0",
+      "metric": "base_plus_section_slice_bytes",
+      "n": 134,
+      "mean": 626818.5223880596,
+      "median": 632790.0,
+      "maximum": 1065088,
+      "maximum_sections": [
+        {
+          "area": "AREA00",
+          "group": 1
+        },
+        {
+          "area": "AREA00",
+          "group": 2
+        },
+        {
+          "area": "AREA00",
+          "group": 3
+        }
+      ],
+      "evidence": "berechnet aus gemessenen Ladegruppen"
+    },
+    {
+      "population": "base_plus_section_language0",
+      "metric": "base_plus_section_vram_upload_bytes",
+      "n": 134,
+      "mean": 428796.17910447763,
+      "median": 491520.0,
+      "maximum": 688128,
+      "maximum_sections": [
+        {
+          "area": "AREA09",
+          "group": 2
+        }
+      ],
+      "evidence": "berechnet aus gemessenen Ladegruppen"
+    }
+  ],
+  "limitations": [
+    "All section rows weighted equally, not by player time or frames.",
+    "Resource slices may repeat referenced data; no liveness or simultaneous peak is inferred.",
+    "Vertex corners differ from unique coordinate triples per WMD block; sums across blocks are not global deduplication.",
+    "Base-plus-section is additive source evidence, not proof all buffers remain live."
+  ]
+}

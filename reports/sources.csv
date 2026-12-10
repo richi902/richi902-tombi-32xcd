@@ -1,0 +1,4 @@
+name,url,status,commit,commit_date,tracked_files,c_files,submodules,license_note,dirty,limitation
+Tombi-Decomp,https://github.com/afsenovilla/Tombi-Decomp,gemessen,354570dd193441a81a77d1f9b83fe32743942b02,2026-12-10T15:39:30Z,12703,11671,0,MIT; third-party notices apply,True,Source inventory only; no independent matching build or full-game playthrough
+psx_tomba,https://github.com/hansbonini/psx_tomba,gemessen,a95a0de582e6fa2410ada43e1b6218f7b5870d12,2026-11-23T16:56:49-03:00,794,290,6,README claims MIT; no tracked LICENSE/COPYING found,False,Source inventory only; no independent matching build or full-game playthrough
+TombaRecomp,https://github.com/mstan/TombaRecomp,gemessen,f9b9ba25271726b8e4de8d6a9f04e5b334568f53,2026-12-09T11:28:26-08:00,440,42,2,PolyForm Noncommercial 1.0.0; submodules separate,False,Source inventory only; no independent matching build or full-game playthrough
