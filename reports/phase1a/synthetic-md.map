@@ -1,0 +1,62 @@
+
+Merging object attributes
+
+
+Discarded input sections
+
+ .comment       0x00000000       0x13 /Volumes/Privat/Projects/tombi-32xcd/build/phase1a/synthetic/md_main.c.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+rom              0x00880000         0x00400000         xr
+ram              0x00ff0000         0x0000f000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /Volumes/Privat/Projects/tombi-32xcd/build/phase1a/synthetic/md_start.s.o
+LOAD /Volumes/Privat/Projects/tombi-32xcd/build/phase1a/synthetic/font.s.o
+LOAD /Volumes/Privat/Projects/tombi-32xcd/build/phase1a/synthetic/md_main.c.o
+LOAD /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a
+
+.text           0x008803f0      0xa1c
+ *(.text.keepboot)
+ .text.keepboot
+                0x008803f0      0x55c /Volumes/Privat/Projects/tombi-32xcd/build/phase1a/synthetic/md_start.s.o
+ *(.text .text.*)
+ .text          0x0088094c        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1a/synthetic/md_start.s.o
+ .text          0x0088094c      0x4c0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1a/synthetic/font.s.o
+                0x0088094c                font_data
+ .text          0x00880e0c        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1a/synthetic/md_main.c.o
+ *(.rodata .rodata.*)
+                0x00880e0c                        . = ALIGN (0x2)
+                0x00880e0c                        __text_end = .
+
+.data           0x00ff0000      0x144 load address 0x00880e0c
+                0x00ff0000                        __data_start = .
+ *(.data .data.*)
+ .data          0x00ff0000       0x78 /Volumes/Privat/Projects/tombi-32xcd/build/phase1a/synthetic/md_start.s.o
+                0x00ff0000                read_joypad
+ .data          0x00ff0078        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1a/synthetic/font.s.o
+ .data          0x00ff0078       0xcc /Volumes/Privat/Projects/tombi-32xcd/build/phase1a/synthetic/md_main.c.o
+                0x00ff0078                main
+                0x00ff0144                        . = ALIGN (0x2)
+                0x00ff0144                        __data_end = .
+                0x00000144                        __data_size = SIZEOF (.data)
+
+.bss            0x00ff0144        0x6 load address 0x00880f50
+ *(.bss .bss.*)
+ .bss           0x00ff0144        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1a/synthetic/md_start.s.o
+ .bss           0x00ff0144        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1a/synthetic/font.s.o
+ .bss           0x00ff0144        0x6 /Volumes/Privat/Projects/tombi-32xcd/build/phase1a/synthetic/md_main.c.o
+ *(COMMON)
+                0x00ff014a                        . = ALIGN (0x2)
+                0x00ff014a                        __bss_end = .
+                0x00000001                        ASSERT ((__bss_end < 0xffff00), MD stack guard collision)
+
+/DISCARD/
+ *(.comment)
+ *(.eh_frame*)
+ *(.note*)
+OUTPUT(/Volumes/Privat/Projects/tombi-32xcd/build/phase1a/synthetic/md.elf elf32-m68k)

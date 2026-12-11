@@ -46,4 +46,9 @@
 .DS_Store
 __pycache__/
 *.py[cod]
+*.32x
+*.elf
+*.o
+*.ppm
+*.sdram
 .venv/

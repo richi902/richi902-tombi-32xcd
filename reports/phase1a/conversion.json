@@ -1,0 +1,147 @@
+{
+  "protected": true,
+  "identity": "SCES-01330 Rev.0",
+  "scenes": [
+    {
+      "name": "SYNTHETIC",
+      "triangles": 1000,
+      "provenance": "Original project-generated grid, checker/ring and RGB ramp; synthetic asset contents dedicated under CC0-1.0."
+    },
+    {
+      "name": "AREA00 G1",
+      "source_polygons": 3721,
+      "selected_polygons": 250,
+      "triangles": 461,
+      "excluded_polygons": 3471,
+      "unplaced_model_bank": false,
+      "textures": 10,
+      "texture_4bpp": 10,
+      "texture_8bpp": 0,
+      "texture_bytes": 5248,
+      "missing_vram_word_samples": 0,
+      "flat_material_fallback_polygons": 0,
+      "sources": [
+        {
+          "source": "AREA00/D001.GAM",
+          "offset": 0,
+          "sha256": "d4a64669a4b52ce24cc9c52e4c250ca7203c4da862aabb234e5f22dd5430cc01"
+        }
+      ],
+      "omitted": [
+        "Actor placement, animation, original camera, events, audio, semitransparency and texture windows",
+        "Original sprites are not converted; final texture is a synthetic transparent diagnostic marker",
+        "Unselected geometry; per-corner lighting collapsed; textures resampled to 32x32 RGB332",
+        "Collision WHM unchanged on disk and not loaded by renderer"
+      ]
+    },
+    {
+      "name": "AREA06 G1",
+      "source_polygons": 6910,
+      "selected_polygons": 250,
+      "triangles": 399,
+      "excluded_polygons": 6660,
+      "unplaced_model_bank": false,
+      "textures": 7,
+      "texture_4bpp": 7,
+      "texture_8bpp": 0,
+      "texture_bytes": 3712,
+      "missing_vram_word_samples": 0,
+      "flat_material_fallback_polygons": 0,
+      "sources": [
+        {
+          "source": "AREA06/D004.000",
+          "offset": 0,
+          "sha256": "04d3bc85ba73e9ca5c2e50e70bfc814992eddcd513fea4a7114e9363eb57334e"
+        }
+      ],
+      "omitted": [
+        "Actor placement, animation, original camera, events, audio, semitransparency and texture windows",
+        "Original sprites are not converted; final texture is a synthetic transparent diagnostic marker",
+        "Unselected geometry; per-corner lighting collapsed; textures resampled to 32x32 RGB332",
+        "Collision WHM unchanged on disk and not loaded by renderer"
+      ]
+    },
+    {
+      "name": "AREA09 G1",
+      "source_polygons": 4124,
+      "selected_polygons": 250,
+      "triangles": 470,
+      "excluded_polygons": 3874,
+      "unplaced_model_bank": false,
+      "textures": 6,
+      "texture_4bpp": 6,
+      "texture_8bpp": 0,
+      "texture_bytes": 3200,
+      "missing_vram_word_samples": 0,
+      "flat_material_fallback_polygons": 0,
+      "sources": [
+        {
+          "source": "AREA09/D004.GAM",
+          "offset": 27908,
+          "sha256": "381a37a8ab81c5987a3a7ef3c84f8b8509dadc2a923f02b4c0ac9efa0e1f77bc"
+        }
+      ],
+      "omitted": [
+        "Actor placement, animation, original camera, events, audio, semitransparency and texture windows",
+        "Original sprites are not converted; final texture is a synthetic transparent diagnostic marker",
+        "Unselected geometry; per-corner lighting collapsed; textures resampled to 32x32 RGB332",
+        "Collision WHM unchanged on disk and not loaded by renderer"
+      ]
+    },
+    {
+      "name": "AREA03 G5",
+      "source_polygons": 5062,
+      "selected_polygons": 250,
+      "triangles": 475,
+      "excluded_polygons": 4812,
+      "unplaced_model_bank": false,
+      "textures": 5,
+      "texture_4bpp": 5,
+      "texture_8bpp": 0,
+      "texture_bytes": 2688,
+      "missing_vram_word_samples": 0,
+      "flat_material_fallback_polygons": 0,
+      "sources": [
+        {
+          "source": "AREA03/D404.GAM",
+          "offset": 0,
+          "sha256": "b788182638978e720696ea263a81b815b27f952295ff08bf119bb50a43db945b"
+        }
+      ],
+      "omitted": [
+        "Actor placement, animation, original camera, events, audio, semitransparency and texture windows",
+        "Original sprites are not converted; final texture is a synthetic transparent diagnostic marker",
+        "Unselected geometry; per-corner lighting collapsed; textures resampled to 32x32 RGB332",
+        "Collision WHM unchanged on disk and not loaded by renderer"
+      ]
+    },
+    {
+      "name": "AREA09 G2",
+      "source_polygons": 13,
+      "selected_polygons": 13,
+      "triangles": 23,
+      "excluded_polygons": 0,
+      "unplaced_model_bank": true,
+      "textures": 2,
+      "texture_4bpp": 2,
+      "texture_8bpp": 0,
+      "texture_bytes": 1152,
+      "missing_vram_word_samples": 0,
+      "flat_material_fallback_polygons": 0,
+      "sources": [
+        {
+          "source": "AREA09/D106.GAM",
+          "offset": 2004,
+          "sha256": "61a861666f84aeac5fcdc714bc213b0117253e91f07baa2b23f8691e6cee8a41"
+        }
+      ],
+      "omitted": [
+        "Actor placement, animation, original camera, events, audio, semitransparency and texture windows",
+        "Original sprites are not converted; final texture is a synthetic transparent diagnostic marker",
+        "Unselected geometry; per-corner lighting collapsed; textures resampled to 32x32 RGB332",
+        "Collision WHM unchanged on disk and not loaded by renderer"
+      ]
+    }
+  ],
+  "assets_sha256": "a872f5a6a03899f4f6274565bcbf5a92793175e9b189c7ef7592a4dd75e5c8c4"
+}

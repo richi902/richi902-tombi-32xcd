@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-11",
+  "hardware_tested": false,
+  "hardware_fps": null,
+  "hardware_frame_times": null,
+  "hardware_bus_wait": null,
+  "automated_tests": 96,
+  "result": "PASS",
+  "sanitizers": [
+    "AddressSanitizer",
+    "UndefinedBehaviorSanitizer"
+  ],
+  "private_original_host_cases": 24,
+  "pixel_equal": [
+    "ROM vs SDRAM",
+    "single vs split rows",
+    "single vs split transform with deterministic depth ties"
+  ],
+  "reload_tests": {
+    "host_cache_cycles": 2000,
+    "target_boot_cycles": 200,
+    "target_boot_evidence": "PicoDrive only"
+  },
+  "emulator": {
+    "core": "PicoDrive",
+    "commit": "1890c2932234c9d30f4cd3851d02228baae8f09e",
+    "evidence": "EMULATOR ONLY",
+    "observed": [
+      "synthetic native HUD",
+      "secondary SH2 ready",
+      "two dual modes selectable",
+      "SDRAM source selectable",
+      "AREA00 G1 private native sample",
+      "reset returned to HUD",
+      "automatic cases through case 23"
+    ],
+    "limitations": [
+      "FRT is not emulated in this core; FRT zero is not a hardware result",
+      "Full 1440-case sequence and final result pagination not run end-to-end",
+      "Emulator evidence is not EverDrive boot qualification"
+    ]
+  },
+  "log_sha256": {
+    "all-tests.log": "cf741f54dcc87af0b26dfc676117ce99c5d81f79ef6ff1a3ce030173d7a31a75",
+    "original-host-tests.log": "4c3ca8199f00595a4b722d855e7ee5c7f4567d95518a568209039b4fba546f4d"
+  },
+  "boot_security": {
+    "byte_identical_upstream_initialization_block": true,
+    "rom_start": 1008,
+    "bytes": 1040,
+    "sha256": "1560453ebb511bfbec67be147c0c067f926c4012659bf8bf65d9478ae2ac7103"
+  },
+  "final_rom_sha256": {
+    "synthetic": "332946d48d6167ce2999442630bfcd57f6347357e1204e64e6f200296585ffcf",
+    "original-private": "5b5d975858421dfaff913b4cad2f6194a00dc753aaee7b7872a6138be77fcc2d"
+  }
+}

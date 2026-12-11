@@ -61,3 +61,12 @@ phase0b-static:
 	$(MAKE) phase0b-geometry
 	$(MAKE) phase0b-streaming
 	$(MAKE) phase0b-viewer
+
+# Native rendering prototype. SH_PREFIX and MD_PREFIX may be absolute tool prefixes.
+.PHONY: phase1a phase1a-original phase1a-test
+phase1a:
+	$(PYTHON) tools/build_phase1a.py
+phase1a-original:
+	$(PYTHON) tools/build_phase1a.py --original --disc "$(EXTRACT)"
+phase1a-test:
+	$(PYTHON) -m unittest discover -s tests -p test_phase1a.py -v

@@ -30,4 +30,10 @@ Vorher `.gitignore` anlegen bzw. prüfen. Für den primären Checkout ein case-s
 
 ## Eigene Werkzeuge und Berichte
 
-Die Dateien in `tools/` wurden für diese Analyse neu implementiert. Formatkenntnisse und Funktionsbedeutungen sind den verlinkten Referenzen zugeschrieben; kein Upstream-Renderer und keine Spielassets wurden in den Projektbaum übernommen. Für die neu erstellten Projektdateien wurde ohne Vorgabe des Repository-Inhabers keine öffentliche Lizenz gewählt. Die Lizenzübersicht ersetzt daher keine spätere Veröffentlichungslizenz. Lokale Referenzklone behalten ihre eigenen Lizenzdateien und bleiben ignoriert.
+Die eigenen Analysewerkzeuge wurden neu implementiert. Formatkenntnisse und Funktionsbedeutungen sind den verlinkten Referenzen zugeschrieben; keine Spielassets wurden in den versionierbaren Projektbaum übernommen. Für die eigenen Projektquellen besteht weiterhin keine pauschale öffentliche Lizenzwahl.
+
+Phase 1A übernimmt Startup, Controller-Assembler und Font aus [Marsdev, Commit 3318d3f](https://github.com/andwn/marsdev/tree/3318d3f39823154b24ce48bfa5d8fe6e3f6cde3f/examples/32x-skeleton), mit projektbezogenen Änderungen. MIT-Text und Copyright bleiben unter `src/boot/LICENSE.marsdev` erhalten; der Startup nennt Chilly Willy als Autor. Der Standard-32X-Initialisierungs-/Interoperabilitätsblock ist unverändert. Kein Upstream-Software-Renderer wurde übernommen. Der optionale PicoDrive-Klon bleibt vollständig unter `reference/`; seine GPL-Quellen werden nicht mit dem Ziel-ROM gelinkt.
+
+Die neu erzeugten **synthetischen Assetinhalte** (Gittergeometrie, Farbverlauf, Checker-/Ringtextur in `tools/phase1a_assets.py::synthetic`) werden entsprechend dem Auftrag frei veröffentlichbar unter [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) bereitgestellt. Diese Freigabe betrifft ausschließlich diese künstlichen Inhalte. Sie umfasst keine Tombi-Ressourcen, keine Original-ROM und keine abgeleiteten privaten Bilder oder Modelle. Die synthetische Diagnose-ROM enthält zusätzlich den gesondert lizenzierten Bootcode.
+
+Lokale Referenzklone behalten ihre eigenen Lizenzdateien und bleiben ignoriert. Diese Übersicht ersetzt keine pauschale Wiederveröffentlichungsfreigabe für fremde Programme oder Originalspielbestandteile.

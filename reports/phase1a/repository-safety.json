@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "tracked_files": 134,
+  "git_eligible_files": 173,
+  "reachable_objects": 208,
+  "required_ignores_verified": [
+    "original/TOMBI.BIN",
+    "original/TOMBI.CUE",
+    "generated/disc/EXE/MAIN0.EXE",
+    "reference/Tombi-Decomp/README.md"
+  ],
+  "violations": [],
+  "limitations": [
+    "Checks file paths/extensions and NUL prefix; not a legal provenance classifier.",
+    "Git history check covers refs reachable with --all; no remote contents inspected.",
+    "No staging, commits or network uploads performed."
+  ]
+}

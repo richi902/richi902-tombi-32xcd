@@ -2,7 +2,7 @@
 
 ## Voraussetzungen
 
-Python **3.10 oder neuer**, Git und optional Make. Die lokalen Werkzeuge verwenden nur die Python-Standardbibliothek und benötigen weder Intel-Emulation noch SDK oder Paketinstallation. Entwickelt und ausgeführt unter macOS ARM64. Noch kein Sega-Spielbuild vorhanden; `src/` enthält bewusst keinen Renderer und keine portierte Spiellogik.
+Python **3.10 oder neuer**, Git und optional Make. Die Phase-0-/0B-Analysewerkzeuge verwenden nur die Python-Standardbibliothek. Entwickelt unter macOS ARM64. Der ergänzte native Phase-1A-Build benötigt SH2-/m68k-Compiler; Anleitung und Diagnose-ROMs: [BUILD_PHASE_1A](BUILD_PHASE_1A.md). Keine vollständige Spiellogik.
 
 Vor Verarbeitung von Daten muss gelten:
 
@@ -64,6 +64,6 @@ python3 tools/write_provenance.py
 
 Die Prüfungen verwenden synthetische Bytes ohne Originalassets. Sie prüfen ISO/BIN/CUE, Trackoffsets, Form-2-Erkennung, Pfadsicherheit, beschädigte Eingaben, GAM-Rückreferenzen, Ressourcenvarianten und die getrennten Speicherpools. Die vollständige lokale Disc wird zusätzlich durch die Analyseprogramme verarbeitet. [VALIDATION.md](../reports/VALIDATION.md) hält tatsächliche Ergebnisse und Grenzen fest.
 
-## Späterer Build
+## Nativer Phase-1A-Build
 
-Ein SH2-/m68k-SDK, Emulator und Hardwareprofil sind noch nicht festgelegt. Erst nach Phase-0-Auswertung: Compiler-Versionen fixieren, beide CPU-ELFs und Linkermaps erzeugen, ROM-Größe maschinell auf ≤4 MiB prüfen und PAL-Boot-/Transferbenchmarks ausführen. Für native Referenzbilder den **eigenen Rev.-0-Build** des Primärprojekts verwenden. Dieser wurde hier nicht nachgebaut; ein generischer Rev.-1-Port ist kein Ersatz.
+`make phase1a` erzeugt synthetische Diagnose-ROMs, `make phase1a-original` private Rev.-0-Ausschnitte. Der Build erzeugt SH2-/68000-ELFs, Linkermaps, Speicherwerte und SHA-256-Prüfsummen und begrenzt das ROM auf 4 MiB. Details in [BUILD_PHASE_1A](BUILD_PHASE_1A.md). Die Phase-0B-Berichte halten separat den damaligen byteidentischen Original-Referenzbuild fest; der Zielrenderer ist eine neue Implementierung.

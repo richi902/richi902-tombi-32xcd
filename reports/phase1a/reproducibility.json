@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "two_builds_identical": true,
+  "hashes": {
+    "synthetic": {
+      "tombi-phase1a.32x": "332946d48d6167ce2999442630bfcd57f6347357e1204e64e6f200296585ffcf",
+      "diagnostic.elf": "a960b59340cc2bc8bd4674cc1be6b245baa81efd96dda83484ccf65295572d43",
+      "md.elf": "405a5e82cc04b3a78c764006d2a1a7eb6f28956a9ab9cb4c55bb8240c24beca5",
+      "sh2.map": "b61a02ffaf4d640d0bddeebfc11f26eb9fd039354acb3da74732a2fe717b899f",
+      "md.map": "411dd0746d0e3e6c8a021de5f9b536ebe9637e4ed691f67aa1c7e22786c9fae9",
+      "assets.c": "889b2e65ceef0c6f65d4e9437379ffe0ad39bdc1cd11dbba8b41610370fc9c08"
+    },
+    "original-private": {
+      "tombi-phase1a.32x": "5b5d975858421dfaff913b4cad2f6194a00dc753aaee7b7872a6138be77fcc2d",
+      "diagnostic.elf": "cabd90265c02734319dbb588ac0f03cc5490369c0887a0d121ef705d487ca37f",
+      "md.elf": "405a5e82cc04b3a78c764006d2a1a7eb6f28956a9ab9cb4c55bb8240c24beca5",
+      "sh2.map": "3031a67110f2895442e88610048bc8e8d7c09ac6313382070e6ae9a088d65499",
+      "md.map": "573fa011461926ad35da4b36262bab8157b8467f049d7d243caf8ccfadaba500",
+      "assets.c": "a872f5a6a03899f4f6274565bcbf5a92793175e9b189c7ef7592a4dd75e5c8c4"
+    }
+  }
+}

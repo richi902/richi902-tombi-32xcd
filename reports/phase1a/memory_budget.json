@@ -1,0 +1,87 @@
+{
+  "evidence": "actual target linker sizes plus fixed reservations; not runtime stack peaks",
+  "rows": [
+    {
+      "pool": "sh2_sdram",
+      "allocation": "code_vectors_initialized_data",
+      "bytes": 20000
+    },
+    {
+      "pool": "sh2_sdram",
+      "allocation": "draw_triangles_2048",
+      "bytes": 98304
+    },
+    {
+      "pool": "sh2_sdram",
+      "allocation": "texture_cache",
+      "bytes": 32768
+    },
+    {
+      "pool": "sh2_sdram",
+      "allocation": "benchmark_results_1440",
+      "bytes": 63360
+    },
+    {
+      "pool": "sh2_sdram",
+      "allocation": "other_bss_and_alignment",
+      "bytes": 1792
+    },
+    {
+      "pool": "sh2_sdram",
+      "allocation": "master_stack_with_guard",
+      "bytes": 16384
+    },
+    {
+      "pool": "sh2_sdram",
+      "allocation": "slave_stack_with_guard",
+      "bytes": 16384
+    },
+    {
+      "pool": "sh2_sdram",
+      "allocation": "unassigned",
+      "bytes": 13152
+    },
+    {
+      "pool": "framebuffer_A",
+      "allocation": "line_table_and_pixels",
+      "bytes": 72192
+    },
+    {
+      "pool": "framebuffer_A",
+      "allocation": "unused",
+      "bytes": 58880
+    },
+    {
+      "pool": "framebuffer_B",
+      "allocation": "line_table_and_pixels",
+      "bytes": 72192
+    },
+    {
+      "pool": "framebuffer_B",
+      "allocation": "unused",
+      "bytes": 58880
+    },
+    {
+      "pool": "md_work_ram",
+      "allocation": "data_bss",
+      "bytes": 330
+    },
+    {
+      "pool": "md_work_ram",
+      "allocation": "stack_reserve",
+      "bytes": 4096
+    },
+    {
+      "pool": "cartridge_rom",
+      "allocation": "synthetic",
+      "bytes": 57344
+    },
+    {
+      "pool": "cartridge_rom",
+      "allocation": "original_private",
+      "bytes": 131072
+    }
+  ],
+  "sh2_capacity": 262144,
+  "sdram_total_reserved": 248992
+}

@@ -1,5 +1,7 @@
 # Speicherbudgets
 
+**Phase-1A-Ergänzung:** tatsächliche native Linkerbelegung und feste Reservierungen stehen in [PHASE_1A_MEMORY](PHASE_1A_MEMORY.md) und [phase1a/memory_budget.json](../reports/phase1a/memory_budget.json). Die folgenden Phase-0-Modelle bleiben historische Architekturentwürfe und sind keine Belegung des jetzt gebauten Diagnose-ROMs.
+
 ## Aktualisierung durch Phase 0B
 
 Stand: 10.12.2026. Die untenstehenden Phase-0-Allokationen bleiben als Vergleichsrahmen erhalten. Neu sind **tatsächlich serialisierte und verlustfrei rückgewandelte Geometriegrößen** und **simulierte gleichzeitige Sichtzellen-Arbeitssets**. Das ist weiterhin kein gemessener Ziel-RAM-Peak. [Phase-0B-Bericht](../reports/PHASE_0B_REPORT.md), [Geometrie-Metadaten](../reports/geometry/summary.json), [vollständige Poolvarianten](../reports/streaming/pool_scenarios.json).

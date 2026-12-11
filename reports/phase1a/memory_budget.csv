@@ -1,0 +1,17 @@
+pool,allocation,bytes
+sh2_sdram,code_vectors_initialized_data,20000
+sh2_sdram,draw_triangles_2048,98304
+sh2_sdram,texture_cache,32768
+sh2_sdram,benchmark_results_1440,63360
+sh2_sdram,other_bss_and_alignment,1792
+sh2_sdram,master_stack_with_guard,16384
+sh2_sdram,slave_stack_with_guard,16384
+sh2_sdram,unassigned,13152
+framebuffer_A,line_table_and_pixels,72192
+framebuffer_A,unused,58880
+framebuffer_B,line_table_and_pixels,72192
+framebuffer_B,unused,58880
+md_work_ram,data_bss,330
+md_work_ram,stack_reserve,4096
+cartridge_rom,synthetic,57344
+cartridge_rom,original_private,131072

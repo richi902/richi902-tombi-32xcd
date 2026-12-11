@@ -1,6 +1,8 @@
 # Tombi! PAL → Sega 32X + Mega-CD
 
-Technische Phase-0-/0B-Analyse der lokal bereitgestellten **SCES-01330 Rev. 0**. Noch keine Spielportierung und keine freigegebene Vollportierung.
+Technische Analyse und nativer Phase-1A-Rendering-Prototyp der lokal bereitgestellten **SCES-01330 Rev. 0**. Keine vollständige Spiellogik oder Vollportierung.
+
+**Phase 1A:** nativer SH2-Renderer, austauschbare ROM-/SDRAM-Ressourcen, fünf private Originalausschnitte und synthetische Testdaten, vier Grafikprofile, drei CPU-Modi und interaktive Hardwarediagnose. ROMs und echte CPU-Linkermaps lassen sich lokal erzeugen. **Hardwarequalifikation und 20/25-FPS-Nachweis stehen aus.** [Ergebnisbericht](reports/PHASE_1A_REPORT.md) · [Build](docs/BUILD_PHASE_1A.md) · [Hardwaretest](docs/HARDWARE_TEST_PHASE_1A.md) · [Renderer](docs/RENDERER_ARCHITECTURE.md) · [Backends](docs/RESOURCE_BACKEND.md) · [Controller](docs/CONTROLLER_MAPPING.md).
 
 [Phase-0B-Bericht](reports/PHASE_0B_REPORT.md) · [Phase-0-Bericht](reports/PHASE_0_REPORT.md) · [Analyseanleitung](docs/BUILD_AND_ANALYSIS.md) · [Speicherbudget](docs/MEMORY_BUDGET.md) · [Quellen und Lizenzen](docs/LICENSES_AND_SOURCES.md)
 
@@ -59,7 +61,7 @@ Extraktion verweigert das Überschreiben bereits vorhandener Ressourcendateien. 
 - `tools/`, `tests/`: reproduzierbare Standardbibliothek-Werkzeuge und synthetische Tests.
 - `reports/`: vollständige Dateiliste, Gebietstabellen, Ressourcenabhängigkeiten, Audio-/Stream-/Übergangsmetadaten, Budgets und Prüfprotokolle als Markdown, CSV und JSON.
 - `config/`: versionsgebundene Identitätszuordnung mit Quellen.
-- `src/`: reservierter Platz für spätere freigegebene Zielimplementierung.
+- `src/native/`: Renderer, Ressourcenverwaltung und SH2-Diagnose; `src/boot/`: Startup, Linker und 68000-Dienst.
 - `original/`, `generated/`, `reference/`: ignorierte lokale Eingaben, Extraktionen und Quellreferenzen.
 
 Leere CSV-Felder/JSON `null` stehen für unbekannte Größen. Berichte unterscheiden **gemessen**, **berechnet**, **simuliert**, **geschätzt** und **unbekannt**. Erfolgreiches Parsen und bytegleiches MIPS-Linken sind kein Nachweis für 25 FPS oder vollständige Spielbarkeit. Native Referenzausführung, vollständige Ressourcen-Liveness und Zielhardwareprüfung bleiben offen.
