@@ -217,7 +217,12 @@ InitVDPRegs:
 read_joypad:
 		PAUSE_Z80
 		lea		IO_DATA1,a0
+		#ifdef TOMBI_NORMAL_INT
+		move.l	4(sp),d0
+		andi.l	#255,d0
+#else
 		move.b	5(sp),d0
+#endif
 		beq.s	1f
 		lea		IO_DATA2,a0
 	1:

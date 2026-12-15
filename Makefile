@@ -76,3 +76,9 @@ phase1b:
 	$(PYTHON) tools/build_phase1b.py
 phase1b-test:
 	$(PYTHON) -m unittest discover -s tests -p test_phase1b.py -v
+
+.PHONY: phase1b2 phase1b2-test
+phase1b2:
+	$(PYTHON) tools/build_phase1b2.py
+phase1b2-test:
+	$(PYTHON) -m unittest discover -s tests -p test_phase1b2.py -v

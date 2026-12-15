@@ -49,7 +49,7 @@ def finalize(data, syms):
 
 
 def main():
-    ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--original',action='store_true');ap.add_argument('--disc',default='generated/disc');ap.add_argument('--out',type=Path);a=ap.parse_args()
+    ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--normal-int',action='store_true');ap.add_argument('--original',action='store_true');ap.add_argument('--disc',default='generated/disc');ap.add_argument('--out',type=Path);a=ap.parse_args()
     out=(a.out or ROOT/'build/phase1a'/('original-private' if a.original else 'synthetic')).resolve()
     if not any(out.is_relative_to(ROOT/p) for p in ('build','generated','private')):ap.error('build output must remain in ignored local paths')
     out.mkdir(parents=True,exist_ok=True)
@@ -60,14 +60,15 @@ def main():
     if a.original:assets+=['--disc',Path(a.disc).resolve()]
     run(assets,ROOT)
     common=['-O2','-g0','-ffreestanding','-fno-builtin','-fno-common','-fno-stack-protector','-fno-unwind-tables','-fno-asynchronous-unwind-tables','-Wall','-Wextra','-Werror']
+    mdabi=['-DTOMBI_NORMAL_INT'] if a.normal_int else ['-mshort']
     mdobjects=[]
     for file in ('md_start.s','font.s','md_main.c'):
         src=ROOT/'src/boot'/file;obj=out/(file+'.o');mdobjects.append(obj)
-        args=[mdcc,'-m68000','-mshort',*common,'-I'+str(ROOT/'src/boot')]
+        args=[mdcc,'-m68000',*mdabi,*common,'-I'+str(ROOT/'src/boot')]
         if file.endswith('.s'):args+=['-x','assembler-with-cpp','-Wa,--register-prefix-optional']
         run([*args,'-c',src,'-o',obj],out)
     mdelf=out/'md.elf'
-    run([mdcc,'-m68000','-mshort','-nostdlib','-T',ROOT/'src/boot/md.ld','-Wl,-Map='+str(out/'md.map'),*mdobjects,'-lgcc','-o',mdelf],out)
+    run([mdcc,'-m68000',*mdabi,'-nostdlib','-T',ROOT/'src/boot/md.ld','-Wl,-Map='+str(out/'md.map'),*mdobjects,'-lgcc','-o',mdelf],out)
     run([mdobj,'-O','binary',mdelf,'md_start.bin'],out)
     shobjects=[out/'mars_start.o']
     run([shas,'--big','--isa=sh2',ROOT/'src/boot/mars_start.s','-o',shobjects[0]],out)
@@ -84,7 +85,7 @@ def main():
     report=dict(protected=a.original,hardware_verified=False,rom_bytes=len(data),sha256=checksums,
         sh2=dict(code_data_bytes=syms['_sdata'],bss_bytes=syms['__end']-syms['__bss_start'],
                  total_sdram_before_stacks=syms['__end']-0x6000000,stack_reserved=32768,limit_before_guards=229376),
-        md=dict(data_bytes=mdsyms['__data_size'],end=mdsyms['__bss_end']),
+        md=dict(int_bits=32 if a.normal_int else 16,data_bytes=mdsyms['__data_size'],end=mdsyms['__bss_end']),
         compilers={p:subprocess.check_output([p,'--version'],text=True).splitlines()[0] for p in (shcc,mdcc)})
     (out/'build.json').write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report,indent=2))
 if __name__=='__main__':main()

@@ -22,3 +22,12 @@ von 216.224 auf 155.024 Byte (61.200 Byte). Stacks bleiben unverändert reservie
 bis Hardwarepeaks vorliegen. Neue Peaks sind Laufzeitwerte und derzeit unbekannt.
 Mega-CD-/Main68k-Integrationsbudget mit Staging, Submodul, Arena und Stack fehlt
 noch; separate Bibliotheksarchive sind keine Laufzeitreservierung.
+
+## Phase 1B.2 normal-int-BASE
+
+Tatsächliche Maps: `build/phase1b2/base/{md,sh2}.map`, Budget `build.json`.
+SH2 weiterhin 155.024 Byte vor Stacks, 187.792 Byte einschließlich 32.768 Byte
+Stacks (71,6 %). Main68k initialisierter RAM-Service 392 Byte, einschließlich
+BSS 398 Byte. Kein CD-Staging/Submodul oder Arena im nativen RAM aktiv; dieses
+Budget darf nicht als Budget einer vollständigen RAM-/CD-Integration gelten.
+Handshake-Wireformat 16 Byte, noch nicht im nativen SDRAM reserviert.

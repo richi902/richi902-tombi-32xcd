@@ -1,5 +1,10 @@
 #include "common.h"
+#ifdef TOMBI_NORMAL_INT
+typedef char normal_int_required[(sizeof(int)==4)?1:-1];
+extern uint16_t read_joypad(uint32_t player);
+#else
 extern uint16_t read_joypad(uint8_t player);
+#endif
 /* The complete steady-state 68000 service resides in Work RAM. No ROM bus
    arbitration, CD access or cartridge mapper writes during SH2 rendering. */
 static uint32_t timer=0;

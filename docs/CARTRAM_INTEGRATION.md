@@ -41,3 +41,14 @@ Lebenszyklusmodell ist noch nicht im Renderer implementiert.
 Explizite Diagnose fehlt noch: Bytes sichern, Testmuster schreiben, Rücklesen,
 Alias-/Bank-/Cachetests und beide SH2, Wiederherstellen und CRC der Sicherung.
 Vorher keine Kapazitätserweiterung. 7 MiB bleibt Modellobergrenze.
+
+## Phase 1B.2 (Teilstand)
+
+`make phase1b2` baut jetzt eine separate normal-int-BASE. Controllerassembly
+verwendet ein explizites uint32_t-Argument (SP+4); Legacy bleibt getrennt.
+Die Bibliothek ist noch nicht an diesen Dienst angeschlossen. Der neue
+`src/cartram/handshake`-Controller ist hostgetestete Protokolllogik und benötigt
+noch den nativen Transport und beide Worker. Keine Hardwareaktivierung daraus
+ableiten. Der Bootadapter verbietet Bank 4 auch bei expliziten Kandidaten/Extents.
+Historisches CT5-Objekt öffentlich nicht abrufbar, genaue Extents fehlen.
+Details und verbleibende Implementierung: `reports/PHASE_1B2_REPORT.md`.

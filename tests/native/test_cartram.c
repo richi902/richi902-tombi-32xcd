@@ -12,6 +12,14 @@ int main(void){
     mc_region regions[]={{2*MC_BANK_BYTES,MC_BANK_BYTES},{4*MC_BANK_BYTES,MC_BANK_BYTES}};
     mc_config cfg={0x14,3,0,regions,2};
     mc_backend backend={0,map,unmap,read_words,write_words,0};
+    /* Project boot gate rejects bank 4 before touching device or backend. */
+    { mc_device gate={0}; mc_boot_report report;
+      assert(tombi_ram_start(&gate,&cfg,&backend,8192,0,0,0,&report)==MC_RANGE);
+      assert(gate.capacity==0 && gate.count==0);
+      cfg.bank_mask=4;
+      assert(tombi_ram_start(&gate,&cfg,&backend,8192,0,0,0,&report)==MC_RANGE);
+      cfg.bank_mask=0x14;
+    }
     uint16_t words[256];unsigned i;
     assert(mc_init(&d,&cfg,&backend)==MC_OK);assert(mc_arena_bind(&a,&d)==MC_OK);
     for(i=0;i<100;i++){
