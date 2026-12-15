@@ -48,3 +48,13 @@ BIOS kopiert Vektoren und heißen Code ins SDRAM. Immutable Assetdaten bleiben i
 Der 68000 pollt VBlank und bedient Controller/VDP-Text aus Work RAM. Der 32-Bit-Zähler wird mit 16-Bit-Seqlock veröffentlicht. Es gibt keinen Audiotreiber und keine CD-Aktivität. HUD-Aktualisierung ist bewusst außerhalb des Benchmarkintervalls; der interaktive HUD-Durchsatz entspricht deshalb nicht der gemessenen reinen Renderkadenz.
 
 Korrektheitsgrenzen: Painter-Artefakte, affine Verzerrung, keine Semitransparenz, keine Texture-Windows, keine originale Kamera-/Actorplatzierung. Diese Eigenschaften und Boot, PAL-Timing, Cache-/Mailboxverhalten, Flips und Controller sind auf echter Hardware noch zu prüfen.
+
+## Phase 1B Zwischenstand
+
+Primäre automatische Diagnose: 40 repräsentative Fälle; historische 1.440er
+Dekodierung bleibt für Reproduktion erhalten. Dadurch schrumpft die persistente
+Ergebnistabelle. Stackmarkierung erfolgt je CPU unterhalb des aktuellen SP mit
+128-Byte-Marge, Abfrage über cache-through; kein Ersatz für Stackgrenzenwächter.
+Region kommt vom Main68k-Versionsregister. Rendererquellen bleiben ROM/SDRAM.
+Ein banklokaler Cartridge-Lease erfordert einen neuen Main68k-/SH2-Handshake,
+bevor zusätzliche Quellen sicher in Renderaufträge eingebunden werden können.

@@ -29,7 +29,7 @@ static void dispatch(Shared *g,unsigned command) {
 }
 void s_main(void) {
     Shared *g=UNCACHED(&storage);uint32_t previous=0;Timer tm;
-    timer_init(&tm);g->ready=0x534c4156;
+    stack_mark(1);timer_init(&tm);g->ready=0x534c4156;
     for(;;) {
         uint32_t seq=g->sequence;
         if(seq==previous) {unsigned j;for(j=0;j<128;j++)__asm__ volatile("nop");continue;}
@@ -122,14 +122,14 @@ static void render_frame(Shared *g,BenchConfig c,Camera *camera,Timer *tm,BenchR
     r->texture_switches+=stats.texture_switches;++r->frames;r->cache_peak=g->cache.high_water;
 }
 static void display(BenchConfig c,unsigned scene,const BenchResult *r,unsigned auto_case,unsigned results_page,unsigned detailed) {
-    text(0,"TOMBI PHASE 1A PAL DIAGNOSTIC");text(1,scenes[scene].name);
+    text(0,"TOMBI PHASE 1B DIAGNOSTIC");text(1,scenes[scene].name);
     text(2,r_profiles[c.profile].name);text_number(3,"POLYGON LOAD ",polygon_loads[c.load]);
     text(4,c.mode==0?"SINGLE SH2":c.mode==1?"DUAL TOP BOTTOM RASTER":"DUAL TRANSFORM SINGLE RASTER");
     text(5,c.source?"TEXTURES SDRAM":"TEXTURES ROM");
     text(6,c.work==0?"FLAT":c.work==1?"TEXTURED ONE MATERIAL":c.work==2?"TEXTURED MANY MATERIALS":c.work==3?"SPRITES ONLY":c.work==4?"POLYGONS AND SPRITES":"FLAT AND SPRITES");
     text_number(7,"FPS X100 ",bench_fps100(r));
     if(!detailed) {
-        text(26,"MODE MENU B DETAILS Y PAUSE");text(27,"START AUTO MATRIX DPAD CAMERA");return;
+        text(26,"MODE MENU B DETAILS Y PAUSE");text(27,"START COMPACT BENCH DPAD CAMERA");return;
     }
     text_number(8,"VBLANKS ",r->vblanks);
     text_number(9,"FRAMES ",r->frames);text_number(10,"FRAME FRT TICKS ",r->frame_ticks);
@@ -143,11 +143,11 @@ static void display(BenchConfig c,unsigned scene,const BenchResult *r,unsigned a
         text(22,"LEFT RIGHT PAGE   START EXIT");
     }else {
         text_number(20,"AUTO CASE ",auto_case);
-        text(21,"MODE MENU   DPAD CAMERA");text(22,"START AUTO MATRIX   Y PAUSE");
+        text(21,"MODE MENU   DPAD CAMERA");text(22,"START COMPACT BENCH   Y PAUSE");
     }
     text(23,"RAW FRT CPU DIV128  BUS WAIT UNKNOWN");
-    text_number(24,"CONTROLLER RAW BITS ",COMM(8));
-    text(25,"TIMES ARE SUMS  HUD OUTSIDE TIMING");
+    text_number(24,"MASTER STACK PEAK ",stack_highwater(0));
+    text_number(25,"SLAVE STACK PEAK ",stack_highwater(1));
     text_number(26,"MIN FRAME VBLANKS ",r->min_vblanks);
     text_number(27,"MAX FRAME VBLANKS ",r->max_vblanks);
 }
@@ -156,7 +156,7 @@ void m_main(void) {
     BenchResult latest={0};unsigned scene=0,source_old=9,scene_old=999,menu=0,item=0;
     unsigned automatic=0,case_id=0,step=0,result=0,paused=0,oldpad=0,detailed=0;int16_t yaw=0;
     uint32_t first;unsigned i;
-    timer_init(&tm);
+    stack_mark(0);bench_vblank_hz=platform_vblank_hz();timer_init(&tm);
     for(i=0;i<16;i++){guard(0x26038000)[i]=0x5354414b;guard(0x2603c000)[i]=0x5354414b;}
     /* stacks: master 0x06038040..0x0603c000, slave 0x0603c040..0x06040000 */
     g->cache_guard=0x13572468;g->workspace_guard=0x24681357;
@@ -171,7 +171,7 @@ void m_main(void) {
             if(pressed&PAD_RIGHT)case_id=(case_id+1)%BENCH_CASES;
             if(pressed&PAD_LEFT)case_id=(case_id+BENCH_CASES-1)%BENCH_CASES;
             if(pressed&PAD_START){result=0;automatic=0;source_old=9;scene_old=999;pressed&=~PAD_START;for(i=8;i<28;i++)text(i,"");}
-            else {display(bench_config(case_id),scene,&g->results[case_id],case_id,1,1);continue;}
+            else {display(bench_compact_config(case_id),scene,&g->results[case_id],case_id,1,1);continue;}
         }
         if(pressed&PAD_START){automatic=1;case_id=0;step=0;menu=0;paused=0;}
         if(!automatic && (pressed&PAD_MODE)) {menu^=1;if(!menu){text(21,"");text(22,"");}}
@@ -193,7 +193,7 @@ void m_main(void) {
                 }
             }
         }
-        if(automatic)c=bench_config(case_id);
+        if(automatic)c=bench_compact_config(case_id);
         if(scene!=scene_old || c.source!=source_old || (automatic && !step)) {
             load_scene(g,scene,c.source);scene_old=scene;source_old=c.source;
             r_camera(&camera,&g->scene,0);latest=(BenchResult){0};

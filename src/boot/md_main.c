@@ -19,6 +19,7 @@ void main(void) {
         was=vb;
         if(!cmd)continue;
         switch(cmd>>8) {
+        case 4: *(volatile uint16_t*)MARS_COMM2=(*(volatile uint8_t*)0xa10001 & 0x40)?50:60;break;
         case 3: *(volatile uint16_t*)MARS_COMM8=read_joypad((uint8_t)cmd);break;
         case 5: offset=*(volatile uint16_t*)MARS_COMM2;break;
         case 6:

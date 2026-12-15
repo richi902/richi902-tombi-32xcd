@@ -2,6 +2,8 @@
 
 Technische Analyse und nativer Phase-1A-Rendering-Prototyp der lokal bereitgestellten **SCES-01330 Rev. 0**. Keine vollständige Spiellogik oder Vollportierung.
 
+**Phase 1B Zwischenstand:** kompakte Diagnose, reduziertes SDRAM-Budget, fixierte md-cartram-Abhängigkeit und synthetischer MCR1-Datentrack. Cartridge-/CD-Laufzeitintegration und Hardwareabnahme offen. [Aktueller Status](docs/PROJECT_STATUS.md) · [Bericht](reports/PHASE_1B_REPORT.md) · [Build](docs/BUILD_PHASE_1B.md).
+
 **Phase 1A:** nativer SH2-Renderer, austauschbare ROM-/SDRAM-Ressourcen, fünf private Originalausschnitte und synthetische Testdaten, vier Grafikprofile, drei CPU-Modi und interaktive Hardwarediagnose. ROMs und echte CPU-Linkermaps lassen sich lokal erzeugen. **Hardwarequalifikation und 20/25-FPS-Nachweis stehen aus.** [Ergebnisbericht](reports/PHASE_1A_REPORT.md) · [Build](docs/BUILD_PHASE_1A.md) · [Hardwaretest](docs/HARDWARE_TEST_PHASE_1A.md) · [Renderer](docs/RENDERER_ARCHITECTURE.md) · [Backends](docs/RESOURCE_BACKEND.md) · [Controller](docs/CONTROLLER_MAPPING.md).
 
 [Phase-0B-Bericht](reports/PHASE_0B_REPORT.md) · [Phase-0-Bericht](reports/PHASE_0_REPORT.md) · [Analyseanleitung](docs/BUILD_AND_ANALYSIS.md) · [Speicherbudget](docs/MEMORY_BUDGET.md) · [Quellen und Lizenzen](docs/LICENSES_AND_SOURCES.md)

@@ -1,7 +1,7 @@
 #ifndef DIAGNOSTIC_H
 #define DIAGNOSTIC_H
 #include <stdint.h>
-#define BENCH_CASES (4*6*3*2*5*2)
+#define BENCH_CASES 40
 typedef struct {
     uint8_t profile,load,mode,source,work,overdraw;
 } BenchConfig;
@@ -13,5 +13,7 @@ typedef struct {
 } BenchResult;
 extern const uint16_t polygon_loads[6];
 BenchConfig bench_config(unsigned);
+BenchConfig bench_compact_config(unsigned);
+extern unsigned bench_vblank_hz;
 uint32_t bench_fps100(const BenchResult *);
 #endif

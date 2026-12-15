@@ -206,3 +206,5 @@ python3 tools/check_memory_budget.py --strict
 [JSON](../reports/memory_budget.json) ist die Quelle der Zahlen; [CSV](../reports/memory_budget.csv) listet die Summen. Der Validator prüft 40 getrennte Pool-Szenarien, korrekte physische Kapazitäten, nichtnegative Allokationen und Vollständigkeit. `--strict` liefert erwartungsgemäß Exitcode 1 für den noch nicht passenden C-Stressentwurf. Das ist eine Planungsschranke, kein fehlgeschlagener Hardwaretest.
 
 Vor Architekturfreigabe fehlen: Linkermap beider Varianten, Stack-Höchststände beider SH2/68000, Heap-Lebenszeiten, echte Texturkonvertierung einschließlich Paletten, größtes Sichtzellen-Arbeitsset, gleichzeitig aktive Animationen, Nachrichtenpuffer unter Last sowie maximaler Audiowechsel. Ladepausen ermöglichen Freigabe alter Gebiete; für übergreifende Animation/Events sind permanente Referenzen zuerst aufzulösen.
+
+Aktueller Phase-1B-Zielbuild und getrennte Laufzeitgrenzen: [PHASE_1B_MEMORY](PHASE_1B_MEMORY.md).

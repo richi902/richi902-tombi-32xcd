@@ -9,6 +9,26 @@ static int command(uint16_t c,uint16_t value) {
     while(COMM(0) && --n) {}
     return n!=0;
 }
+unsigned platform_vblank_hz(void) {
+    if(!command(0x0400,0))fatal(10);
+    return COMM(2)==50?50:60;
+}
+/* Seed only unused space below this CPU's live stack, through cache-through.
+   128 bytes are excluded below SP for this routine's own temporaries. Peaks
+   are conservative to that margin and marker collisions remain possible. */
+void stack_mark(unsigned cpu) {
+    uintptr_t sp,low=cpu?0x2603c040u:0x26038040u;
+    volatile uint32_t *p=(volatile uint32_t *)low;
+    __asm__ volatile("mov r15,%0":"=r"(sp));
+    sp=(sp|0x20000000u)-128u;
+    while((uintptr_t)p<sp)*p++=0x53544b50u;
+}
+uint32_t stack_highwater(unsigned cpu) {
+    uintptr_t low=cpu?0x2603c040u:0x26038040u,top=cpu?0x26040000u:0x2603c000u;
+    volatile uint32_t *p=(volatile uint32_t *)low;
+    while((uintptr_t)p<top && *p==0x53544b50u)++p;
+    return top-(uintptr_t)p;
+}
 void timer_init(Timer *t) {
     *(volatile uint8_t *)0xfffffe10=1; /* interrupts off, reserved bit 0 stays 1 */
     (void)*(volatile uint8_t *)0xfffffe11;

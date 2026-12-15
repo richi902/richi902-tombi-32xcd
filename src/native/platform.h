@@ -11,6 +11,9 @@
 enum { PAD_UP=1,PAD_DOWN=2,PAD_LEFT=4,PAD_RIGHT=8,PAD_B=16,PAD_C=32,
     PAD_A=64,PAD_START=128,PAD_Z=256,PAD_Y=512,PAD_X=1024,PAD_MODE=2048 };
 typedef struct { uint32_t ticks; uint16_t previous; } Timer;
+unsigned platform_vblank_hz(void);
+uint32_t stack_highwater(unsigned cpu);
+void stack_mark(unsigned cpu);
 void timer_init(Timer *);
 uint32_t timer_read(Timer *);
 void timer_heartbeat(void *);

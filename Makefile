@@ -70,3 +70,9 @@ phase1a-original:
 	$(PYTHON) tools/build_phase1a.py --original --disc "$(EXTRACT)"
 phase1a-test:
 	$(PYTHON) -m unittest discover -s tests -p test_phase1a.py -v
+
+.PHONY: phase1b phase1b-test
+phase1b:
+	$(PYTHON) tools/build_phase1b.py
+phase1b-test:
+	$(PYTHON) -m unittest discover -s tests -p test_phase1b.py -v
