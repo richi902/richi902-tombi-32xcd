@@ -2,6 +2,8 @@
 #define RESOURCE_H
 #include <stdint.h>
 #include <stddef.h>
+/* CART/CD pointers exist only inside an acknowledged Main-owned view. */
+#define RES_VIEW_ACTIVE 0x8000u
 typedef enum { RES_ROM, RES_SDRAM, RES_MEGACD, RES_CART_RAM } ResKind;
 typedef enum { RES_OK, RES_BOUNDS, RES_ALIGNMENT, RES_UNAVAILABLE, RES_FULL } ResStatus;
 /* Separate address spaces: an offset is never implicitly a CPU pointer. */

@@ -1,0 +1,285 @@
+Archive member included to satisfy reference by file (symbol)
+
+/Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-sh2.a(resource_crc.o)
+                              /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/sh2.o (_mc_crc32_update)
+/Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-sh2.a(sh2_cache.o)
+                              /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/sh2.o (_mc_sh2_cache_invalidate)
+/Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-sh2.a(sh2_dma.o)
+                              /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/sh2.o (_mc_sh2_dma_drain)
+/Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_ashiftrt.o)
+                              /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/renderer.o (___ashiftrt_r4_15)
+/Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_ashiftlt.o)
+                              /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/sh2.o (___ashlsi3_r0)
+/Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_movmem.o)
+                              /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/renderer.o (___movmemSI48)
+/Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_sdivsi3.o)
+                              /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/renderer.o (___sdivsi3)
+/Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_udivsi3.o)
+                              /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/renderer.o (___udivsi3)
+/Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_divdi3.o)
+                              /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/renderer.o (___divdi3)
+/Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_lshiftrt.o)
+                              /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_divdi3.o) (___lshrsi3_r0)
+/Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_udiv_qrnnd_16.o)
+                              /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_divdi3.o) (___udiv_qrnnd_16)
+/Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_clz.o)
+                              /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_divdi3.o) (___clz_tab)
+
+Discarded input sections
+
+ .comment       0x00000000       0x13 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/sh2.o
+ .comment       0x00000000       0x13 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/sh2_probe.o
+ .comment       0x00000000       0x13 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/scene.o
+ .comment       0x00000000       0x13 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/renderer.o
+ .comment       0x00000000       0x13 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/resource.o
+ .comment       0x00000000       0x13 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-sh2.a(resource_crc.o)
+ .comment       0x00000000       0x13 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-sh2.a(sh2_dma.o)
+ .comment       0x00000000       0x13 /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_divdi3.o)
+ .eh_frame      0x00000000       0x70 /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_divdi3.o)
+ .comment       0x00000000       0x13 /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_clz.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+sdram            0x06000000         0x00040000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/sh2_start.o
+LOAD /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/sh2.o
+LOAD /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/sh2_probe.o
+LOAD /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/scene.o
+LOAD /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/renderer.o
+LOAD /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/resource.o
+LOAD /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-sh2.a
+LOAD /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a
+
+.text           0x06000000     0x2c9c
+ *(.text.start)
+ .text.start    0x06000000      0x2bc /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/sh2_start.o
+                0x06000240                mstart
+                0x06000244                sstart
+ *(.text .text.*)
+ .text          0x060002bc        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/sh2_start.o
+ .text          0x060002bc      0xa3c /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/sh2.o
+                0x06000c64                _sh2_main
+                0x06000ca0                _sh2_slave
+                0x06000cac                _ct_sh2_fault
+                0x06000cc4                _memcpy
+                0x06000ce0                _memset
+ .text          0x06000cf8       0xe4 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/sh2_probe.o
+                0x06000cf8                _ct1b_probe
+ .text          0x06000ddc      0x228 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/scene.o
+                0x06000dfa                _tombi_scene_decode
+ .text          0x06001004     0x126c /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/renderer.o
+                0x06001230                _r_camera
+                0x060012cc                _r_prepare_strided
+                0x06001acc                _r_prepare
+                0x06001af4                _r_sort
+                0x06001b70                _r_sample
+                0x06001bb8                _r_raster
+                0x0600212c                _r_sprite
+ .text          0x06002270      0x194 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/resource.o
+                0x06002270                _res_map
+                0x0600230c                _res_read
+                0x0600236c                _res_cache_load
+                0x060023f8                _res_cache_reset
+ .text          0x06002404       0x38 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-sh2.a(resource_crc.o)
+                0x06002404                _mc_crc32_update
+ .text          0x0600243c       0x2c /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-sh2.a(sh2_cache.o)
+                0x0600243c                _mc_sh2_cache_invalidate
+ .text          0x06002468       0x30 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-sh2.a(sh2_dma.o)
+                0x06002468                _mc_sh2_dma_drain
+ .text          0x06002498       0x52 /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_ashiftrt.o)
+                0x06002498                ___ashiftrt_r4_31
+                0x06002498                ___ashiftrt_r4_32
+                0x0600249e                ___ashiftrt_r4_30
+                0x060024a0                ___ashiftrt_r4_29
+                0x060024a2                ___ashiftrt_r4_28
+                0x060024a4                ___ashiftrt_r4_27
+                0x060024a6                ___ashiftrt_r4_26
+                0x060024a8                ___ashiftrt_r4_25
+                0x060024aa                ___ashiftrt_r4_24
+                0x060024b2                ___ashiftrt_r4_23
+                0x060024b4                ___ashiftrt_r4_22
+                0x060024b6                ___ashiftrt_r4_21
+                0x060024b8                ___ashiftrt_r4_20
+                0x060024ba                ___ashiftrt_r4_19
+                0x060024bc                ___ashiftrt_r4_18
+                0x060024be                ___ashiftrt_r4_17
+                0x060024c0                ___ashiftrt_r4_16
+                0x060024c6                ___ashiftrt_r4_15
+                0x060024c8                ___ashiftrt_r4_14
+                0x060024ca                ___ashiftrt_r4_13
+                0x060024cc                ___ashiftrt_r4_12
+                0x060024ce                ___ashiftrt_r4_11
+                0x060024d0                ___ashiftrt_r4_10
+                0x060024d2                ___ashiftrt_r4_9
+                0x060024d4                ___ashiftrt_r4_8
+                0x060024d6                ___ashiftrt_r4_7
+                0x060024d8                ___ashiftrt_r4_6
+                0x060024da                ___ashiftrt_r4_5
+                0x060024dc                ___ashiftrt_r4_4
+                0x060024de                ___ashiftrt_r4_3
+                0x060024e0                ___ashiftrt_r4_2
+                0x060024e2                ___ashiftrt_r4_1
+                0x060024e6                ___ashiftrt_r4_0
+ *fill*         0x060024ea        0x2 
+ .text          0x060024ec       0xc8 /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_ashiftlt.o)
+                0x060024ec                ___ashlsi3
+                0x060024f0                ___ashlsi3_r0
+ .text          0x060025b4       0x78 /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_movmem.o)
+                0x060025b4                ___movmem
+                0x060025b4                ___movstr
+                0x060025e8                ___movmemSI64
+                0x060025e8                ___movstrSI64
+                0x060025ec                ___movmemSI60
+                0x060025ec                ___movstrSI60
+                0x060025f0                ___movstrSI56
+                0x060025f0                ___movmemSI56
+                0x060025f4                ___movmemSI52
+                0x060025f4                ___movstrSI52
+                0x060025f8                ___movstrSI48
+                0x060025f8                ___movmemSI48
+                0x060025fc                ___movmemSI44
+                0x060025fc                ___movstrSI44
+                0x06002600                ___movstrSI40
+                0x06002600                ___movmemSI40
+                0x06002604                ___movstrSI36
+                0x06002604                ___movmemSI36
+                0x06002608                ___movstrSI32
+                0x06002608                ___movmemSI32
+                0x0600260c                ___movmemSI28
+                0x0600260c                ___movstrSI28
+                0x06002610                ___movmemSI24
+                0x06002610                ___movstrSI24
+                0x06002614                ___movmemSI20
+                0x06002614                ___movstrSI20
+                0x06002618                ___movstrSI16
+                0x06002618                ___movmemSI16
+                0x0600261c                ___movmemSI12
+                0x0600261c                ___movstrSI12
+                0x06002620                ___movstrSI8
+                0x06002620                ___movmemSI8
+                0x06002624                ___movstrSI4
+                0x06002624                ___movmemSI4
+ .text          0x0600262c       0xa0 /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_sdivsi3.o)
+                0x0600262c                ___sdivsi3
+ .text          0x060026cc       0x6e /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_udivsi3.o)
+                0x060026ee                ___udivsi3
+ *fill*         0x0600273a        0x2 
+ .text          0x0600273c      0x2a8 /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_divdi3.o)
+                0x0600273c                ___divdi3
+ .text          0x060029e4       0xc8 /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_lshiftrt.o)
+                0x060029e4                ___lshrsi3
+                0x060029e8                ___lshrsi3_r0
+ *fill*         0x06002aac        0x4 
+ .text          0x06002ab0       0x60 /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_udiv_qrnnd_16.o)
+                0x06002ab0                ___udiv_qrnnd_16
+ .text          0x06002b10        0x0 /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_clz.o)
+ *(.rodata .rodata.*)
+ .rodata.str1.4
+                0x06002b10       0x1c /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/renderer.o
+ .rodata        0x06002b2c       0x30 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/renderer.o
+                0x06002b2c                _r_profiles
+ .rodata        0x06002b5c       0x40 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-sh2.a(resource_crc.o)
+ .rodata        0x06002b9c      0x100 /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_clz.o)
+                0x06002b9c                ___clz_tab
+                0x06002c9c                        . = ALIGN (0x4)
+
+.data           0x06002c9c        0x0
+ *(.data .data.*)
+ .data          0x06002c9c        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/sh2_start.o
+ .data          0x06002c9c        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/sh2.o
+ .data          0x06002c9c        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/sh2_probe.o
+ .data          0x06002c9c        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/scene.o
+ .data          0x06002c9c        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/renderer.o
+ .data          0x06002c9c        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/resource.o
+ .data          0x06002c9c        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-sh2.a(resource_crc.o)
+ .data          0x06002c9c        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-sh2.a(sh2_cache.o)
+ .data          0x06002c9c        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-sh2.a(sh2_dma.o)
+ .data          0x06002c9c        0x0 /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_ashiftrt.o)
+ .data          0x06002c9c        0x0 /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_ashiftlt.o)
+ .data          0x06002c9c        0x0 /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_movmem.o)
+ .data          0x06002c9c        0x0 /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_sdivsi3.o)
+ .data          0x06002c9c        0x0 /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_udivsi3.o)
+ .data          0x06002c9c        0x0 /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_divdi3.o)
+ .data          0x06002c9c        0x0 /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_lshiftrt.o)
+ .data          0x06002c9c        0x0 /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_udiv_qrnnd_16.o)
+ .data          0x06002c9c        0x0 /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_clz.o)
+                0x00000001                        ASSERT ((. <= 0x6007ffc), SH2 code exceeds Tombi transfer image)
+
+.marker         0x06007ffc        0x4
+                0x06007ffc        0x4 LONG 0x54314233
+
+.rela.dyn       0x06008000        0x0
+ .rela.text     0x06008000        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/sh2.o
+
+.bss            0x06008000    0x25950
+                0x06008000                        __bss_start = .
+ *(.bss .bss.*)
+ .bss           0x06008000        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/sh2_start.o
+ .bss           0x06008000    0x25944 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/sh2.o
+ .bss           0x0602d944        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/sh2_probe.o
+ .bss           0x0602d944        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/scene.o
+ .bss           0x0602d944        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/renderer.o
+ .bss           0x0602d944        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/resource.o
+ .bss           0x0602d944        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-sh2.a(resource_crc.o)
+ .bss           0x0602d944        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-sh2.a(sh2_cache.o)
+ .bss           0x0602d944        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-sh2.a(sh2_dma.o)
+ .bss           0x0602d944        0x0 /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_ashiftrt.o)
+ .bss           0x0602d944        0x0 /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_ashiftlt.o)
+ .bss           0x0602d944        0x0 /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_movmem.o)
+ .bss           0x0602d944        0x0 /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_sdivsi3.o)
+ .bss           0x0602d944        0x0 /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_udivsi3.o)
+ .bss           0x0602d944        0x0 /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_divdi3.o)
+ .bss           0x0602d944        0x0 /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_lshiftrt.o)
+ .bss           0x0602d944        0x0 /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_udiv_qrnnd_16.o)
+ .bss           0x0602d944        0x0 /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_clz.o)
+ *(COMMON)
+                0x0602d950                        . = ALIGN (0x10)
+ *fill*         0x0602d944        0xc 
+                0x0602d950                        __end = .
+                0x00000001                        ASSERT ((__end <= 0x6038000), SH2 state overlaps 32KiB stacks)
+                0x06008000                        ___bss_start = __bss_start
+                0x0602d950                        ___end = __end
+
+/DISCARD/
+ *(.comment)
+ *(.note*)
+ *(.eh_frame*)
+OUTPUT(/Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/sh2.elf elf32-sh)
+
+.debug_info     0x00000000      0x631
+ .debug_info    0x00000000      0x567 /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_divdi3.o)
+ .debug_info    0x00000567       0xca /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_clz.o)
+
+.debug_abbrev   0x00000000      0x280
+ .debug_abbrev  0x00000000      0x210 /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_divdi3.o)
+ .debug_abbrev  0x00000210       0x70 /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_clz.o)
+
+.debug_loclists
+                0x00000000      0x4e3
+ .debug_loclists
+                0x00000000      0x4e3 /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_divdi3.o)
+
+.debug_aranges  0x00000000       0x38
+ .debug_aranges
+                0x00000000       0x20 /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_divdi3.o)
+ .debug_aranges
+                0x00000020       0x18 /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_clz.o)
+
+.debug_rnglists
+                0x00000000       0x84
+ .debug_rnglists
+                0x00000000       0x84 /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_divdi3.o)
+
+.debug_line     0x00000000      0x35f
+ .debug_line    0x00000000      0x30d /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_divdi3.o)
+ .debug_line    0x0000030d       0x52 /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_clz.o)
+
+.debug_str      0x00000000      0x243
+ .debug_str     0x00000000      0x243 /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_divdi3.o)
+                                0x226 (size before relaxing)
+ .debug_str     0x00000243      0x17c /Users/richardbernt/.local/opt/sh-elf/lib/gcc/sh-elf/14.2.0/libgcc.a(_clz.o)

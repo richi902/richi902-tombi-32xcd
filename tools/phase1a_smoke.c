@@ -92,6 +92,10 @@ int main(int argc,char **argv) {
     for(unsigned i=0;i<maps.num_descriptors;i++) {
         const struct retro_memory_descriptor *d=&maps.descriptors[i];
         fprintf(stderr,"MEMORY %s start=%zx length=%zx\n",d->addrspace?d->addrspace:"",d->start,d->len);
+        if(d->start==0xff0000) {
+            snprintf(name,sizeof(name),"%s.mdram",output);f=fopen(name,"wb");
+            if(f){fwrite((uint8_t*)d->ptr+d->offset,1,d->len,f);fclose(f);}
+        }
         if(d->start==0x06000000) {
             snprintf(name,sizeof(name),"%s.sdram",output);f=fopen(name,"wb");
             if(f){fwrite((uint8_t*)d->ptr+d->offset,1,d->len,f);fclose(f);}

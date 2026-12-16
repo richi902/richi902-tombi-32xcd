@@ -1,0 +1,444 @@
+Archive member included to satisfy reference by file (symbol)
+
+/Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(comm.o)
+                              /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/main.o (mc_comm_parked)
+/Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(arena.o)
+                              /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/main.o (mc_arena_bind)
+/Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(boot.o)
+                              /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/integration.o (mc_boot_init_v1)
+/Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(loader.o)
+                              /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/main.o (mc_index_open)
+/Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(resource_crc.o)
+                              /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/integration.o (mc_crc32_update)
+/Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(view.o)
+                              /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/main.o (mc_view_close)
+/Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(freestanding.o)
+                              /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/main.o (memcpy)
+/Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(memset.o)
+                              /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/main.o (memset)
+/Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(v1.o)
+                              /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/main.o (mc_v1_grant_sh2)
+/Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(v1_resources.o)
+                              /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/main.o (mc_v1_resources_bind)
+/Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(v1_boot.o)
+                              /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/main.o (mc_v1_boot_sample)
+/Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(mode1.o)
+                              /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/main.o (mc_cd_pump)
+/Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(v1_store.o)
+                              /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(v1.o) (mc_v1_store_word)
+/Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(v1_block.o)
+                              /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(v1_resources.o) (c43_store_block)
+/Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(md_cartram.o)
+                              /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(arena.o) (mc_capacity)
+/Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(profiles.o)
+                              /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(arena.o) (mc_init_profile)
+/opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_udivsi3.o)
+                              /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/main.o (__udivsi3)
+/opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_umodsi3.o)
+                              /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/text.o (__umodsi3)
+/opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_muldi3.o)
+                              /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/main.o (__muldi3)
+/opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_udivdi3.o)
+                              /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/main.o (__udivdi3)
+/opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_mulsi3.o)
+                              /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_muldi3.o) (__mulsi3)
+/opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_clz.o)
+                              /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_udivdi3.o) (__clz_tab)
+
+Merging object attributes
+
+
+Discarded input sections
+
+ .comment       0x00000000       0x13 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/font.o
+ .comment       0x00000000       0x13 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/joypad.o
+ .comment       0x00000000       0x13 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/display.o
+ .comment       0x00000000       0x13 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/main.o
+ .comment       0x00000000       0x13 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/text.o
+ .comment       0x00000000       0x13 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/boot.o
+ .comment       0x00000000       0x13 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/integration.o
+ .comment       0x00000000       0x13 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(comm.o)
+ .comment       0x00000000       0x13 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(arena.o)
+ .comment       0x00000000       0x13 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(boot.o)
+ .comment       0x00000000       0x13 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(loader.o)
+ .comment       0x00000000       0x13 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(resource_crc.o)
+ .comment       0x00000000       0x13 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(view.o)
+ .comment       0x00000000       0x13 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(freestanding.o)
+ .comment       0x00000000       0x13 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(memset.o)
+ .comment       0x00000000       0x13 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(v1.o)
+ .comment       0x00000000       0x13 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(v1_resources.o)
+ .comment       0x00000000       0x13 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(v1_boot.o)
+ .comment       0x00000000       0x13 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(mode1.o)
+ .comment       0x00000000       0x13 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(md_cartram.o)
+ .comment       0x00000000       0x13 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(profiles.o)
+ .comment       0x00000000       0x13 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_muldi3.o)
+ .comment       0x00000000       0x13 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_udivdi3.o)
+ .eh_frame      0x00000000      0x120 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_udivdi3.o)
+ .comment       0x00000000       0x13 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_clz.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+rom              0x00880800         0x0000f800         xr
+ram              0x00ff1000         0x0000d000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/font.o
+LOAD /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/joypad.o
+LOAD /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/start.o
+LOAD /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/c_entry.o
+LOAD /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/display.o
+LOAD /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/main.o
+LOAD /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/text.o
+LOAD /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/boot.o
+LOAD /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/integration.o
+LOAD /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/fault.o
+LOAD /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a
+LOAD /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a
+
+.boot           0x00880800      0x184
+ *(.text.hot)
+ .text.hot      0x00880800      0x184 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/start.o
+                0x00880800                _start
+
+.text           0x00ff1000     0x68c8 load address 0x00881000
+                0x00ff1000                        __code_start = .
+ *(.text .text.*)
+ .text          0x00ff1000        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/font.o
+ .text          0x00ff1000       0x66 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/joypad.o
+                0x00ff1000                joy_init
+                0x00ff1012                joy_read
+                0x00ff104e                joy_poll
+                0x00ff1050                joy_wait_press
+ *fill*         0x00ff1066        0x2 
+ .text          0x00ff1068        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/start.o
+ .text          0x00ff1068        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/c_entry.o
+ .text.c_entry  0x00ff1068       0x62 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/c_entry.o
+                0x00ff1068                main_32x
+ *fill*         0x00ff10ca        0x2 
+ .text          0x00ff10cc      0x1ea /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/display.o
+                0x00ff11c8                ct1b_fm_readback
+                0x00ff11d0                vdp_init
+                0x00ff1276                vdp_vsync
+ *fill*         0x00ff12b6        0x2 
+ .text          0x00ff12b8     0x1634 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/main.o
+                0x00ff1c4c                ct1_application
+ .text          0x00ff28ec      0x454 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/text.o
+                0x00ff28ec                ct1b_base_vdp_init
+                0x00ff2a94                ct1b_base_vdp_vsync
+                0x00ff2ade                vdp_clear
+                0x00ff2afa                vdp_set_pal
+                0x00ff2b0a                vdp_putc
+                0x00ff2b5c                vdp_puts
+                0x00ff2b9c                vdp_hex8
+                0x00ff2be8                vdp_hex16
+                0x00ff2c32                vdp_hex32
+                0x00ff2c7e                vdp_dec
+ .text          0x00ff2d40      0x4d0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/boot.o
+                0x00ff3014                ct1b_c_main
+ .text          0x00ff3210       0xda /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/integration.o
+                0x00ff3210                tombi_ram_start
+                0x00ff3242                tombi_ram_crc_pumped
+                0x00ff32d2                tombi_ram_crc
+ *fill*         0x00ff32ea        0x2 
+ .text          0x00ff32ec       0x32 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/fault.o
+                0x00ff32ec                tombi_native_fault
+ *fill*         0x00ff331e        0x2 
+ .text          0x00ff3320      0x1ea /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(comm.o)
+                0x00ff3320                mc_comm_parked
+                0x00ff3364                mc_comm_send
+                0x00ff341e                mc_comm_wait
+                0x00ff34c0                mc_comm_result
+ *fill*         0x00ff350a        0x2 
+ .text          0x00ff350c      0x8e8 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(arena.o)
+                0x00ff3588                mc_resources_init
+                0x00ff36e0                mc_arena_bind
+                0x00ff371c                mc_span_alloc
+                0x00ff3872                mc_span_free
+                0x00ff390c                mc_span_part
+                0x00ff3b10                mc_span_map
+                0x00ff3b62                mc_span_read
+                0x00ff3b82                mc_span_write
+                0x00ff3ba4                mc_arena_recover
+                0x00ff3bd8                mc_span_test
+ .text          0x00ff3df4      0x444 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(boot.o)
+                0x00ff3df4                mc_boot_scan_banks
+                0x00ff4022                mc_boot_init_v1
+ .text          0x00ff4238      0x5d4 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(loader.o)
+                0x00ff434c                mc_index_open
+                0x00ff4492                mc_index_find
+                0x00ff4500                mc_resource_load
+ .text          0x00ff480c       0x56 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(resource_crc.o)
+                0x00ff480c                mc_crc32_update
+ *fill*         0x00ff4862        0x2 
+ .text          0x00ff4864      0x176 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(view.o)
+                0x00ff4864                mc_view_close
+                0x00ff48bc                mc_view_open
+ *fill*         0x00ff49da        0x2 
+ .text          0x00ff49dc       0x1e /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(freestanding.o)
+                0x00ff49dc                memcpy
+ *fill*         0x00ff49fa        0x2 
+ .text          0x00ff49fc       0x1a /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(memset.o)
+                0x00ff49fc                memset
+ *fill*         0x00ff4a16        0x2 
+ .text          0x00ff4a18      0x534 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(v1.o)
+                0x00ff4cba                mc_v1_bind
+                0x00ff4d3c                mc_v1_grant_sh2
+                0x00ff4d88                mc_v1_reclaim
+                0x00ff4dc0                mc_v1_guard_words
+                0x00ff4e64                mc_v1_bind_tr03
+                0x00ff4e9e                mc_v1_initialize
+ .text          0x00ff4f4c      0x2b6 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(v1_resources.o)
+                0x00ff5140                mc_v1_resources_bind
+                0x00ff51b8                mc_v1_resources_finish
+ *fill*         0x00ff5202        0x2 
+ .text          0x00ff5204      0x134 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(v1_boot.o)
+                0x00ff5204                mc_v1_boot_sample
+ .text          0x00ff5338      0x8f2 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(mode1.o)
+                0x00ff54f6                mc_cd_pump
+                0x00ff5780                mc_cd_init
+                0x00ff5b3c                mc_cd_plan
+                0x00ff5b9e                mc_cd_bind
+                0x00ff5bc0                mc_cd_shutdown
+ *fill*         0x00ff5c2a        0x2 
+ .text          0x00ff5c2c       0x40 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(v1_store.o)
+                0x00ff5c2c                mc_v1_store_word
+                0x00ff5c48                mc_v1_store_tr03
+ .text          0x00ff5c6c       0x50 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(v1_block.o)
+                0x00ff5c6c                c43_store_block
+                0x00ff5ca2                c43_gate_pair
+ .text          0x00ff5cbc      0x874 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(md_cartram.o)
+                0x00ff5d40                mc_init
+                0x00ff5f56                mc_capacity
+                0x00ff5f6a                mc_banks
+                0x00ff5f7e                mc_region_at
+                0x00ff5fb8                mc_alloc
+                0x00ff60b8                mc_free
+                0x00ff6176                mc_alloc_reset
+                0x00ff61ac                mc_map
+                0x00ff628a                mc_unmap
+                0x00ff62c4                mc_read
+                0x00ff633a                mc_write
+                0x00ff63b0                mc_sh2_address
+                0x00ff640a                mc_program_bank_mask
+                0x00ff6448                mc_bus_grant
+                0x00ff64b4                mc_bus_reclaim
+                0x00ff64f2                mc_bus_invalidate
+ .text          0x00ff6530      0x206 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(profiles.o)
+                0x00ff6540                mc_profile_name
+                0x00ff6562                mc_status_string
+                0x00ff6584                mc_profile_query
+                0x00ff65e2                mc_init_profile
+ *fill*         0x00ff6736        0x2 
+ .text          0x00ff6738       0x5c /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_udivsi3.o)
+                0x00ff6738                __udivsi3_internal
+                0x00ff6738                __udivsi3
+ .text          0x00ff6794       0x2e /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_umodsi3.o)
+                0x00ff6794                __umodsi3
+ *fill*         0x00ff67c2        0x2 
+ .text          0x00ff67c4       0x78 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_muldi3.o)
+                0x00ff67c4                __muldi3
+ .text          0x00ff683c      0x5e6 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_udivdi3.o)
+                0x00ff683c                __udivdi3
+ *fill*         0x00ff6e22        0x2 
+ .text          0x00ff6e24       0x22 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_mulsi3.o)
+                0x00ff6e24                __mulsi3_internal
+                0x00ff6e24                __mulsi3
+ *fill*         0x00ff6e46        0x2 
+ .text          0x00ff6e48        0x0 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_clz.o)
+ *(.rodata .rodata.*)
+ .rodata        0x00ff6e48      0x300 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/font.o
+                0x00ff6e48                g_font
+ .rodata.str1.1
+                0x00ff7148      0x5ba /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/display.o
+                                 0x92 (size before relaxing)
+ .rodata.str1.1
+                0x00ff7702        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/main.o
+                                0x294 (size before relaxing)
+ .rodata        0x00ff7702       0x34 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/main.o
+ .rodata.str1.1
+                0x00ff7736        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/text.o
+                                 0x13 (size before relaxing)
+ .rodata.str1.1
+                0x00ff7736        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/boot.o
+                                0x245 (size before relaxing)
+ .rodata        0x00ff7736       0x40 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(resource_crc.o)
+ .rodata        0x00ff7776        0xc /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(mode1.o)
+ .rodata.str1.1
+                0x00ff7782        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(profiles.o)
+                                 0x51 (size before relaxing)
+ .rodata        0x00ff7782       0x44 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(profiles.o)
+ .rodata        0x00ff77c6      0x100 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_clz.o)
+                0x00ff77c6                __clz_tab
+ *(.data.rel.ro*)
+                0x00ff78c8                        . = ALIGN (0x4)
+ *fill*         0x00ff78c6        0x2 
+                0x00ff78c8                        __code_end = .
+                0x00881000                        __code_load = LOADADDR (.text)
+                0x00000984                        __boot_end = ((ADDR (.boot) + SIZEOF (.boot)) - 0x880000)
+                0x000078c8                        __payload_end = ((LOADADDR (.text) + SIZEOF (.text)) - 0x880000)
+
+.data           0x00ff78c8        0x0 load address 0x008878c8
+ *(.data .data.*)
+ .data          0x00ff78c8        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/font.o
+ .data          0x00ff78c8        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/joypad.o
+ .data          0x00ff78c8        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/start.o
+ .data          0x00ff78c8        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/c_entry.o
+ .data          0x00ff78c8        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/display.o
+ .data          0x00ff78c8        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/main.o
+ .data          0x00ff78c8        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/text.o
+ .data          0x00ff78c8        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/boot.o
+ .data          0x00ff78c8        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/integration.o
+ .data          0x00ff78c8        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/fault.o
+ .data          0x00ff78c8        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(comm.o)
+ .data          0x00ff78c8        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(arena.o)
+ .data          0x00ff78c8        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(boot.o)
+ .data          0x00ff78c8        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(loader.o)
+ .data          0x00ff78c8        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(resource_crc.o)
+ .data          0x00ff78c8        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(view.o)
+ .data          0x00ff78c8        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(freestanding.o)
+ .data          0x00ff78c8        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(memset.o)
+ .data          0x00ff78c8        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(v1.o)
+ .data          0x00ff78c8        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(v1_resources.o)
+ .data          0x00ff78c8        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(v1_boot.o)
+ .data          0x00ff78c8        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(mode1.o)
+ .data          0x00ff78c8        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(v1_store.o)
+ .data          0x00ff78c8        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(v1_block.o)
+ .data          0x00ff78c8        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(md_cartram.o)
+ .data          0x00ff78c8        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(profiles.o)
+ .data          0x00ff78c8        0x0 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_udivsi3.o)
+ .data          0x00ff78c8        0x0 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_umodsi3.o)
+ .data          0x00ff78c8        0x0 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_muldi3.o)
+ .data          0x00ff78c8        0x0 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_udivdi3.o)
+ .data          0x00ff78c8        0x0 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_mulsi3.o)
+ .data          0x00ff78c8        0x0 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_clz.o)
+
+.bss            0x00ff78c8     0x2258 load address 0x008878c8
+                0x00ff78c8                        __bss_start = .
+ *(.bss .bss.*)
+ .bss           0x00ff78c8        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/font.o
+ .bss           0x00ff78c8        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/joypad.o
+ .bss           0x00ff78c8        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/start.o
+ .bss           0x00ff78c8        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/c_entry.o
+ .bss           0x00ff78c8        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/display.o
+ .bss           0x00ff78c8     0x2250 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/main.o
+                0x00ff78c8                tombi_p1b3_result
+ .bss           0x00ff9b18        0x1 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/text.o
+ *fill*         0x00ff9b19        0x3 
+ .bss           0x00ff9b1c        0x4 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/boot.o
+                0x00ff9b1c                ct1b_verified
+ .bss           0x00ff9b20        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/integration.o
+ .bss           0x00ff9b20        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/fault.o
+ .bss           0x00ff9b20        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(comm.o)
+ .bss           0x00ff9b20        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(arena.o)
+ .bss           0x00ff9b20        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(boot.o)
+ .bss           0x00ff9b20        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(loader.o)
+ .bss           0x00ff9b20        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(resource_crc.o)
+ .bss           0x00ff9b20        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(view.o)
+ .bss           0x00ff9b20        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(freestanding.o)
+ .bss           0x00ff9b20        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(memset.o)
+ .bss           0x00ff9b20        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(v1.o)
+ .bss           0x00ff9b20        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(v1_resources.o)
+ .bss           0x00ff9b20        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(v1_boot.o)
+ .bss           0x00ff9b20        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(mode1.o)
+ .bss           0x00ff9b20        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(v1_store.o)
+ .bss           0x00ff9b20        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(v1_block.o)
+ .bss           0x00ff9b20        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(md_cartram.o)
+ .bss           0x00ff9b20        0x0 /Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/library/libmd-cartram-m68k.a(profiles.o)
+ .bss           0x00ff9b20        0x0 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_udivsi3.o)
+ .bss           0x00ff9b20        0x0 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_umodsi3.o)
+ .bss           0x00ff9b20        0x0 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_muldi3.o)
+ .bss           0x00ff9b20        0x0 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_udivdi3.o)
+ .bss           0x00ff9b20        0x0 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_mulsi3.o)
+ .bss           0x00ff9b20        0x0 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_clz.o)
+ *(COMMON)
+                0x00ff9b20                        . = ALIGN (0x4)
+                0x00ff9b20                        __bss_end = .
+
+/DISCARD/
+ *(.comment)
+ *(.note*)
+ *(.eh_frame*)
+                0x00000001                        ASSERT ((SIZEOF (.boot) <= 0x800), boot overlaps RAM load image)
+                0x00000001                        ASSERT ((SIZEOF (.data) == 0x0), startup requires zero initialized data)
+                0x00000001                        ASSERT ((__bss_end <= 0xffe000), keep 8 KiB for stack)
+                0x00000001                        ASSERT (((__code_load + SIZEOF (.text)) < 0x890000), MD image overlaps SH2)
+OUTPUT(/Volumes/Privat/Projects/tombi-32xcd/build/phase1b3/synthetic/cartram/main.elf elf32-m68k)
+
+.debug_line     0x00000000      0x909
+ .debug_line    0x00000000       0x6d /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_udivsi3.o)
+ .debug_line    0x0000006d       0x58 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_umodsi3.o)
+ .debug_line    0x000000c5       0x7f /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_muldi3.o)
+ .debug_line    0x00000144      0x727 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_udivdi3.o)
+ .debug_line    0x0000086b       0x54 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_mulsi3.o)
+ .debug_line    0x000008bf       0x4a /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_clz.o)
+
+.debug_line_str
+                0x00000000       0x94
+ .debug_line_str
+                0x00000000       0x94 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_udivsi3.o)
+ .debug_line_str
+                0x00000094        0x0 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_umodsi3.o)
+                                 0x94 (size before relaxing)
+ .debug_line_str
+                0x00000094        0x0 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_mulsi3.o)
+                                 0x94 (size before relaxing)
+
+.debug_info     0x00000000      0xa53
+ .debug_info    0x00000000       0x24 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_udivsi3.o)
+ .debug_info    0x00000024       0x24 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_umodsi3.o)
+ .debug_info    0x00000048      0x1a8 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_muldi3.o)
+ .debug_info    0x000001f0      0x762 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_udivdi3.o)
+ .debug_info    0x00000952       0x24 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_mulsi3.o)
+ .debug_info    0x00000976       0xdd /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_clz.o)
+
+.debug_abbrev   0x00000000      0x367
+ .debug_abbrev  0x00000000       0x14 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_udivsi3.o)
+ .debug_abbrev  0x00000014       0x14 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_umodsi3.o)
+ .debug_abbrev  0x00000028      0x10a /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_muldi3.o)
+ .debug_abbrev  0x00000132      0x1ab /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_udivdi3.o)
+ .debug_abbrev  0x000002dd       0x14 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_mulsi3.o)
+ .debug_abbrev  0x000002f1       0x76 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_clz.o)
+
+.debug_aranges  0x00000000       0xb8
+ .debug_aranges
+                0x00000000       0x20 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_udivsi3.o)
+ .debug_aranges
+                0x00000020       0x20 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_umodsi3.o)
+ .debug_aranges
+                0x00000040       0x20 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_muldi3.o)
+ .debug_aranges
+                0x00000060       0x20 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_udivdi3.o)
+ .debug_aranges
+                0x00000080       0x20 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_mulsi3.o)
+ .debug_aranges
+                0x000000a0       0x18 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_clz.o)
+
+.debug_str      0x00000000      0x2bb
+ .debug_str     0x00000000      0x2bb /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_udivsi3.o)
+                                 0xa0 (size before relaxing)
+ .debug_str     0x000002bb        0x0 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_umodsi3.o)
+                                 0xa0 (size before relaxing)
+ .debug_str     0x000002bb        0x0 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_muldi3.o)
+                                0x204 (size before relaxing)
+ .debug_str     0x000002bb        0x0 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_udivdi3.o)
+                                0x269 (size before relaxing)
+ .debug_str     0x000002bb        0x0 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_mulsi3.o)
+                                 0xa0 (size before relaxing)
+ .debug_str     0x000002bb        0x0 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_clz.o)
+                                0x1d8 (size before relaxing)
+
+.debug_frame    0x00000000       0x44
+ .debug_frame   0x00000000       0x44 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_muldi3.o)
+
+.debug_loclists
+                0x00000000      0xc65
+ .debug_loclists
+                0x00000000      0xc65 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_udivdi3.o)
+
+.debug_rnglists
+                0x00000000       0xb9
+ .debug_rnglists
+                0x00000000       0xb9 /opt/homebrew/Cellar/m68k-elf-gcc/16.2.0/lib/gcc/m68k-elf/16.2.0/m68000/libgcc.a(_udivdi3.o)

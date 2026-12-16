@@ -82,3 +82,27 @@ phase1b2:
 	$(PYTHON) tools/build_phase1b2.py
 phase1b2-test:
 	$(PYTHON) -m unittest discover -s tests -p test_phase1b2.py -v
+
+# Native R3 service and private ISO9660 fixtures; normal-int BASE stays separate.
+.PHONY: phase1b3 phase1b3-original phase1b3-test phase1b3-check
+SECURITY ?= build/phase1b2/base/TOMBI-P1B2-BASE.32x
+phase1b3:
+	$(PYTHON) tools/build_phase1b3.py --security "$(SECURITY)"
+phase1b3-original:
+	$(PYTHON) tools/build_phase1b3.py --security "$(SECURITY)" --original --disc "$(EXTRACT)"
+phase1b3-test:
+	$(PYTHON) -m unittest discover -s tests -p test_phase1b3.py -v
+phase1b3-check:
+	$(PYTHON) tools/check_phase1b3.py build/phase1b3/synthetic
+	$(PYTHON) tools/check_phase1b3.py build/phase1b3/original-private
+
+.PHONY: phase1b3-private-test
+phase1b3-private-test:
+	$(PYTHON) tools/check_phase1b3_host.py build/phase1b3/original-private
+
+.PHONY: phase1b3-emulator phase1b3-repro
+phase1b3-emulator:
+	$(PYTHON) tools/check_phase1b3_emulator.py build/phase1b3/synthetic
+phase1b3-repro:
+	$(PYTHON) tools/check_phase1b3_repro.py --security "$(SECURITY)"
+	$(PYTHON) tools/check_phase1b3_repro.py --security "$(SECURITY)" --original

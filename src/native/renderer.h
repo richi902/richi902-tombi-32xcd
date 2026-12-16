@@ -32,6 +32,7 @@ extern const Scene scenes[];
 extern const unsigned scene_count;
 void r_camera(Camera *, const Scene *, int16_t yaw);
 void r_prepare(DrawList *, const Scene *, const Camera *, const Profile *, unsigned first, unsigned step, unsigned limit);
+void r_prepare_strided(DrawList *, const Scene *, const Camera *, const Profile *, unsigned first, unsigned step, unsigned limit, unsigned stride);
 void r_sort(DrawList *);
 void r_raster(const DrawList *, const RenderTarget *, RenderStats *);
 int r_sprite(const RenderTarget *, const Texture *, int x, int y, int width, int height, RenderStats *);

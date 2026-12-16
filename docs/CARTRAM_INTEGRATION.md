@@ -1,54 +1,66 @@
-# Cartridge-RAM: Integrationsstand Phase 1B
+# Cartridge-RAM: Integration Phase 1B.3
 
-Fixierter öffentlicher Stand: `3e3560d501ce0df8450230ab75201c52b1a39baf`,
-Repository https://github.com/richi902/md-cartram, Lockdatei
-`config/md-cartram.lock.json`. MIT und Drittanbieterhinweise im unveränderten
-Checkout unter `reference/md-cartram/{LICENSE,NOTICE.md,LICENSES}`.
-`python3 tools/prepare_cartram.py` prüft Commit und Änderungen an getrackten Dateien.
-Der Build erstellt Main68k-/SH2-Archive und das Mega-CD-Submodul. BASE linkt sie
-absichtlich nicht: Standardrenderer bleibt ohne Cartridge-RAM lauffähig.
+md-cartram **v0.2.0-alpha**, tatsächlicher Release-Commit
+`f758eb287d0a7156dfca3b956ac02b618419d95f`, fixiert in
+`config/md-cartram.lock.json`. `tools/prepare_cartram.py` prüft Commit und
+getrackte Änderungen. Historische CT1B-/CT5-Commits sind keine Abhängigkeiten.
+Upstream-Anleitung:
+[INTEGRATION.md](https://github.com/richi902/md-cartram/blob/v0.2.0-alpha/docs/INTEGRATION.md).
+MIT-/ISC-Hinweise bleiben beim unveränderten Checkout und unter
+`src/phase1b3/NOTICE.md` erhalten. Security und Originalressourcen bleiben lokal.
 
-`src/cartram/integration.c` nutzt `mc_boot_init`, `mc_span_read` und die öffentliche
-CRC-Funktion. Es enthält keine Mapperregisterzugriffe. Der Startadapter erwartet
-qualifizierte Extents vom Aufrufer, tatsächliche gepaddete ROM-Bytes und ein
-nullinitialisiertes Gerät. Er begrenzt Kandidaten plus reservierte Banken auf acht,
-also höchstens 16 Stichproben. Das 2–3-s-Ziel ist nicht hardwaregemessen.
-Unzulässige Argumente werden vor Geräteänderung abgewiesen; solche Fehler dürfen
-niemals als erfolgreiche Neuinitialisierung eines zuvor aktiven Geräts gelten.
-Es gibt keinen vorkonfigurierten freigegebenen Bereich und keinen automatischen
-Volltest. Historische CT5-12-KiB-Nachweise sind keine Freigabe ganzer Banken.
+`make phase1b3` baut drei echte Varianten. BASE linkt weder Main-Bibliothek noch
+CD-Dienst und bleibt ein unabhängiger normal-int-Rückfall. CARTRAM/CDRAM bauen
+auf `examples/native` des fixierten Releases: unveränderter normalisierter
+R3-Start, separate CPU-Images, M_OK/S_OK, Image-CRCs und private SDRAM-Restore-
+Proben. SH2-Image, BSS und Stacks sind für Tombi vergrößert. Die früheren
+`src/cartram/handshake.*` und ihr Modell wurden entfernt. Der Upstream-
+Bootverifier benutzt die nativen Ports zuerst; nach dessen Abschluss übernimmt
+`mc_comm` exklusiv die acht COMM-Wörter. Kein paralleler Legacy-Transport wird
+in diese Images gelinkt. Der Slave schreibt BSS erst nach Masters Bereitschaft.
 
-## Noch erforderlicher Zielpfad
+`tombi_ram_start` ruft `mc_boot_init_v1` mit tatsächlichen ROM-Bytes inklusive
+Padding und Ausschlussmaske 0 auf. Alle 16 Banken werden berücksichtigt;
+keine Bank-4-Sperre, kein Acht-Banken-Limit, keine vorausgesetzten historischen
+Extents. Allokationen verwenden allein die nach Kurzprüfung initialisierte
+Kapazität. Optional prüft A die freien Referenzbereiche restaurierend mit
+`mc_span_test`; es gibt keinen vollständigen Schreibtest bei jedem Start.
 
-Der bestehende Main68k-Dienst arbeitet mit `-mshort`, die Bibliothek mit normalem
-32-Bit-int-ABI. Direkte gemischte Aufrufe wären falsch. Nötig ist ein eigener
-normal-int-Main68k-Dienst mit festbreiten Mailboxfeldern sowie RAM-residentem Code,
-Konstanten, Stack und Staging. Beide SH2 müssen einen Parkauftrag bestätigen,
-bevor `mc_v1_initialize/reclaim`, Bootscan, Mapper oder CD-Dienst ausgeführt werden.
-Danach Arena und `mc_view_open` mit Grant/Reclaim und beiden Purge-ACKs verwenden.
-Ein Timeout muss HOLD auslösen. Keine erzwungene Rücknahme des Busses.
-Ein SH2-Direktzeiger gilt nur während des banklokalen Leases; `Resource.base`
-darf deshalb nicht einfach auf einen dauerhaft gültig angenommenen Mapperzeiger
-zeigen. Aktuell bleiben `RES_CART_RAM` und `RES_MEGACD` im Renderer unavailable.
+Main-Code einschließlich Bibliothek, Konstanten, IRQ-Fallback, Subimage,
+Staging und Stack liegt in Work RAM. `mc_v1_resources_bind/initialize`, Park,
+Reclaim und `mc_view_open/close` übernehmen Mapper-Leases und beide Purge-ACKs.
+Die Worker greifen erst nach GO zu und bestätigen nach `mc_sh2_dma_drain`.
+Zeiger bleiben auf einen Auftrag innerhalb einer View beschränkt. Shared State
+nutzt den cache-through-SDRAM-Alias und Publikationsbarrieren. Timeouts/Faults
+enden in HOLD; kein erzwungenes Reclaim und keine Retry-Epochen dieser Diagnose.
 
-Für CD: Submodul-CRC prüfen, `mc_cd_init/bind`, `mc_index_open/find`,
-`mc_resource_load` mit `tombi_ram_crc`, regelmäßig `mc_cd_pump`, anschließend
-`mc_cd_shutdown`. Staging liegt im Main Work RAM. `mc_load_report.cleanup` muss
-vor Wiederverwendung ausgewertet werden. Permanente Ressourcen zuerst alloziieren,
-Gebietsressourcen darüber und in umgekehrter Reihenfolge freigeben. Dieses
-Lebenszyklusmodell ist noch nicht im Renderer implementiert.
+`RES_CART_RAM` und `RES_MEGACD` sind auf SH2 für explizit aktive View-Ressourcen
+freigeschaltet. Ohne `RES_VIEW_ACTIVE` bleiben diese Adressräume unavailable.
+Main publiziert die Ressource erst nach `mc_resource_load`, gespeicherter CRC
+und erfolgreichem Cleanup. Der native Pfad ist Mega-CD → Word RAM → 4096-B-
+Main-Staging → Cartridge-Span → SH2-View. `mc_cd_init/bind/plan/pump/shutdown`
+stellen den Dienst; der tatsächliche MCR1-Disc-Index wird gelesen und geprüft.
+Die MCR1-Datei liegt reproduzierbar als `RES.MCR;1` bei ISO-LBA 32.
+Die bestehenden synthetischen Transfermuster von 12 KiB bis 4 MiB bleiben als
+zusätzliche CD-Ressourcen enthalten und werden auf beiden SH2 in drei
+Zugriffsmodi geprüft. Zu große Fälle werden anhand echter Kapazität als SKIP
+markiert; sie begrenzen weder die Arena noch andere Allokationen.
 
-Explizite Diagnose fehlt noch: Bytes sichern, Testmuster schreiben, Rücklesen,
-Alias-/Bank-/Cachetests und beide SH2, Wiederherstellen und CRC der Sicherung.
-Vorher keine Kapazitätserweiterung. 7 MiB bleibt Modellobergrenze.
+Permanente Palette zuerst allozieren, pro Gebiet Geometrie/Texturen und danach
+Sprites darüber. Verbraucher und Views schließen, Sprites/Gebiet in umgekehrter
+Reihenfolge freigeben. Die Palette wird tatsächlich verwendet und bei
+Gebietswechsel erneut auf unveränderte CRC geprüft. Die Arena wird nicht mit
+Legacy-Allokationen gemischt.
 
-## Phase 1B.2 (Teilstand)
+Vollständige Gebietsgeometrie bleibt in Cartridge-RAM. Der Renderer verarbeitet
+32-B-Records in Paketen bis 64 Dreiecke, ohne Bankwechsel im Rasterizer. Ein
+fester Kamerastand und globale Reihenfolge verhindern Unterschiede durch
+Bankgrenzen. Texturen und SDRAM-Blockcache sind begrenzte Arbeitsdaten, keine
+künstliche Cartridge-Kapazitätsgrenze. Konvertierte Originaldaten und die
+private Daten-CD liegen ausschließlich im ignorierten Buildverzeichnis.
 
-`make phase1b2` baut jetzt eine separate normal-int-BASE. Controllerassembly
-verwendet ein explizites uint32_t-Argument (SP+4); Legacy bleibt getrennt.
-Die Bibliothek ist noch nicht an diesen Dienst angeschlossen. Der neue
-`src/cartram/handshake`-Controller ist hostgetestete Protokolllogik und benötigt
-noch den nativen Transport und beide Worker. Keine Hardwareaktivierung daraus
-ableiten. Der Bootadapter verbietet Bank 4 auch bei expliziten Kandidaten/Extents.
-Historisches CT5-Objekt öffentlich nicht abrufbar, genaue Extents fehlen.
-Details und verbleibende Implementierung: `reports/PHASE_1B2_REPORT.md`.
+Nachweise und verbleibende Grenzen:
+[Bericht](../reports/PHASE_1B3_REPORT.md),
+[Hardwareablauf](HARDWARE_TEST_PHASE_1B3.md),
+[Budgets](PHASE_1B3_MEMORY.md). Die nativen Dienste sind gebaut und angeschlossen;
+ein positiver V1-/Mega-CD-Hardwarelauf ist noch nicht nachgewiesen.

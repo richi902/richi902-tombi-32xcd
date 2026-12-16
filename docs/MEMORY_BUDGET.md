@@ -208,3 +208,14 @@ python3 tools/check_memory_budget.py --strict
 Vor Architekturfreigabe fehlen: Linkermap beider Varianten, Stack-Höchststände beider SH2/68000, Heap-Lebenszeiten, echte Texturkonvertierung einschließlich Paletten, größtes Sichtzellen-Arbeitsset, gleichzeitig aktive Animationen, Nachrichtenpuffer unter Last sowie maximaler Audiowechsel. Ladepausen ermöglichen Freigabe alter Gebiete; für übergreifende Animation/Events sind permanente Referenzen zuerst aufzulösen.
 
 Aktueller Phase-1B-Zielbuild und getrennte Laufzeitgrenzen: [PHASE_1B_MEMORY](PHASE_1B_MEMORY.md).
+
+## Phase 1B.3 – tatsächliche native Integration
+
+Der aktuelle Integrationsbuild hat eigene physische Budgets in
+[PHASE_1B3_MEMORY.md](PHASE_1B3_MEMORY.md) und
+[reports/phase1b3/memory_budget.json](../reports/phase1b3/memory_budget.json).
+CARTRAM/CDRAM: 219.472 B SDRAM einschließlich Stacks; 1 MiB tatsächliches ROM;
+bis zu 7 MiB konfigurierbarer Cartridge-RAM, ohne individuelle Banksperre.
+Nur `initialized_bytes` ist ein Laufzeitbudget. Die alten Phase-0/1A/1B-Zahlen
+oben beschreiben ihre jeweiligen Stände und sind keine Freigabe zusätzlicher
+Hardwarekapazität. Reale Hardwarepeaks und Performancewerte stehen noch aus.

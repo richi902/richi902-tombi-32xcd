@@ -1,5 +1,11 @@
 #include "platform.h"
 #include "diagnostic.h"
+#ifndef TOMBI_AUTO_BENCH
+#define TOMBI_AUTO_BENCH 0
+#endif
+#if TOMBI_AUTO_BENCH
+volatile uint32_t tombi_auto_complete;
+#endif
 typedef struct {
     volatile uint32_t sequence,done,command,ready;
     DrawTriangle triangles[R_MAX_TRIANGLES];
@@ -122,7 +128,7 @@ static void render_frame(Shared *g,BenchConfig c,Camera *camera,Timer *tm,BenchR
     r->texture_switches+=stats.texture_switches;++r->frames;r->cache_peak=g->cache.high_water;
 }
 static void display(BenchConfig c,unsigned scene,const BenchResult *r,unsigned auto_case,unsigned results_page,unsigned detailed) {
-    text(0,"TOMBI PHASE 1B DIAGNOSTIC");text(1,scenes[scene].name);
+    text(0,TOMBI_AUTO_BENCH?"TOMBI P1B3 BASE DIAGNOSTIC":"TOMBI PHASE 1B DIAGNOSTIC");text(1,scenes[scene].name);
     text(2,r_profiles[c.profile].name);text_number(3,"POLYGON LOAD ",polygon_loads[c.load]);
     text(4,c.mode==0?"SINGLE SH2":c.mode==1?"DUAL TOP BOTTOM RASTER":"DUAL TRANSFORM SINGLE RASTER");
     text(5,c.source?"TEXTURES SDRAM":"TEXTURES ROM");
@@ -154,7 +160,7 @@ static void display(BenchConfig c,unsigned scene,const BenchResult *r,unsigned a
 void m_main(void) {
     Shared *g=UNCACHED(&storage);Timer tm;Camera camera;BenchConfig c={0,0,0,0,2,0};
     BenchResult latest={0};unsigned scene=0,source_old=9,scene_old=999,menu=0,item=0;
-    unsigned automatic=0,case_id=0,step=0,result=0,paused=0,oldpad=0,detailed=0;int16_t yaw=0;
+    unsigned automatic=TOMBI_AUTO_BENCH,case_id=0,step=0,result=0,paused=0,oldpad=0,detailed=TOMBI_AUTO_BENCH;int16_t yaw=0;
     uint32_t first;unsigned i;
     stack_mark(0);bench_vblank_hz=platform_vblank_hz();timer_init(&tm);
     for(i=0;i<16;i++){guard(0x26038000)[i]=0x5354414b;guard(0x2603c000)[i]=0x5354414b;}
@@ -227,7 +233,12 @@ void m_main(void) {
             }
             if(++step==10) {
                 display(c,scene,&g->results[case_id],case_id,0,1);step=0;
-                if(++case_id==BENCH_CASES){case_id=0;result=1;automatic=0;video_clear();video_flip();}
+                if(++case_id==BENCH_CASES){
+                    case_id=0;result=1;automatic=0;video_clear();video_flip();
+#if TOMBI_AUTO_BENCH
+                    *(volatile uint32_t *)UNCACHED(&tombi_auto_complete)=1;
+#endif
+                }
             }
         }else {
             if(!paused){latest=(BenchResult){0};render_frame(g,c,&camera,&tm,&latest);}

@@ -1,3 +1,18 @@
+# Ressourcen-Backends: aktueller Stand Phase 1B.3
+
+Cartridge-RAM und Mega-CD sind über `src/phase1b3` aktiv angeschlossen:
+[Integration](CARTRAM_INTEGRATION.md), [Bericht](../reports/PHASE_1B3_REPORT.md).
+Main lädt mit der öffentlichen Library in Spans und publiziert nach CRC/Cleanup
+begrenzte SH2-Views. `RES_CART_RAM`/`RES_MEGACD` erlauben `res_read/res_map`
+nur mit `RES_VIEW_ACTIVE`; ein Resource-Zeiger darf die zugehörige View bzw.
+den Workerauftrag nicht überleben. CD-Daten gelangen über Word RAM und Main-
+Staging in Cartridge-RAM. SDRAM-Cachekopien haben eigene Lebenszeit. Native
+Cart-/CD-Images verwenden ausschließlich den Bibliothekstransport; die alte
+`ResTransport`-Deklaration der BASE ist kein zweiter laufender Dienst.
+
+Die folgenden Angaben dokumentieren den historischen Phase-1A-Prototyp; dessen
+Unavailable-Zustand gilt nicht mehr für die Phase-1B.3-View-Backends.
+
 # Ressourcen-Backends Phase 1A
 
 `Resource` beschreibt Speicherart, lokale Basis, Bytekapazität, Bankgröße, Alignment und eine relative Latenzklasse. Ein Transportoffset ist kein SH2-Zeiger. Renderer und Sprites benutzen ausschließlich `res_read` beziehungsweise ein geprüftes Mapping. Geometrie liegt im Modul; Texturen können ohne Kopie dort bleiben oder ausdrücklich in den 32-KiB-SDRAM-Cache geladen werden.

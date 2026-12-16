@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "scope": "same toolchain/workspace; real ROMs, CUE and data track",
+  "sha256": {
+    "TOMBI-P1B3-BASE.32x": "f6f26ca3b09b79191ae971a71845d7dc60a7e4727398d5a70f16e23e6caad513",
+    "TOMBI-P1B3-CARTRAM.32x": "711392d7afcb5c323ab1d92efc540d5c40c01c65d4118496fba0eb5e3757028b",
+    "TOMBI-P1B3-CDRAM.32x": "686232dbf7e9637c73b9ab71dc3b6a9ab3a0987afc0098a1211483c64fe56c54",
+    "TOMBI-P1B3-DATA.CUE": "467e08f33fd009fcc8d0af02d413cd6ed8bb69f38f8c977c3cad84078373023c",
+    "TOMBI-P1B3-DATA.bin": "bb315e9bd66834a8a15cd80946e9a2431be0cf879f8808762befe8ce211b894c"
+  },
+  "hardware_tested": false
+}

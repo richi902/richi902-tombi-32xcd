@@ -1,8 +1,8 @@
 # Tombi! PAL → Sega 32X + Mega-CD
 
-Technische Analyse und nativer Phase-1A-Rendering-Prototyp der lokal bereitgestellten **SCES-01330 Rev. 0**. Keine vollständige Spiellogik oder Vollportierung.
+Technische Analyse, nativer Renderer und Phase-1B.3-Ressourcenintegration der lokal bereitgestellten **SCES-01330 Rev. 0**. Keine vollständige Spiellogik oder Vollportierung.
 
-**Phase 1B Zwischenstand:** kompakte Diagnose, reduziertes SDRAM-Budget, fixierte md-cartram-Abhängigkeit und synthetischer MCR1-Datentrack. Cartridge-/CD-Laufzeitintegration und Hardwareabnahme offen. [Aktueller Status](docs/PROJECT_STATUS.md) · [Bericht](reports/PHASE_1B_REPORT.md) · [Build](docs/BUILD_PHASE_1B.md).
+**Phase 1B.3:** md-cartram v0.2.0-alpha mit R3-/Dual-SH2-/Mega-CD-Dienst integriert, unabhängige BASE und echte CARTRAM/CDRAM-Artefakte gebaut. Vollständige statische Gebietsgeometrie und verfügbare statische SPR-Daten liegen auf einer lokalen Daten-CD. 105 Hosttests grün; positive V1-/CD-Hardwareabnahme offen. [Aktueller Status](docs/PROJECT_STATUS.md) · [Bericht](reports/PHASE_1B3_REPORT.md) · [Build/Hardwaretest](docs/HARDWARE_TEST_PHASE_1B3.md).
 
 **Phase 1A:** nativer SH2-Renderer, austauschbare ROM-/SDRAM-Ressourcen, fünf private Originalausschnitte und synthetische Testdaten, vier Grafikprofile, drei CPU-Modi und interaktive Hardwarediagnose. ROMs und echte CPU-Linkermaps lassen sich lokal erzeugen. **Hardwarequalifikation und 20/25-FPS-Nachweis stehen aus.** [Ergebnisbericht](reports/PHASE_1A_REPORT.md) · [Build](docs/BUILD_PHASE_1A.md) · [Hardwaretest](docs/HARDWARE_TEST_PHASE_1A.md) · [Renderer](docs/RENDERER_ARCHITECTURE.md) · [Backends](docs/RESOURCE_BACKEND.md) · [Controller](docs/CONTROLLER_MAPPING.md).
 
@@ -67,3 +67,14 @@ Extraktion verweigert das Überschreiben bereits vorhandener Ressourcendateien. 
 - `original/`, `generated/`, `reference/`: ignorierte lokale Eingaben, Extraktionen und Quellreferenzen.
 
 Leere CSV-Felder/JSON `null` stehen für unbekannte Größen. Berichte unterscheiden **gemessen**, **berechnet**, **simuliert**, **geschätzt** und **unbekannt**. Erfolgreiches Parsen und bytegleiches MIPS-Linken sind kein Nachweis für 25 FPS oder vollständige Spielbarkeit. Native Referenzausführung, vollständige Ressourcen-Liveness und Zielhardwareprüfung bleiben offen.
+
+## Phase 1B.3
+
+Native Integration von md-cartram v0.2.0-alpha mit unabhängiger BASE,
+Cartridge-/Mega-CD-Diagnose und lokalen Originalressourcen-Builds:
+[Bericht](reports/PHASE_1B3_REPORT.md),
+[Build und Hardwaretest](docs/HARDWARE_TEST_PHASE_1B3.md),
+[Speicherbudgets](docs/PHASE_1B3_MEMORY.md).
+`make phase1b3` / `make phase1b3-original`; lokale Security-Eingabe per
+`SECURITY=/pfad/own.32x`. Keine Originalressourcen veröffentlichen.
+Host-/Buildnachweise sind vorhanden, die PAL-Hardwareabnahme steht aus.

@@ -55,14 +55,14 @@ static void emit(DrawList *l,CV a,CV b,CV c,const ModelTriangle *m,const Profile
     d.order=order;
     l->triangles[l->count++]=d;
 }
-void r_prepare(DrawList *l,const Scene *s,const Camera *cam,const Profile *p,unsigned first,unsigned step,unsigned limit) {
+void r_prepare_strided(DrawList *l,const Scene *s,const Camera *cam,const Profile *p,unsigned first,unsigned step,unsigned limit,unsigned stride) {
     unsigned idx,i,k; ModelTriangle m;
     l->count=0;l->error=0;l->stats=(RenderStats){0};
     if(!step || !s->count || limit>1000) {l->error=2;return;}
     for(idx=first;idx<limit;idx+=step) {
         CV a[12],b[12]; unsigned n=3; int clipped=0;
         if(l->heartbeat)l->heartbeat(l->heartbeat_context);
-        if(res_read(&s->triangles,(idx%s->count)*sizeof(m),&m,sizeof(m))) {l->error=3;return;}
+        if(res_read(&s->triangles,(idx%s->count)*stride,&m,sizeof(m))) {l->error=3;return;}
         ++l->stats.submitted;
         for(i=0;i<3;i++) {
             int32_t x=(int32_t)m.v[i].x*256-cam->x,y=(int32_t)m.v[i].y*256-cam->y,z=(int32_t)m.v[i].z*256-cam->z;
@@ -88,6 +88,9 @@ void r_prepare(DrawList *l,const Scene *s,const Camera *cam,const Profile *p,uns
         for(i=1;i+1<n;i++)emit(l,a[0],a[i],a[i+1],&m,p,idx*16+i);
         if(l->error)return;
     }
+}
+void r_prepare(DrawList *l,const Scene *s,const Camera *c,const Profile *p,unsigned first,unsigned step,unsigned limit) {
+    r_prepare_strided(l,s,c,p,first,step,limit,sizeof(ModelTriangle));
 }
 /* In-place heapsort: bounded stack and O(n log n), far to near. */
 static int less(const DrawTriangle *a,const DrawTriangle *b) {

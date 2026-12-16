@@ -49,7 +49,7 @@ def finalize(data, syms):
 
 
 def main():
-    ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--normal-int',action='store_true');ap.add_argument('--original',action='store_true');ap.add_argument('--disc',default='generated/disc');ap.add_argument('--out',type=Path);a=ap.parse_args()
+    ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--normal-int',action='store_true');ap.add_argument('--auto-bench',action='store_true');ap.add_argument('--original',action='store_true');ap.add_argument('--disc',default='generated/disc');ap.add_argument('--out',type=Path);a=ap.parse_args()
     out=(a.out or ROOT/'build/phase1a'/('original-private' if a.original else 'synthetic')).resolve()
     if not any(out.is_relative_to(ROOT/p) for p in ('build','generated','private')):ap.error('build output must remain in ignored local paths')
     out.mkdir(parents=True,exist_ok=True)
@@ -60,6 +60,7 @@ def main():
     if a.original:assets+=['--disc',Path(a.disc).resolve()]
     run(assets,ROOT)
     common=['-O2','-g0','-ffreestanding','-fno-builtin','-fno-common','-fno-stack-protector','-fno-unwind-tables','-fno-asynchronous-unwind-tables','-Wall','-Wextra','-Werror']
+    if a.auto_bench:common.append('-DTOMBI_AUTO_BENCH=1')
     mdabi=['-DTOMBI_NORMAL_INT'] if a.normal_int else ['-mshort']
     mdobjects=[]
     for file in ('md_start.s','font.s','md_main.c'):

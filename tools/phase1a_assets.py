@@ -82,7 +82,7 @@ class Original:
             raise ResourceError('resource slice outside source')
         return raw[off:off+n]
 
-    def scene(self, area, group, cap=250):
+    def scene(self, area, group, cap=250, texture_limit=31):
         blocks = [b for b in self.blocks if b['language_index']==0 and b['area']==area and b['group'] in (0,group)]
         vram = bytearray(1024*512*2); valid = bytearray(len(vram))
         for b in sorted(blocks,key=lambda b:(b['group'],b['record'])):
@@ -136,7 +136,7 @@ class Original:
             if p['batch']<4:
                 clut,tp=struct.unpack_from('<HH',p['prefix']);mode=(tp>>7)&3
                 key=(clut,tp);lo,hi=bounds[key]
-                if key not in texids and len(textures)<31 and mode in (0,1):
+                if key not in texids and len(textures)<texture_limit and mode in (0,1):
                     size=32;pixels=[]
                     for y in range(size):
                         for x in range(size):

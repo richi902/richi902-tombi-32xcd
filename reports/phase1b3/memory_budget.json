@@ -1,0 +1,187 @@
+{
+  "synthetic": {
+    "hardware_tested": false,
+    "variants": {
+      "CARTRAM": {
+        "rom_bytes": 1048576,
+        "main_code_bytes": 26824,
+        "main_bss_bytes": 8792,
+        "main_end": 16751392,
+        "main_stack_reserved": 8192,
+        "sh2_copy_bytes": 32768,
+        "sh2_bss_bytes": 153936,
+        "sh2_end": 100850000,
+        "sh2_stacks_reserved": 32768,
+        "sub_bytes": 0,
+        "staging_bytes": 4096,
+        "cd_word_slots_bytes": 0,
+        "cartram_configured_max": 7340032,
+        "cartram_initialized": "runtime boot_report.capacity.initialized_bytes",
+        "normalized_r3_sha256": "deec72fe38ae36142eb765e054d04e966a6c3c1e423dc48fc2e3ee41e1d73190"
+      },
+      "CDRAM": {
+        "rom_bytes": 1048576,
+        "main_code_bytes": 29344,
+        "main_bss_bytes": 8804,
+        "main_end": 16753924,
+        "main_stack_reserved": 8192,
+        "sh2_copy_bytes": 32768,
+        "sh2_bss_bytes": 153936,
+        "sh2_end": 100850000,
+        "sh2_stacks_reserved": 32768,
+        "sub_bytes": 1424,
+        "staging_bytes": 4096,
+        "cd_word_slots_bytes": 5120,
+        "cartram_configured_max": 7340032,
+        "cartram_initialized": "runtime boot_report.capacity.initialized_bytes",
+        "normalized_r3_sha256": "deec72fe38ae36142eb765e054d04e966a6c3c1e423dc48fc2e3ee41e1d73190"
+      },
+      "BASE": {
+        "protected": false,
+        "hardware_verified": false,
+        "rom_bytes": 57344,
+        "sha256": {
+          "tombi-phase1a.32x": "f6f26ca3b09b79191ae971a71845d7dc60a7e4727398d5a70f16e23e6caad513",
+          "diagnostic.elf": "1292dbc9210a8e76de1c3c1e3adf5ffbad136e257e7b069af041f227af52b66e",
+          "md.elf": "a9b6867b12c8bff7a8cd394bd86b48a4f6f63b4739b71ffc788cff2f89a9e8df",
+          "sh2.map": "a748a31b9ef1cf375a0811a82456eebb8f9ce3de2464fd6bf5a65f54ff5d474f",
+          "md.map": "42553af70507aa60f8d26550fe298d08cb57006ac8fca6f61c02bc98c5c5719b",
+          "assets.c": "889b2e65ceef0c6f65d4e9437379ffe0ad39bdc1cd11dbba8b41610370fc9c08"
+        },
+        "sh2": {
+          "code_data_bytes": 20448,
+          "bss_bytes": 134640,
+          "total_sdram_before_stacks": 155088,
+          "stack_reserved": 32768,
+          "limit_before_guards": 229376
+        },
+        "md": {
+          "int_bits": 32,
+          "data_bytes": 392,
+          "end": 16712078
+        },
+        "compilers": {
+          "/Users/richardbernt/.local/opt/sh-elf/bin/sh-elf-gcc": "sh-elf-gcc (GCC) 14.2.0",
+          "/opt/homebrew/bin/m68k-elf-gcc": "m68k-elf-gcc (GCC) 16.2.0"
+        }
+      }
+    },
+    "resources": [
+      512,
+      33280,
+      12288,
+      65536,
+      262144,
+      524288,
+      1048576,
+      2097152,
+      4194304
+    ],
+    "sprites": []
+  },
+  "original-private": {
+    "hardware_tested": false,
+    "variants": {
+      "CARTRAM": {
+        "rom_bytes": 1048576,
+        "main_code_bytes": 26908,
+        "main_bss_bytes": 9392,
+        "main_end": 16752076,
+        "main_stack_reserved": 8192,
+        "sh2_copy_bytes": 32768,
+        "sh2_bss_bytes": 153936,
+        "sh2_end": 100850000,
+        "sh2_stacks_reserved": 32768,
+        "sub_bytes": 0,
+        "staging_bytes": 4096,
+        "cd_word_slots_bytes": 0,
+        "cartram_configured_max": 7340032,
+        "cartram_initialized": "runtime boot_report.capacity.initialized_bytes",
+        "normalized_r3_sha256": "deec72fe38ae36142eb765e054d04e966a6c3c1e423dc48fc2e3ee41e1d73190"
+      },
+      "CDRAM": {
+        "rom_bytes": 1048576,
+        "main_code_bytes": 29872,
+        "main_bss_bytes": 9404,
+        "main_end": 16755052,
+        "main_stack_reserved": 8192,
+        "sh2_copy_bytes": 32768,
+        "sh2_bss_bytes": 153936,
+        "sh2_end": 100850000,
+        "sh2_stacks_reserved": 32768,
+        "sub_bytes": 1424,
+        "staging_bytes": 4096,
+        "cd_word_slots_bytes": 5120,
+        "cartram_configured_max": 7340032,
+        "cartram_initialized": "runtime boot_report.capacity.initialized_bytes",
+        "normalized_r3_sha256": "deec72fe38ae36142eb765e054d04e966a6c3c1e423dc48fc2e3ee41e1d73190"
+      },
+      "BASE": {
+        "protected": false,
+        "hardware_verified": false,
+        "rom_bytes": 57344,
+        "sha256": {
+          "tombi-phase1a.32x": "f6f26ca3b09b79191ae971a71845d7dc60a7e4727398d5a70f16e23e6caad513",
+          "diagnostic.elf": "1292dbc9210a8e76de1c3c1e3adf5ffbad136e257e7b069af041f227af52b66e",
+          "md.elf": "a9b6867b12c8bff7a8cd394bd86b48a4f6f63b4739b71ffc788cff2f89a9e8df",
+          "sh2.map": "ddf58321b69202fd31c89a85da4b173a40d2d2f6ff2e5036eef71a746b92298e",
+          "md.map": "f8ed27823b56ad4220ed314b4722b6126efca5cf218e493ba45860159e69b8bf",
+          "assets.c": "889b2e65ceef0c6f65d4e9437379ffe0ad39bdc1cd11dbba8b41610370fc9c08"
+        },
+        "sh2": {
+          "code_data_bytes": 20448,
+          "bss_bytes": 134640,
+          "total_sdram_before_stacks": 155088,
+          "stack_reserved": 32768,
+          "limit_before_guards": 229376
+        },
+        "md": {
+          "int_bits": 32,
+          "data_bytes": 392,
+          "end": 16712078
+        },
+        "compilers": {
+          "/Users/richardbernt/.local/opt/sh-elf/bin/sh-elf-gcc": "sh-elf-gcc (GCC) 14.2.0",
+          "/opt/homebrew/bin/m68k-elf-gcc": "m68k-elf-gcc (GCC) 16.2.0"
+        }
+      }
+    },
+    "resources": [
+      512,
+      33280,
+      258624,
+      369792,
+      306176,
+      82944,
+      12288,
+      65536,
+      262144,
+      524288,
+      1048576,
+      2097152,
+      4194304
+    ],
+    "sprites": [
+      {
+        "area": "AREA00",
+        "total_frames": 1539,
+        "resolved_frames": 523,
+        "unique_tiles": 291,
+        "unresolved_frames": 1016,
+        "empty_frames": 0,
+        "bytes": 306176,
+        "profile": "32x32 RGB332; static GRPX/CLUT only; per-object remaps and WPP not guessed"
+      },
+      {
+        "area": "AREA06",
+        "total_frames": 716,
+        "resolved_frames": 249,
+        "unique_tiles": 77,
+        "unresolved_frames": 467,
+        "empty_frames": 0,
+        "bytes": 82944,
+        "profile": "32x32 RGB332; static GRPX/CLUT only; per-object remaps and WPP not guessed"
+      }
+    ]
+  }
+}

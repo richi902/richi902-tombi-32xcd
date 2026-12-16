@@ -1,7 +1,7 @@
 {
   "repository": "https://github.com/richi902/md-cartram.git",
-  "commit": "3e3560d501ce0df8450230ab75201c52b1a39baf",
-  "tag_baseline": "v0.1.0-alpha",
+  "commit": "f758eb287d0a7156dfca3b956ac02b618419d95f",
+  "tag_baseline": "v0.2.0-alpha",
   "license": "MIT; see upstream LICENSE, NOTICE.md and LICENSES",
   "hardware_qualified": false
 }
